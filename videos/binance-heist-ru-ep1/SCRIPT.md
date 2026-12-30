@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep1
 
-**Voice:** Silero v4_ru aidar, tempo 1.08
+**Voice:** XTTS-v2 from a reference clip, tempo 1.15
 
 ---
 

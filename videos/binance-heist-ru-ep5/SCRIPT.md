@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep5
 
-**Voice:** ru_RU-dmitri (Piper), speed 1.05
+**Voice:** XTTS-v2 from a reference clip, tempo 1.15
 
 ---
 
