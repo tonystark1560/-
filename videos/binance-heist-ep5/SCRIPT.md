@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ep5
 
-**Voice:** am_onyx (Kokoro), speed 1.05
+**Voice:** am_fenrir (Kokoro), speed 1.1
 
 ---
 
