@@ -1,6 +1,6 @@
-"""Russian narration: Piper TTS per line + whisper (ru) timings aligned onto the script words.
+"""Russian narration: Silero (default, speaker aidar) or Piper TTS per line + whisper (ru) timings aligned onto the script words.
 
-usage: voice_ru.py <project_dir> [length_scale]
+usage: voice_ru.py <project_dir> [length_scale]   env: TTS=silero|piper, RU_SPEAKER, RU_TEMPO
 """
 import difflib, json, os, re, subprocess, sys, tempfile, wave
 
@@ -8,6 +8,13 @@ prj = os.path.abspath(sys.argv[1])
 ls = sys.argv[2] if len(sys.argv) > 2 else "0.85"
 MODEL = "/home/user/-/videos/_tools/piper/ru_RU-dmitri-medium.onnx"
 S = "/home/user/-/.claude/skills/faceless-explainer/scripts"
+ENGINE = os.environ.get("TTS", "silero")
+SPEAKER = os.environ.get("RU_SPEAKER", "aidar")
+TEMPO = os.environ.get("RU_TEMPO", "1.08")
+if ENGINE == "silero":
+    import torch, soundfile as sf
+    torch.set_num_threads(4)
+    silero = torch.package.PackageImporter("/home/user/-/videos/_tools/silero/v4_ru.pt").load_pickle("tts_models", "model")
 os.chdir(prj)
 lines = re.findall(r"## Line (\d+) .*?\n\n    (.+)", open("SCRIPT.md").read())
 norm = lambda w: re.sub(r"[^а-яёa-z0-9]", "", w.lower()).replace("ё", "е")
@@ -18,8 +25,14 @@ for n, text in lines:
     say = text
     for a, b in (json.load(open("tts_map.json")).items() if os.path.exists("tts_map.json") else []):
         say = re.sub(rf"(?<![\w-]){re.escape(a)}(?![\w-])", b, say)
-    subprocess.run(["python3", "-m", "piper", "-m", MODEL, "-f", path, "--length-scale", ls, "--sentence-silence", "0.2"],
-                   input=say.encode(), check=True, capture_output=True)
+    if ENGINE == "silero":
+        raw = path + ".raw.wav"
+        sf.write(raw, silero.apply_tts(text=say, speaker=SPEAKER, sample_rate=48000, put_accent=True, put_yo=True).numpy(), 48000, subtype="PCM_16")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"atempo={TEMPO}", "-ar", "48000", path], check=True)
+        os.remove(raw)
+    else:
+        subprocess.run(["python3", "-m", "piper", "-m", MODEL, "-f", path, "--length-scale", ls, "--sentence-silence", "0.2"],
+                       input=say.encode(), check=True, capture_output=True)
     with wave.open(path) as w:
         dur = w.getnframes() / w.getframerate()
     d = tempfile.mkdtemp()

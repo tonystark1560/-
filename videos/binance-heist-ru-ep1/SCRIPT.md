@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep1
 
-**Voice:** ru_RU-dmitri (Piper), speed 1.05
+**Voice:** Silero v4_ru aidar, tempo 1.08
 
 ---
 

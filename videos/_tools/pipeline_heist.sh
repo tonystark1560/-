@@ -4,7 +4,7 @@ cd /home/user/-/videos
 L=$1; shift
 for n in "$@"; do
   if [ $L = en ]; then d=binance-heist-ep$n; out=binance-heist-part-$n.mp4; else d=binance-heist-ru-ep$n; out=binance-heist-part-$n-ru.mp4; fi
-  [ -f $d/renders/$out ] && continue
+  [ -z "$FORCE" ] && [ -f $d/renders/$out ] && continue
   lines=$(grep -c "^## Line" $d/SCRIPT.md)
   for try in 1 2 3; do
     [ "$(ls $d/assets/voice/*.wav 2>/dev/null | wc -l)" -ge $lines ] && grep -q VOICE_DONE $d/voice.log 2>/dev/null && break
