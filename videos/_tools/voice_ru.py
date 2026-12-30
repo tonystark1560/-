@@ -1,4 +1,4 @@
-"""Russian narration: Silero (default, speaker aidar) or Piper TTS per line + whisper (ru) timings aligned onto the script words.
+"""Russian narration: Silero v5_6_ru (default, speaker aidar; CC BY-NC-SA, non-commercial) or Piper TTS per line + whisper (ru) timings aligned onto the script words.
 
 usage: voice_ru.py <project_dir> [length_scale]   env: TTS=silero|piper, RU_SPEAKER, RU_TEMPO
 """
@@ -14,7 +14,7 @@ TEMPO = os.environ.get("RU_TEMPO", "1.08")
 if ENGINE == "silero":
     import torch, soundfile as sf
     torch.set_num_threads(4)
-    silero = torch.package.PackageImporter("/home/user/-/videos/_tools/silero/v4_ru.pt").load_pickle("tts_models", "model")
+    silero = torch.package.PackageImporter("/home/user/-/videos/_tools/silero/v5_6_ru.pt").load_pickle("tts_models", "model")
 os.chdir(prj)
 lines = re.findall(r"## Line (\d+) .*?\n\n    (.+)", open("SCRIPT.md").read())
 norm = lambda w: re.sub(r"[^а-яёa-z0-9]", "", w.lower()).replace("ё", "е")
@@ -27,7 +27,7 @@ for n, text in lines:
         say = re.sub(rf"(?<![\w-]){re.escape(a)}(?![\w-])", b, say)
     if ENGINE == "silero":
         raw = path + ".raw.wav"
-        sf.write(raw, silero.apply_tts(text=say, speaker=SPEAKER, sample_rate=48000, put_accent=True, put_yo=True).numpy(), 48000, subtype="PCM_16")
+        sf.write(raw, silero.apply_tts(text=say, speaker=SPEAKER, sample_rate=48000).numpy(), 48000, subtype="PCM_16")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"atempo={TEMPO}", "-ar", "48000", path], check=True)
         os.remove(raw)
     else:
