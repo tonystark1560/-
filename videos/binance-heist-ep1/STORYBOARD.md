@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 5.911s
+- duration: 5.506s
 - transition_in: cut
 - status: animated
 - voiceover: "One transaction. Seven thousand bitcoin. Forty million dollars. Gone in a single click."
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 7.597s
+- duration: 7.810s
 - transition_in: crossfade
 - status: animated
 - voiceover: "May 7th, 2019. Binance, the biggest crypto exchange on Earth. Millions of users. Billions in coins."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 8.066s
+- duration: 8.322s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Most of those coins sleep in cold wallets. Offline. Unreachable. But some live in the hot wallet, online, ready for withdrawals."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 6.935s
+- duration: 6.765s
 - transition_in: crossfade
 - status: animated
 - voiceover: "At 17:15, the hot wallet sends out one withdrawal. Seven thousand and seventy-four bitcoin."
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 4.610s
+- duration: 4.205s
 - transition_in: crossfade
 - status: animated
 - voiceover: "About two percent of all the bitcoin Binance holds. In one move."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 5.015s
+- duration: 4.738s
 - transition_in: crossfade
 - status: animated
 - voiceover: "The security system doesn't stop it. The transaction looks completely normal."
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 6.637s
+- duration: 6.509s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Binance freezes every deposit and every withdrawal. For millions of users, the money is suddenly locked."
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 5.698s
+- duration: 5.293s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Then the statement. Hackers got user API keys, two-factor codes, and maybe more."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 4.631s
+- duration: 4.375s
 - transition_in: crossfade
 - status: animated
 - voiceover: "But how do you rob an exchange without ever breaking into it? Part 2."
