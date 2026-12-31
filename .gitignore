@@ -3,3 +3,4 @@ videos/long-night-*/assets/shots/
 *.hold
 voice.tmp
 .render.lock
+videos/dimmers-art/*.depth.png
