@@ -5,638 +5,638 @@
   {
    "frame": 1,
    "path": "assets/voice/01.wav",
-   "duration_s": 6.363,
+   "duration_s": 6.293,
    "words": [
     {
      "id": "w0",
      "text": "Шестое",
-     "start": 0.05,
-     "end": 0.3
+     "start": 0.08,
+     "end": 0.5
     },
     {
      "id": "w1",
      "text": "октября",
-     "start": 0.3,
-     "end": 0.89
+     "start": 0.48,
+     "end": 0.94
     },
     {
      "id": "w2",
      "text": "две",
-     "start": 0.89,
-     "end": 1.159
+     "start": 0.92,
+     "end": 1.18
     },
     {
      "id": "w3",
      "text": "тысячи",
-     "start": 1.159,
-     "end": 1.696
+     "start": 1.2,
+     "end": 1.58
     },
     {
      "id": "w4",
      "text": "двадцать",
-     "start": 1.696,
-     "end": 2.413
+     "start": 1.6,
+     "end": 2.06
     },
     {
      "id": "w5",
      "text": "второго.",
-     "start": 2.413,
-     "end": 3.13
+     "start": 2.08,
+     "end": 2.58
     },
     {
      "id": "w6",
      "text": "Новый",
-     "start": 3.13,
-     "end": 3.47
+     "start": 2.88,
+     "end": 3.22
     },
     {
      "id": "w7",
      "text": "вор.",
-     "start": 3.58,
-     "end": 3.94
+     "start": 3.24,
+     "end": 3.54
     },
     {
      "id": "w8",
      "text": "И",
-     "start": 3.94,
-     "end": 4
+     "start": 3.6,
+     "end": 3.74
     },
     {
      "id": "w9",
      "text": "этот",
-     "start": 4,
-     "end": 4.24
+     "start": 3.76,
+     "end": 4.02
     },
     {
      "id": "w10",
      "text": "не",
-     "start": 4.24,
-     "end": 4.36
+     "start": 4.0,
+     "end": 4.18
     },
     {
      "id": "w11",
      "text": "крадёт",
-     "start": 4.36,
-     "end": 4.71
+     "start": 4.16,
+     "end": 4.54
     },
     {
      "id": "w12",
      "text": "деньги.",
-     "start": 4.72,
-     "end": 5.12
+     "start": 4.56,
+     "end": 4.94
     },
     {
      "id": "w13",
      "text": "Он",
-     "start": 5.38,
-     "end": 5.52
+     "start": 5.24,
+     "end": 5.42
     },
     {
      "id": "w14",
      "text": "их",
-     "start": 5.52,
-     "end": 5.6
+     "start": 5.44,
+     "end": 5.62
     },
     {
      "id": "w15",
      "text": "печатает.",
-     "start": 5.6,
-     "end": 6.25
+     "start": 5.64,
+     "end": 6.18
     }
    ]
   },
   {
    "frame": 2,
    "path": "assets/voice/02.wav",
-   "duration_s": 6.322,
+   "duration_s": 6.186,
    "words": [
     {
      "id": "w0",
      "text": "У",
      "start": 0,
-     "end": 0.05
+     "end": 0.14
     },
     {
      "id": "w1",
      "text": "Binance",
-     "start": 0.05,
-     "end": 0.497
+     "start": 0.14,
+     "end": 0.6
     },
     {
      "id": "w2",
      "text": "есть",
-     "start": 0.497,
-     "end": 0.717
+     "start": 0.6,
+     "end": 0.9
     },
     {
      "id": "w3",
      "text": "свой",
-     "start": 0.717,
-     "end": 1.007
+     "start": 0.84,
+     "end": 1.14
     },
     {
      "id": "w4",
      "text": "блокчейн,",
-     "start": 1.007,
-     "end": 1.837
+     "start": 1.12,
+     "end": 1.66
     },
     {
      "id": "w5",
      "text": "BNB",
-     "start": 1.837,
-     "end": 2.204
+     "start": 1.66,
+     "end": 2.067
     },
     {
      "id": "w6",
      "text": "Chain.",
-     "start": 2.204,
-     "end": 2.937
+     "start": 2.067,
+     "end": 2.88
     },
     {
      "id": "w7",
      "text": "И",
-     "start": 2.937,
-     "end": 3.027
+     "start": 2.88,
+     "end": 3.02
     },
     {
      "id": "w8",
      "text": "мост,",
-     "start": 3.027,
-     "end": 3.417
+     "start": 3.0,
+     "end": 3.26
     },
     {
      "id": "w9",
      "text": "который",
-     "start": 3.867,
-     "end": 3.917
+     "start": 3.28,
+     "end": 3.66
     },
     {
      "id": "w10",
      "text": "перегоняет",
-     "start": 3.877,
-     "end": 4.347
+     "start": 3.64,
+     "end": 4.22
     },
     {
      "id": "w11",
      "text": "монеты",
-     "start": 4.377,
-     "end": 4.777
+     "start": 4.2,
+     "end": 4.58
     },
     {
      "id": "w12",
      "text": "между",
-     "start": 4.777,
-     "end": 5.037
+     "start": 4.6,
+     "end": 4.9
     },
     {
      "id": "w13",
      "text": "двумя",
-     "start": 5.317,
-     "end": 5.677
+     "start": 4.88,
+     "end": 5.22
     },
     {
      "id": "w14",
      "text": "её",
-     "start": 5.677,
-     "end": 5.917
+     "start": 5.2,
+     "end": 5.46
     },
     {
      "id": "w15",
      "text": "цепочками.",
-     "start": 5.917,
-     "end": 6.322
+     "start": 5.48,
+     "end": 6.1
     }
    ]
   },
   {
    "frame": 3,
    "path": "assets/voice/03.wav",
-   "duration_s": 6.116,
+   "duration_s": 7.039,
    "words": [
     {
      "id": "w0",
      "text": "Мост",
-     "start": 0,
-     "end": 0.205
+     "start": 0.08,
+     "end": 0.38
     },
     {
      "id": "w1",
      "text": "работает",
-     "start": 0.255,
-     "end": 0.745
+     "start": 0.4,
+     "end": 0.9
     },
     {
      "id": "w2",
      "text": "как",
-     "start": 0.745,
-     "end": 0.845
+     "start": 0.88,
+     "end": 1.1
     },
     {
      "id": "w3",
      "text": "автомат.",
-     "start": 0.945,
-     "end": 1.635
+     "start": 1.08,
+     "end": 1.58
     },
     {
      "id": "w4",
      "text": "Покажи",
-     "start": 1.635,
-     "end": 1.915
+     "start": 1.72,
+     "end": 2.14
     },
     {
      "id": "w5",
      "text": "ему",
-     "start": 1.955,
-     "end": 2.115
+     "start": 2.12,
+     "end": 2.34
     },
     {
      "id": "w6",
      "text": "доказательство,",
-     "start": 2.115,
-     "end": 2.985
+     "start": 2.34,
+     "end": 3.04
     },
     {
      "id": "w7",
      "text": "что",
-     "start": 2.985,
-     "end": 3.145
+     "start": 3.04,
+     "end": 3.26
     },
     {
      "id": "w8",
      "text": "монеты",
-     "start": 3.145,
-     "end": 3.425
+     "start": 3.24,
+     "end": 3.62
     },
     {
      "id": "w9",
      "text": "отправлены,",
-     "start": 3.665,
-     "end": 4.275
+     "start": 3.56,
+     "end": 4.22
     },
     {
      "id": "w10",
      "text": "и",
-     "start": 4.275,
-     "end": 4.345
+     "start": 4.92,
+     "end": 5.06
     },
     {
      "id": "w11",
      "text": "он",
-     "start": 4.395,
-     "end": 4.545
+     "start": 5.04,
+     "end": 5.22
     },
     {
      "id": "w12",
      "text": "выдаст",
-     "start": 4.545,
-     "end": 5.055
+     "start": 5.2,
+     "end": 5.62
     },
     {
      "id": "w13",
      "text": "монеты",
-     "start": 5.335,
-     "end": 5.585
+     "start": 5.6,
+     "end": 6.02
     },
     {
      "id": "w14",
      "text": "на",
-     "start": 5.655,
-     "end": 5.795
+     "start": 5.96,
+     "end": 6.14
     },
     {
      "id": "w15",
      "text": "другой",
-     "start": 5.795,
-     "end": 6.116
+     "start": 6.12,
+     "end": 6.5
     },
     {
      "id": "w16",
      "text": "стороне.",
-     "start": 6.016,
-     "end": 6.116
+     "start": 6.48,
+     "end": 6.94
     }
    ]
   },
   {
    "frame": 4,
    "path": "assets/voice/04.wav",
-   "duration_s": 3.839,
+   "duration_s": 3.967,
    "words": [
     {
      "id": "w0",
      "text": "Хакер",
-     "start": 0.199,
-     "end": 0.489
+     "start": 0.04,
+     "end": 0.46
     },
     {
      "id": "w1",
      "text": "находит",
-     "start": 0.489,
-     "end": 0.969
+     "start": 0.44,
+     "end": 0.9
     },
     {
      "id": "w2",
      "text": "дыру",
-     "start": 0.969,
-     "end": 1.229
+     "start": 0.92,
+     "end": 1.26
     },
     {
      "id": "w3",
      "text": "в",
-     "start": 1.229,
-     "end": 1.299
+     "start": 1.36,
+     "end": 1.5
     },
     {
      "id": "w4",
      "text": "том,",
-     "start": 1.299,
-     "end": 1.629
+     "start": 1.52,
+     "end": 1.74
     },
     {
      "id": "w5",
      "text": "как",
-     "start": 1.629,
-     "end": 1.829
+     "start": 1.72,
+     "end": 1.94
     },
     {
      "id": "w6",
      "text": "мост",
-     "start": 1.829,
-     "end": 2.099
+     "start": 1.96,
+     "end": 2.3
     },
     {
      "id": "w7",
      "text": "проверяет",
-     "start": 2.099,
-     "end": 2.709
+     "start": 2.28,
+     "end": 2.82
     },
     {
      "id": "w8",
      "text": "эти",
-     "start": 2.709,
-     "end": 2.859
+     "start": 2.84,
+     "end": 3.06
     },
     {
      "id": "w9",
      "text": "доказательства.",
-     "start": 3.109,
-     "end": 3.639
+     "start": 3.08,
+     "end": 3.86
     }
    ]
   },
   {
    "frame": 5,
    "path": "assets/voice/05.wav",
-   "duration_s": 6.16,
+   "duration_s": 5.493,
    "words": [
     {
      "id": "w0",
      "text": "Он",
-     "start": 0.06,
-     "end": 0.14
+     "start": 0.04,
+     "end": 0.22
     },
     {
      "id": "w1",
      "text": "подделывает",
-     "start": 0.14,
-     "end": 0.94
+     "start": 0.2,
+     "end": 0.86
     },
     {
      "id": "w2",
      "text": "доказательство.",
-     "start": 0.94,
-     "end": 2.15
+     "start": 0.86,
+     "end": 1.84
     },
     {
      "id": "w3",
      "text": "Мост",
-     "start": 2.15,
-     "end": 2.46
+     "start": 1.84,
+     "end": 2.22
     },
     {
      "id": "w4",
      "text": "верит.",
-     "start": 2.46,
-     "end": 3
+     "start": 2.24,
+     "end": 2.58
     },
     {
      "id": "w5",
      "text": "И",
-     "start": 3,
-     "end": 3.08
+     "start": 2.64,
+     "end": 2.78
     },
     {
      "id": "w6",
      "text": "выпускает",
-     "start": 3.08,
-     "end": 3.86
+     "start": 2.84,
+     "end": 3.42
     },
     {
      "id": "w7",
      "text": "миллион",
-     "start": 3.86,
-     "end": 4.5
+     "start": 3.44,
+     "end": 3.94
     },
     {
      "id": "w8",
      "text": "BNB.",
-     "start": 4.5,
-     "end": 5.32
+     "start": 3.94,
+     "end": 4.68
     },
     {
      "id": "w9",
      "text": "Из",
-     "start": 5.42,
-     "end": 5.47
+     "start": 4.68,
+     "end": 4.86
     },
     {
      "id": "w10",
      "text": "воздуха.",
-     "start": 5.46,
-     "end": 6
+     "start": 4.92,
+     "end": 5.38
     }
    ]
   },
   {
    "frame": 6,
    "path": "assets/voice/06.wav",
-   "duration_s": 3.434,
+   "duration_s": 2.741,
    "words": [
     {
      "id": "w0",
      "text": "Потом",
      "start": 0,
-     "end": 0.364
+     "end": 0.34
     },
     {
      "id": "w1",
      "text": "он",
-     "start": 0.364,
-     "end": 0.603
+     "start": 0.32,
+     "end": 0.5
     },
     {
      "id": "w2",
      "text": "делает",
-     "start": 0.603,
-     "end": 1.343
+     "start": 0.52,
+     "end": 0.86
     },
     {
      "id": "w3",
      "text": "это",
-     "start": 1.343,
-     "end": 1.703
+     "start": 0.84,
+     "end": 1.1
     },
     {
      "id": "w4",
      "text": "снова.",
-     "start": 1.743,
-     "end": 2.703
+     "start": 1.24,
+     "end": 1.66
     },
     {
      "id": "w5",
      "text": "Ещё",
-     "start": 2.703,
-     "end": 3.074
+     "start": 1.8,
+     "end": 2.06
     },
     {
      "id": "w6",
      "text": "миллион.",
-     "start": 3.074,
-     "end": 3.434
+     "start": 2.12,
+     "end": 2.66
     }
    ]
   },
   {
    "frame": 7,
    "path": "assets/voice/07.wav",
-   "duration_s": 5.604,
+   "duration_s": 4.981,
    "words": [
     {
      "id": "w0",
      "text": "Два",
-     "start": 0.149,
-     "end": 0.479
+     "start": 0.04,
+     "end": 0.3
     },
     {
      "id": "w1",
      "text": "миллиона",
-     "start": 0.479,
-     "end": 1.429
+     "start": 0.32,
+     "end": 0.86
     },
     {
      "id": "w2",
      "text": "BNB.",
-     "start": 1.429,
-     "end": 2.509
+     "start": 0.86,
+     "end": 1.48
     },
     {
      "id": "w3",
      "text": "На",
-     "start": 2.509,
-     "end": 2.689
+     "start": 1.48,
+     "end": 1.66
     },
     {
      "id": "w4",
      "text": "бумаге",
-     "start": 2.689,
-     "end": 3.229
+     "start": 1.64,
+     "end": 2.06
     },
     {
      "id": "w5",
      "text": "больше",
-     "start": 3.229,
-     "end": 3.579
+     "start": 2.24,
+     "end": 2.66
     },
     {
      "id": "w6",
      "text": "пятисот",
-     "start": 3.579,
-     "end": 3.976
+     "start": 2.64,
+     "end": 3.14
     },
     {
      "id": "w7",
      "text": "шестидесяти",
-     "start": 3.976,
-     "end": 4.599
+     "start": 3.16,
+     "end": 3.82
     },
     {
      "id": "w8",
      "text": "миллионов",
-     "start": 4.599,
-     "end": 5.209
+     "start": 3.8,
+     "end": 4.38
     },
     {
      "id": "w9",
      "text": "долларов.",
-     "start": 5.489,
-     "end": 5.604
+     "start": 4.36,
+     "end": 4.9
     }
    ]
   },
   {
    "frame": 8,
    "path": "assets/voice/08.wav",
-   "duration_s": 4.787,
+   "duration_s": 4.106,
    "words": [
     {
      "id": "w0",
      "text": "Теперь",
-     "start": 0.02,
-     "end": 0.41
+     "start": 0.04,
+     "end": 0.42
     },
     {
      "id": "w1",
      "text": "их",
-     "start": 0.41,
-     "end": 0.55
+     "start": 0.4,
+     "end": 0.58
     },
     {
      "id": "w2",
      "text": "нужно",
-     "start": 0.55,
+     "start": 0.6,
      "end": 0.9
     },
     {
      "id": "w3",
      "text": "вывести,",
-     "start": 0.9,
-     "end": 1.49
+     "start": 0.92,
+     "end": 1.38
     },
     {
      "id": "w4",
      "text": "пока",
-     "start": 1.65,
-     "end": 1.81
+     "start": 1.36,
+     "end": 1.62
     },
     {
      "id": "w5",
      "text": "никто",
-     "start": 1.81,
-     "end": 2.14
+     "start": 1.64,
+     "end": 1.98
     },
     {
      "id": "w6",
      "text": "не",
-     "start": 2.14,
-     "end": 2.27
+     "start": 2.44,
+     "end": 2.62
     },
     {
      "id": "w7",
      "text": "заметил.",
-     "start": 2.27,
-     "end": 2.96
+     "start": 2.6,
+     "end": 3.1
     },
     {
      "id": "w8",
      "text": "Часть",
-     "start": 2.98,
-     "end": 3.63
+     "start": 3.12,
+     "end": 3.46
     },
     {
      "id": "w9",
      "text": "шестая.",
-     "start": 3.69,
-     "end": 4.46
+     "start": 3.48,
+     "end": 3.98
     }
    ]
   }

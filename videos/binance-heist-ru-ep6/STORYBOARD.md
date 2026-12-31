@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 5.793s
+- duration: 5.164s
 - transition_in: cut
 - status: animated
 - voiceover: "Хакер начинает выводить BNB в другие блокчейны. Эфириум. Полигон. Аваланч."
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 5.312s
+- duration: 6.305s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И тогда Binance делает почти немыслимое. Просит валидаторов остановить весь блокчейн."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 5.497s
+- duration: 4.535s
 - transition_in: crossfade
 - status: animated
 - voiceover: "BNB Chain встаёт. Ни блоков. Ни транзакций. Всё заморожено."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 7.167s
+- duration: 7.404s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Большая часть добычи, около четырёхсот тридцати миллионов долларов, застряла в кошельке хакера. Её не сдвинуть."
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 4.994s
+- duration: 3.841s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Но около ста миллионов уже успели уйти в другие сети."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 4.289s
+- duration: 4.225s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Примерно через неделю хардфорк закрывает дыру. Мост починен."
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 6.054s
+- duration: 6.455s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Критики спрашивают: если одна компания может остановить блокчейн, насколько он децентрализован?"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 5.515s
+- duration: 5.751s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Два ограбления. Одно чуть не переписало историю. Другое напечатало деньги из воздуха."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 7.909s
+- duration: 8.093s
 - transition_in: crossfade
 - status: animated
 - voiceover: "В девятнадцатом откат отвергли. В двадцать втором цепочку остановили. А ты бы что выбрал? Подписывайся на следующее ограбление."
