@@ -10,7 +10,7 @@ Base hashtags: `#crypto #bitcoin #binance #hack #truecrime #shorts`
 | 2 | They didn't hack Binance. They hacked YOU. | Phishing, viruses, API keys, 2FA codes — and months of patience. |
 | 3 | Who pays for a $40M robbery? | Binance's SAFU fund covered every coin. Then CZ had a dangerous idea… |
 | 4 | Binance almost rewrote Bitcoin's history | The rollback idea that made the crypto world explode. |
-| 5 | $570M printed out of thin air | 2022: a forged proof tricks the BNB bridge into minting 2 million BNB. |
+| 5 | $560M printed out of thin air | 2022: a forged proof tricks the BNB bridge into minting 2 million BNB. |
 | 6 | They stopped the entire blockchain | $430M trapped, ~$100M escaped. Was halting the chain the right call? |
 
 Extra per part: 1 `#hotwallet` · 2 `#phishing #cybersecurity` · 3 `#safu` · 4 `#blockchain` · 5 `#bnb #defi` · 6 `#bnbchain`
