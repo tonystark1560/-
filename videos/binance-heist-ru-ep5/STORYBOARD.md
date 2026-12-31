@@ -12,7 +12,7 @@ music: none
 - duration: 6.743s
 - transition_in: cut
 - status: animated
-- voiceover: "Шестое октября две тысячи двадцать второго. Новый вор. И этот не крадёт деньги. Он их печатает."
+- voiceover: "Шестое октября две тысячи двадцать второго. Новый вор! И он не крадёт деньги. Фу, прошлый век! Он их… печатает!"
 - src: compositions/frames/01-scene-1.html
 
 ## Frame 2 — Scene 2
@@ -21,7 +21,7 @@ music: none
 - duration: 6.636s
 - transition_in: crossfade
 - status: animated
-- voiceover: "У Binance есть свой блокчейн, BNB Chain. И мост, который перегоняет монеты между двумя её цепочками."
+- voiceover: "У Binance есть свой блокчейн, BNB Chain. И мост, который гоняет монеты между двумя цепочками. Запомни этот мост. Он нам пригодится!"
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3
@@ -30,7 +30,7 @@ music: none
 - duration: 7.489s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Мост работает как автомат. Покажи ему доказательство, что монеты отправлены, и он выдаст монеты на другой стороне."
+- voiceover: "Мост — как автомат с газировкой! Показал чек, что монеты отправлены… получи монеты на той стороне!"
 - src: compositions/frames/03-scene-3.html
 
 ## Frame 4 — Scene 4
@@ -39,7 +39,7 @@ music: none
 - duration: 4.417s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Хакер находит дыру в том, как мост проверяет эти доказательства."
+- voiceover: "И хакер замечает: а чеки-то мост проверяет… так себе! Одним глазом!"
 - src: compositions/frames/04-scene-4.html
 
 ## Frame 5 — Scene 5
@@ -48,7 +48,7 @@ music: none
 - duration: 5.943s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Он подделывает доказательство. Мост верит. И выпускает миллион BNB. Из воздуха."
+- voiceover: "Рисует он фальшивый чек. Мост такой: о, отлично! И выдаёт миллион BNB! Из ниоткуда!"
 - src: compositions/frames/05-scene-5.html
 
 ## Frame 6 — Scene 6
@@ -57,7 +57,7 @@ music: none
 - duration: 3.191s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Потом он делает это снова. Ещё миллион."
+- voiceover: "Думаешь, он остановился? Ага! Ещё чек… ещё миллион!"
 - src: compositions/frames/06-scene-6.html
 
 ## Frame 7 — Scene 7
@@ -66,7 +66,7 @@ music: none
 - duration: 5.431s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Два миллиона BNB. На бумаге больше пятисот шестидесяти миллионов долларов."
+- voiceover: "Два миллиона BNB! Это больше пятисот шестидесяти миллионов долларов! Не вставая со стула!"
 - src: compositions/frames/07-scene-7.html
 
 ## Frame 8 — Scene 8
@@ -75,5 +75,5 @@ music: none
 - duration: 4.556s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Теперь их нужно вывести, пока никто не заметил. Часть шестая."
+- voiceover: "Осталась ерунда: вынести всё это, пока никто не заметил! Как думаешь, успел? Часть шестая!"
 - src: compositions/frames/08-scene-8.html

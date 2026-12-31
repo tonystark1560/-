@@ -3,11 +3,12 @@ word timings from GigaAM ctc aligned onto the script words.
 
 usage: voice_ru.py <project_dir>   (run setup_f5.sh once, stress_ru.py after every script change)
 env: RU_REF (reference wav, under 12 s), RU_REF_TEXT (its text with + stresses), RU_SPEED, NFE, CFG, TAKES
+     PITCH="1.25,1.05": pitch swings x1.25, whole voice x1.05
      REDO="1,5" keeps the existing wavs except those lines, SEED for the redone ones
 """
 import difflib, json, os, re, subprocess, sys, wave
 
-import librosa, numpy as np, onnx_asr, parselmouth, soundfile as sf, torch
+import librosa, numpy as np, onnx_asr, parselmouth, parselmouth.praat, soundfile as sf, torch
 from f5_tts.infer.utils_infer import infer_process, load_model, load_vocoder
 from f5_tts.model import DiT
 
@@ -15,8 +16,9 @@ prj = os.path.abspath(sys.argv[1])
 S = "/home/user/-/.claude/skills/faceless-explainer/scripts"
 F5 = "/home/user/f5"
 REF, REF_TEXT = os.environ["RU_REF"], os.environ["RU_REF_TEXT"].strip() + " "
-SPEED, NFE = float(os.environ.get("RU_SPEED", "1.15")), int(os.environ.get("NFE", 7))
+SPEED, NFE = float(os.environ.get("RU_SPEED", "1.2")), int(os.environ.get("NFE", 7))
 CFG, TAKES = float(os.environ.get("CFG", "2.5")), int(os.environ.get("TAKES", 4))
+SWING, RAISE = map(float, os.environ.get("PITCH", "1.25,1.05").split(","))
 SR = 24000
 torch.set_num_threads(4)
 torch.set_grad_enabled(False)
@@ -43,7 +45,7 @@ norm = lambda w: re.sub(r"[^а-яёa-z0-9]", "", w.lower()).replace("ё", "е")
 vpath = lambda n: f"assets/voice/{n:02d}.wav"
 
 
-def tighten(x, sr, cap=.5):
+def tighten(x, sr, cap=.45):
     """shorten pauses inside a line to at most cap seconds"""
     iv = librosa.effects.split(x, top_db=32, frame_length=int(.032 * sr), hop_length=int(.008 * sr))
     keep, pos = [], 0
@@ -54,10 +56,22 @@ def tighten(x, sr, cap=.5):
     return np.concatenate(keep + [x[pos:]])
 
 
+def act(x, sr):
+    """push the pitch swings around the speaker's median, so the read plays rather than reports"""
+    call = parselmouth.praat.call
+    m = call(parselmouth.Sound(x, sr), "To Manipulation", .01, 65, 350)
+    tier = call(m, "Extract pitch tier")
+    mid = float(np.median([call(tier, "Get value at index", i + 1) for i in range(call(tier, "Get number of points"))]))
+    call(tier, "Formula", f"{mid * RAISE}*(self/{mid})^{SWING}")
+    call([tier, m], "Replace pitch tier")
+    return call(m, "Get resynthesis (overlap-add)").values[0]
+
+
 def synth(n, seed=0):
     torch.manual_seed(n * 100 + seed)
     x, sr, _ = infer_process(REF, REF_TEXT, stress[n], tts, vocoder, nfe_step=NFE, cfg_strength=CFG, speed=speed[n], device="cpu")
     x = tighten(librosa.effects.trim(np.asarray(x, dtype=float), top_db=38)[0], sr)
+    x = act(x, sr)
     loud = np.sqrt((x[np.abs(x) > .01] ** 2).mean())
     x = np.concatenate([np.zeros(int(.05 * sr)), np.tanh(x * .16 / loud), np.zeros(int(.12 * sr))])
     sf.write(vpath(n), librosa.resample(x, orig_sr=sr, target_sr=48000), 48000, subtype="PCM_16")
@@ -103,10 +117,10 @@ for n, _ in lines:
             synth(n, seed)
             tw = listen(n)
             sc, lv = score(n, tw), liveliness(n)
-            rank = (sc >= .96, min(lv, 6) if sc >= .96 else sc)
+            rank = (sc >= .96, min(lv, 7) if sc >= .96 else sc)
             if best is None or rank > best[0]:
                 best = (rank, tw, open(vpath(n), "rb").read())
-            if best[0][0] and (best[0][1] >= 4.8 or seed >= seed0 + TAKES - 1):
+            if best[0][0] and (best[0][1] >= 5.3 or seed >= seed0 + TAKES - 1):
                 break
         heard[n] = best[1]
         open(vpath(n), "wb").write(best[2])

@@ -12,7 +12,7 @@ music: none
 - duration: 6.519s
 - transition_in: cut
 - status: animated
-- voiceover: "Одна транзакция. Семь тысяч биткоинов. Сорок миллионов долларов. Исчезли одним кликом."
+- voiceover: "А вы знали, что можно украсть сорок миллионов долларов… одним кликом? Семь тысяч биткоинов! Щёлк — и нету!"
 - src: compositions/frames/01-scene-1.html
 
 ## Frame 2 — Scene 2
@@ -21,7 +21,7 @@ music: none
 - duration: 8.343s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Седьмое мая две тысячи девятнадцатого. Binance, крупнейшая криптобиржа на планете. Миллионы пользователей. Миллиарды в монетах."
+- voiceover: "Седьмое мая две тысячи девятнадцатого. Binance — самая большая криптобиржа на планете! Миллионы людей! Миллиарды в монетах! Ну что может пойти не так?"
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3
@@ -30,7 +30,7 @@ music: none
 - duration: 7.905s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Большая часть монет спит в холодных кошельках. Офлайн. Недоступно. Но часть живёт в горячем кошельке, онлайн, для выводов."
+- voiceover: "Почти все монеты дрыхнут в холодных кошельках. Офлайн, не подберёшься! А мелочь на расходы лежит в горячем, онлайн. Ну… как мелочь."
 - src: compositions/frames/03-scene-3.html
 
 ## Frame 4 — Scene 4
@@ -39,7 +39,7 @@ music: none
 - duration: 7.072s
 - transition_in: crossfade
 - status: animated
-- voiceover: "В семнадцать пятнадцать горячий кошелёк отправляет один вывод. Семь тысяч семьдесят четыре биткоина."
+- voiceover: "И вот, семнадцать пятнадцать. Горячий кошелёк такой: держите! И отправляет семь тысяч семьдесят четыре биткоина!"
 - src: compositions/frames/04-scene-4.html
 
 ## Frame 5 — Scene 5
@@ -48,7 +48,7 @@ music: none
 - duration: 4.599s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Около двух процентов всех биткоинов Binance. Одним движением."
+- voiceover: "Это два процента всех биткоинов биржи! Одним движением! Люди носки медленнее теряют!"
 - src: compositions/frames/05-scene-5.html
 
 ## Frame 6 — Scene 6
@@ -57,7 +57,7 @@ music: none
 - duration: 5.569s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Система безопасности его не останавливает. Транзакция выглядит совершенно обычной."
+- voiceover: "А охрана? А система безопасности посмотрела и сказала: ну… вроде нормально! Проходите!"
 - src: compositions/frames/06-scene-6.html
 
 ## Frame 7 — Scene 7
@@ -66,7 +66,7 @@ music: none
 - duration: 6.679s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Binance замораживает все пополнения и все выводы. У миллионов людей деньги внезапно заблокированы."
+- voiceover: "Binance в панике замораживает всё: и пополнения, и выводы! Миллионы людей смотрят на свои деньги… через стекло!"
 - src: compositions/frames/07-scene-7.html
 
 ## Frame 8 — Scene 8
@@ -75,7 +75,7 @@ music: none
 - duration: 6.856s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Потом заявление. Хакеры получили API-ключи пользователей, коды двухфакторки и, возможно, что-то ещё."
+- voiceover: "Потом выходит заявление: хакеры утащили API-ключи, коды двухфакторки, и… возможно, что-то ещё. Возможно? Очень успокоили!"
 - src: compositions/frames/08-scene-8.html
 
 ## Frame 9 — Scene 9
@@ -84,5 +84,5 @@ music: none
 - duration: 4.343s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Но как ограбить биржу, ни разу её не взломав? Часть вторая."
+- voiceover: "Но как можно обнести биржу, ни разу её не взломав? Казалось бы, бред! А вот и нет! Часть вторая!"
 - src: compositions/frames/09-scene-9.html

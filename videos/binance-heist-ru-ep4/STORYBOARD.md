@@ -12,7 +12,7 @@ music: none
 - duration: 4.727s
 - transition_in: cut
 - status: animated
-- voiceover: "Идея называлась откат. Переписать историю биткоина и стереть кражу."
+- voiceover: "Идея называлась: откат! Берём историю биткоина, переписываем, и… опа! Никакой кражи не было!"
 - src: compositions/frames/01-scene-1.html
 
 ## Frame 2 — Scene 2
@@ -21,7 +21,7 @@ music: none
 - duration: 5.548s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Биткоин — это цепочка блоков. Каждый новый блок намертво закрепляет предыдущие."
+- voiceover: "Смотри. Биткоин — это цепочка блоков. Каждый новый намертво держит старый. Как в дженге: вытащи нижний… и всё!"
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3
@@ -30,7 +30,7 @@ music: none
 - duration: 6.615s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Чтобы стереть кражу, майнерам пришлось бы пересобрать цепочку без неё и обогнать всю остальную сеть."
+- voiceover: "Чтобы стереть кражу, майнерам надо пересобрать цепочку, а потом ещё и обогнать всю остальную сеть! Делов-то!"
 - src: compositions/frames/03-scene-3.html
 
 ## Frame 4 — Scene 4
@@ -39,7 +39,7 @@ music: none
 - duration: 6.828s
 - transition_in: crossfade
 - status: animated
-- voiceover: "CZ говорил об этом открыто, в прямом эфире. Он советовался с разработчиками. Он советовался с майнерами."
+- voiceover: "И CZ на полном серьёзе обсуждает это в прямом эфире! С разработчиками говорил! С майнерами говорил!"
 - src: compositions/frames/04-scene-4.html
 
 ## Frame 5 — Scene 5
@@ -48,7 +48,7 @@ music: none
 - duration: 6.625s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Криптомир взорвался. Переписать биткоин ради одной компании? Это ломает главное обещание биткоина."
+- voiceover: "Криптомир взорвался! Вы там нормальные? Переписать биткоин ради одной компании? Да это ломает вообще всё, ради чего он придуман!"
 - src: compositions/frames/05-scene-5.html
 
 ## Frame 6 — Scene 6
@@ -57,7 +57,7 @@ music: none
 - duration: 6.849s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Обещание такое: если записано, изменить нельзя. Ни банкам. Ни правительствам. Ни крупнейшей бирже планеты."
+- voiceover: "У биткоина одно обещание: записано — значит, навсегда! Банк попросит? Нет! Правительство? Нет! Самая большая биржа? Тоже нет!"
 - src: compositions/frames/06-scene-6.html
 
 ## Frame 7 — Scene 7
@@ -66,7 +66,7 @@ music: none
 - duration: 4.279s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Меньше чем через сутки CZ отступил. Отката не будет."
+- voiceover: "Не прошло и суток, и CZ… сдулся. Ладно, ладно! Никакого отката!"
 - src: compositions/frames/07-scene-7.html
 
 ## Frame 8 — Scene 8
@@ -75,7 +75,7 @@ music: none
 - duration: 4.908s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Он написал, что реестр биткоина — самый неизменяемый реестр на планете."
+- voiceover: "И написал: биткоин — самый неизменяемый реестр на планете! А вчера-то что говорил?"
 - src: compositions/frames/08-scene-8.html
 
 ## Frame 9 — Scene 9
@@ -84,5 +84,5 @@ music: none
 - duration: 7.585s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Семь тысяч биткоинов пропали навсегда. Но самое крупное ограбление Binance было ещё впереди. Часть пятая."
+- voiceover: "Короче, семь тысяч биткоинов пропали навсегда. Но это была… разминка! Главное ограбление Binance ещё впереди! Часть пятая!"
 - src: compositions/frames/09-scene-9.html

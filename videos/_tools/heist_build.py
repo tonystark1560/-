@@ -83,11 +83,44 @@ def ru_frame(f):
     return f
 
 
+# frame -> English cue word -> start of the Russian word it lands on
+CUES = {
+    1: {1: dict(gone="щёлк", forty="сорок"), 2: dict(biggest="самая", millions="миллионы"), 3: dict(cold="холодных", hot="горячем"),
+        4: dict(hot="семнадцать", sends="держите", withdrawal="отправляет", seven="семь", seventy="семьдесят"), 5: dict(one="одним"),
+        6: dict(security="система", normal="нормально"), 7: dict(freezes="замораживает", deposit="пополнения", withdrawal="выводы"),
+        8: dict(statement="заявление", api="api", twofactor="коды", more="что-то"), 9: dict(rob="обнести", part="часть")},
+    2: {1: dict(vault="сейф", keys="ключи", users="пользователей"), 2: dict(phishing="фишинг", fake="пароль"), 3: dict(viruses="вирусы", quietly="записывает"),
+        4: dict(one="аккаунт", api="api", twofactor="коды"), 5: dict(nothing="ничего", waited="ждали"), 6: dict(binance="binance", opportune="самого"),
+        7: dict(many="куча", independent="прикидывается"), 8: dict(moved="погнали", **{"pass": "прошла"}), 9: dict(walked="вышли", part="часть")},
+    3: {1: dict(lose="плачут", **{"not": "чудо"}), 2: dict(safu="safu", secure="защитный"), 3: dict(flowed="кап!", emergency="дождались"),
+        4: dict(covers="safu", no="никто"), 5: dict(frozen="нельзя", week="недели"), 6: dict(api="api", trading="торговать", robot="роботы"),
+        7: dict(crisis="кризис", idea="идея"), 8: dict(what="что", never="никогда", part="часть")},
+    4: {1: dict(rollback="откат", erase="опа"), 2: dict(chain="цепочка", locks="намертво"), 3: dict(miners="майнерам", rebuild="пересобрать", outrun="обогнать"),
+        4: dict(developers="разработчиками", miners="майнерами"), 5: dict(exploded="взорвался", rewrite="переписать", breaks="ломает"),
+        6: dict(promise="обещание", banks="банк", governments="правительство", biggest="биржа"), 7: dict(rollback="отката"), 8: dict(wrote="написал"),
+        9: dict(gone="пропали", biggest="главное", part="часть")},
+    5: {1: dict(new="новый", prints="печатает"), 2: dict(chain="блокчейн", bridge="мост"), 3: dict(proof="чек", releases="получи"), 4: dict(hacker="хакер", flaw="так"),
+        5: dict(forges="фальшивый", believes="отлично", mints="миллион"), 6: dict(again="ещё", million="миллион"), 8: dict(out="вынести", part="часть")},
+    6: {1: dict(moving="раскидывает", ethereum="эфириум", polygon="полигон", avalanche="аваланч"), 2: dict(stop="выключить", validators="валидаторов"),
+        3: dict(halts="встаёт", blocks="блоков", transactions="транзакций", frozen="шнур"), 4: dict(trapped="застревают"), 5: dict(escaped="вынес"),
+        6: dict(hard="хардфорк", patches="починили", week="неделю"), 7: dict(company="компания", decentralized="децентрализованный"),
+        8: dict(history="историю", printed="напечатали"), 9: dict(follow="подписывайся")},
+}
+
+
+def ru_project(root, n):
+    P = RuProject(root, n, f"/home/user/-/channels/crypto-heists/ep{n}.md")
+    for i, m in CUES[n].items():
+        for en, ru in m.items():
+            P.over[(i, en)] = round(next(w["start"] for w in P.words[i] if w["text"].lower().startswith(ru)), 2)
+    return P
+
+
 def build(root, n, lang="en"):
     c, fr = copy.deepcopy(EPS[n])
     if lang == "ru":
         longnight.LABELS.update(LABELS)
-        P = RuProject(root, n, f"/home/user/-/channels/crypto-heists/ep{n}.md")
+        P = ru_project(root, n)
         c = ru_walk(c)
         fr = [ru_frame(f) for f in fr]
     else:
