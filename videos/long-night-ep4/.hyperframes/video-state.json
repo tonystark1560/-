@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "a3bf3f85-13b2-4eb6-95de-9698e6f29ec4",
-  "currentRevision": "c77d7afe-3bbf-4f1c-849c-cf16d15d9880",
+  "currentRevision": "fc636647-45f4-4123-85ab-d79169f71906",
   "pendingChanges": false,
   "files": {
     ".media/manifest.jsonl": {
@@ -165,8 +165,8 @@
       "content": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/d0/d00b7e9586a7ef51cddfff64a5fe7b1730d6f7dc7c2ed163603b3c9373feea2a"
     },
     "compositions/frames/09-beat09.html": {
-      "hash": "50ff8e1a1e3f4f14e22cbb3ab217eddee04fb3cc269036e40562c9cb7243c21b",
-      "content": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/50/50ff8e1a1e3f4f14e22cbb3ab217eddee04fb3cc269036e40562c9cb7243c21b"
+      "hash": "e07e9643700a337d9481ebe29fcf6366659b609d76c4571128a97230011626fd",
+      "content": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/e0/e07e9643700a337d9481ebe29fcf6366659b609d76c4571128a97230011626fd"
     },
     "compositions/frames/10-beat10.html": {
       "hash": "bfefa09fa9405b7904b9e02b5cfedd0127e81f44db828e964bf6b5d1f49c1bda",
@@ -197,8 +197,8 @@
       "content": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/ea/ea061653eb7e560efe5a4b3b586a1f29f8269f5054a34b6fff08043b191dd95a"
     },
     "shots.log": {
-      "hash": "79accee6d91443d8a721b36495fa41c3bbf3fb02031872f88a6f26e1bc55c5c8",
-      "content": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/79/79accee6d91443d8a721b36495fa41c3bbf3fb02031872f88a6f26e1bc55c5c8"
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "voice.log": {
       "hash": "1992988c1a035b934544c75c471edf78106dd37c7a1e1a1336616c0796be44fc",
@@ -324,6 +324,36 @@
           "after": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/ea/ea061653eb7e560efe5a4b3b586a1f29f8269f5054a34b6fff08043b191dd95a"
         }
       }
+    },
+    "f1f251b1-f680-4cd0-9b38-dae6564723c7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798735724977,
+      "endedAt": 1798735724980,
+      "files": {
+        "compositions/frames/09-beat09.html": {
+          "before": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/50/50ff8e1a1e3f4f14e22cbb3ab217eddee04fb3cc269036e40562c9cb7243c21b",
+          "after": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/e0/e07e9643700a337d9481ebe29fcf6366659b609d76c4571128a97230011626fd"
+        }
+      }
+    },
+    "fc636647-45f4-4123-85ab-d79169f71906": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798735725067,
+      "endedAt": 1798735725083,
+      "files": {
+        "shots.log": {
+          "before": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/79/79accee6d91443d8a721b36495fa41c3bbf3fb02031872f88a6f26e1bc55c5c8",
+          "after": "/root/.cache/hyperframes/history/a3bf3f85-13b2-4eb6-95de-9698e6f29ec4/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
     }
   },
   "checks": {
@@ -338,8 +368,8 @@
   },
   "renders": {
     "latest": {
-      "id": "a8f8bd35-19e9-4c84-a812-9161d337622b",
-      "completedAt": 1798729987323,
+      "id": "e2d440ff-9ae9-4da9-a280-75531705ad6f",
+      "completedAt": 1798735977532,
       "output": "/home/user/-/videos/long-night-ep4/renders/raw.mp4",
       "status": "completed",
       "revision": null
