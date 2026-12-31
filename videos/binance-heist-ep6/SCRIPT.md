@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ep6
 
-**Voice:** am_fenrir (Kokoro), speed 1.1
+**Voice:** Chatterbox (voice_cb.py), built-in voice
 
 ---
 

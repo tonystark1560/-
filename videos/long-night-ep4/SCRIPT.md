@@ -1,6 +1,6 @@
 # SCRIPT — long-night-ep4
 
-**Voice:** am_onyx (Kokoro), speed 1.05
+**Voice:** Chatterbox (voice_cb.py), built-in voice
 
 ---
 

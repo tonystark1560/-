@@ -16,3 +16,5 @@ Base hashtags: `#crypto #bitcoin #binance #hack #truecrime #shorts`
 Extra per part: 1 `#hotwallet` · 2 `#phishing #cybersecurity` · 3 `#safu` · 4 `#blockchain` · 5 `#bnb #defi` · 6 `#bnbchain`
 
 Sources: Binance statement (May 7, 2019); CoinDesk / Cointelegraph coverage of the rollback discussion (May 8, 2019); BNB Chain / CNBC / The Block coverage of the BSC Token Hub exploit (Oct 6–7, 2022).
+
+Voice: Chatterbox, MIT licence, no limits on monetization. Sound effects: see `videos/_tools/sfx/CREDITS.md`. The voice is synthetic, so turn on the "AI-generated content" label when you upload to TikTok.

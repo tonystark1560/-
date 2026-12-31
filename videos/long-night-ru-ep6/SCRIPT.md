@@ -1,6 +1,6 @@
 # SCRIPT — long-night-ru-ep6
 
-**Voice:** ru_RU-dmitri (Piper), speed 0.85
+**Voice:** Chatterbox (voice_cb.py), voice from a reference clip, stresses in stress.json
 
 ---
 

@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep5
 
-**Voice:** ESpeech (F5-TTS) from a reference clip, stresses in stress.json
+**Voice:** Chatterbox (voice_cb.py), voice from a reference clip, stresses in stress.json
 
 ---
 

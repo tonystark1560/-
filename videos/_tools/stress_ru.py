@@ -1,7 +1,7 @@
 """Stress marks for Russian narration: SCRIPT.md -> stress.json ({line: text with + before the stressed vowel}).
 
 usage: stress_ru.py <project_dir>...   an existing stress.json is kept
-voice_ru.py speaks stress.json. Direct it there by hand: "..." for a pause, "!" "?!" for a push, "@1.05 " in front for a slower line
+voice_cb.py speaks stress.json. Direct it there by hand: "..." for a pause, "!" "?!" for a push, "@0.85 " in front for more emotion in a line
 """
 import json, os, re, sys
 

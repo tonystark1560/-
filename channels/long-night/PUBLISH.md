@@ -14,3 +14,5 @@ Base hashtags: `#horror #scarystories #survival #alaska #creepy #shorts`
 | 6 | Finale: Sunrise ☀️ | The town's last light is dying. Sunrise is minutes away. How does the long night end? |
 
 Extra per part: 1 `#rulesofthenight` · 2 `#matches` · 3 `#fire` · 4 `#snowmobile` · 5 `#husky #dog` · 6 `#finale #sunrise`
+
+Voice: Chatterbox, MIT licence, no limits on monetization. Art: DreamShaper XL Lightning (openrail++). Sound effects: see `videos/_tools/sfx/CREDITS.md`. The voice and the art are AI-made, so turn on the "AI-generated content" label when you upload to TikTok.
