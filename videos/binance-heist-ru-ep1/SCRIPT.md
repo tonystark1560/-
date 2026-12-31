@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep1
 
-**Voice:** XTTS-v2 from a reference clip, tempo 1.15
+**Voice:** ESpeech (F5-TTS) from a reference clip, stresses in stress.json
 
 ---
 
@@ -38,4 +38,4 @@
 
 ## Line 9 — scene-9 (Frame 9)
 
-    Но как ограбить биржу, ни разу в неё не взломавшись? Часть вторая.
+    Но как ограбить биржу, ни разу её не взломав? Часть вторая.
