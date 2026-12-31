@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Beat04
 
 - scene: see .hyperframes/gen.py
-- duration: 7.596s
+- duration: 7.265s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Рут собирает последние свечи. Коул берёт последние три фальшфейера. Бэр едет в санях, уши торчком."

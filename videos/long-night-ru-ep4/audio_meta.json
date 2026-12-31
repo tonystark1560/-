@@ -260,97 +260,97 @@
   {
    "frame": 4,
    "path": "assets/voice/04.wav",
-   "duration_s": 7.146,
+   "duration_s": 6.815,
    "words": [
     {
      "id": "w0",
      "text": "Рут",
-     "start": 0.08,
-     "end": 0.42
+     "start": 0.12,
+     "end": 0.46
     },
     {
      "id": "w1",
      "text": "собирает",
-     "start": 0.4,
-     "end": 0.86
+     "start": 0.48,
+     "end": 0.94
     },
     {
      "id": "w2",
      "text": "последние",
-     "start": 0.88,
-     "end": 1.42
+     "start": 0.92,
+     "end": 1.46
     },
     {
      "id": "w3",
      "text": "свечи.",
-     "start": 1.4,
+     "start": 1.44,
      "end": 1.78
     },
     {
      "id": "w4",
      "text": "Коул",
-     "start": 2.04,
-     "end": 2.42
+     "start": 1.78,
+     "end": 2.28
     },
     {
      "id": "w5",
      "text": "берёт",
-     "start": 2.4,
-     "end": 2.74
+     "start": 2.28,
+     "end": 2.62
     },
     {
      "id": "w6",
      "text": "последние",
-     "start": 2.68,
-     "end": 3.22
+     "start": 2.56,
+     "end": 3.1
     },
     {
      "id": "w7",
      "text": "три",
-     "start": 3.16,
-     "end": 3.42
+     "start": 3.04,
+     "end": 3.26
     },
     {
      "id": "w8",
      "text": "фальшфейера.",
-     "start": 3.42,
-     "end": 4.364
+     "start": 3.24,
+     "end": 3.98
     },
     {
      "id": "w9",
      "text": "Бэр",
-     "start": 4.364,
-     "end": 4.6
+     "start": 3.98,
+     "end": 4.44
     },
     {
      "id": "w10",
      "text": "едет",
-     "start": 4.6,
-     "end": 4.86
+     "start": 4.44,
+     "end": 4.7
     },
     {
      "id": "w11",
      "text": "в",
-     "start": 4.84,
-     "end": 4.98
+     "start": 4.68,
+     "end": 4.82
     },
     {
      "id": "w12",
      "text": "санях,",
-     "start": 4.96,
-     "end": 5.34
+     "start": 4.8,
+     "end": 5.14
     },
     {
      "id": "w13",
      "text": "уши",
-     "start": 5.4,
-     "end": 5.66
+     "start": 5.2,
+     "end": 5.46
     },
     {
      "id": "w14",
      "text": "торчком.",
-     "start": 5.64,
-     "end": 6.22
+     "start": 5.44,
+     "end": 5.98
     }
    ]
   },
