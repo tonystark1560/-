@@ -102,6 +102,21 @@ SHOTS = {
 NEG = "daylight, daytime, sun, photo, text, watermark, signature, logo, frame, border, blurry, deformed, extra limbs, extra fingers, bad anatomy, street lamp"
 
 
+# shots drawn again to sit next to p3f01a, the picture the whole series is matched to: fine ink lines, thin rim light, deep black, muted sepia
+FINE = "dark ink graphic novel illustration, fine ink linework, thin rim light, deep black shadows, muted sepia palette, night"
+REDO = {
+    "p1f02a": "tiny log cabin under huge snowy mountains, last pale light of sunset behind the peaks, long shadows",
+    "p1f09b": f"{COLE} aiming a flare gun up at the sky, red sparks and red smoke from the barrel, snowy yard, black forest",
+    "p2f02a": "wooden table with matchbox, candles, old oil lantern and batteries, warm lantern light, dark cabin",
+    "p2f08a": f"drawn comic close up of one {RUTH}, whispering, scared, lit from below by a candle, black window behind",
+    "p3f10a": f"drawn comic close up of one {RUTH}, laughing with relief, pale floodlight, snowy yard",
+    "p4f07a": f"{ONE}, glowing eyes, running between black pine trees in a snowy forest, side view, pale moonlight fog behind",
+    "p4f09b": f"drawn comic close up of one {RUTH}, screaming in terror, wide open mouth, darkness, falling snow",
+    "p5f04a": f"drawn comic portrait of one {RUTH}, reaching out one hand to stop someone, alarmed, dim red light, black snowy forest",
+    "p6f09a": "old wristwatch on a man's wrist, green parka sleeve, warm firelight, black background, close up",
+}
+
+
 def jobs():
     out = {}
     for part, frames in SHOTS.items():
@@ -113,7 +128,10 @@ def jobs():
                     j["neg"] = "photo, text, watermark, signature, logo, frame, border, blurry, deformed, people"
                 elif "alien silhouette" in p and not any(who in p for who in (BEAR, RUTH, COLE)):
                     j["neg"] = "clothes, suit, jacket, trousers, shoes, robe, hood, veil, dress, eyes, animal, horns, " + NEG
-                out[f"p{part}f{i:02d}{'ab'[k]}"] = j
+                name = f"p{part}f{i:02d}{'ab'[k]}"
+                if name in REDO:
+                    j["p"], j["seed"] = f"{REDO[name]}, {FINE}", j["seed"] + 9000
+                out[name] = j
     return out
 
 

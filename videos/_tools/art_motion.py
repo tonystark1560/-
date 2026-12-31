@@ -1,6 +1,7 @@
 """Turn a painted still into a living shot: depth parallax camera move, floating snow/embers/dust, light flicker.
 
-usage: art_motion.py <jobs.json>    jobs = [{"img":, "out":, "dur": s, "look": "snow|ember|dust|none", "seed": n, "strobe": 0..1}]
+usage: art_motion.py <jobs.json>    jobs = [{"img":, "out":, "dur": s, "look": "snow|ember|dust|none", "seed": n, "anim": clip.mp4, "kind": "act|loop"}]
+With "anim" (a clip from animate.py) the painted picture itself moves; without it the still gets a depth parallax.
 Runs in /home/user/img (torch, transformers, cv2). Depth: Depth-Anything-V2-Small (Apache-2.0), cached next to the still as .depth.png
 """
 import json, math, os, subprocess, sys
@@ -44,13 +45,65 @@ def sprites(look, rng):
     return out
 
 
+def grade(f):
+    """one muted sepia ink palette for the whole series: colours at 42 %, shadows and paper pulled to warm brown; fire, flares and aurora stay readable"""
+    y = (f * np.array([.114, .587, .299], np.float32)).sum(-1, keepdims=True)
+    return (y + (f - y) * .42) * np.array([.80, .96, 1.06], np.float32)
+
+
+class Clip:
+    """a generated clip as a function of time: drawn frames stretched over the shot, in-betweens by optical flow; "loop" repeats with a soft seam"""
+    LOOP_FPS, SEAM = 14, 7
+
+    def __init__(self, j):
+        cap, self.fr = cv2.VideoCapture(j["anim"]), []
+        while True:
+            ok, f = cap.read()
+            if not ok:
+                break
+            self.fr.append(f)
+        self.loop, self.dur, self.pair = j.get("kind") == "loop", j["dur"], None
+        self.flow = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+        self.grid = np.stack(np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32)), -1)
+
+    def between(self, p):
+        i = min(int(p), len(self.fr) - 2)
+        a = p - i
+        if a < .04:
+            return self.fr[i].astype(np.float32)
+        if a > .96:
+            return self.fr[i + 1].astype(np.float32)
+        if self.pair is None or self.pair[0] != i:
+            g = [cv2.resize(cv2.cvtColor(x, cv2.COLOR_BGR2GRAY), (W // 3, H // 3), interpolation=cv2.INTER_AREA) for x in self.fr[i:i + 2]]
+            self.pair = (i, *[cv2.resize(self.flow.calc(g[k], g[1 - k], None), (W, H)) * 3 for k in (0, 1)])
+        A = cv2.remap(self.fr[i], self.grid - self.pair[1] * a, None, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        B = cv2.remap(self.fr[i + 1], self.grid - self.pair[2] * (1 - a), None, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        # a hard-ish hand-over keeps the ink lines single where the two warps disagree
+        w = min(max((a - .5) * 2.2 + .5, 0), 1)
+        return cv2.addWeighted(A, 1 - w, B, w, 0).astype(np.float32)
+
+    def at(self, t):
+        last = len(self.fr) - 1
+        if not self.loop:
+            return self.between(min(t / max(.1, self.dur - .1), 1) * last)
+        span = last - self.SEAM
+        p = t * self.LOOP_FPS % span
+        f = self.between(p + self.SEAM) if p >= self.SEAM or t * self.LOOP_FPS < span else None
+        if f is None:  # the tail of the last round melts into the head of the next one
+            u = p / self.SEAM
+            f = self.between(p + self.SEAM) * u + self.between(min(p + self.SEAM + span, last)) * (1 - u)
+        return f
+
+
 def shot(j):
-    img = cv2.imread(j["img"])
-    s = max(W / img.shape[1], H / img.shape[0])
-    img = cv2.resize(img, None, fx=s, fy=s, interpolation=cv2.INTER_LANCZOS4)
-    y0, x0 = (img.shape[0] - H) // 2, (img.shape[1] - W) // 2
-    img = img[y0:y0 + H, x0:x0 + W]
-    dm = depth(j["img"])
+    clip = Clip(j) if j.get("anim") else None
+    if not clip:
+        img = cv2.imread(j["img"])
+        s = max(W / img.shape[1], H / img.shape[0])
+        img = cv2.resize(img, None, fx=s, fy=s, interpolation=cv2.INTER_LANCZOS4)
+        y0, x0 = (img.shape[0] - H) // 2, (img.shape[1] - W) // 2
+        img = img[y0:y0 + H, x0:x0 + W]
+        dm = depth(j["img"])
     rng = np.random.default_rng(j["seed"])
     n = math.ceil(j["dur"] * FPS)
     gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
@@ -68,12 +121,17 @@ def shot(j):
     for k in range(n):
         t = k / FPS
         u = k / max(1, n - 1)
+        if clip:  # the characters move by themselves: only a slow push of the camera
+            z = 1.0 + .06 * (u if zin else 1 - u)
+            f = cv2.warpAffine(clip.at(t), np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         z = 1.06 + .10 * (u if zin else 1 - u)
         px = side * (u - .5) * 62                     # pixels of travel between far and near
         py = math.sin(t * .9) * 5
-        mx = (gx - W / 2) / z + W / 2 + (dm - .45) * px
-        my = (gy - H * .45) / z + H * .45 + (dm - .45) * (py - 26 * (u - .5))
-        f = cv2.remap(img, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+        if not clip:
+            mx = (gx - W / 2) / z + W / 2 + (dm - .45) * px
+            my = (gy - H * .45) / z + H * .45 + (dm - .45) * (py - 26 * (u - .5))
+            f = cv2.remap(img, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+        f = grade(f)
         flick = .82 * flick + .18 * rng.normal(0, .16)
         f *= vig * (1 + flick)
         layer = np.zeros((H, W), np.uint8)
@@ -93,7 +151,7 @@ def shot(j):
 
 
 for j in json.load(open(sys.argv[1])):
-    if os.path.exists(j["out"]) and os.path.getmtime(j["out"]) > os.path.getmtime(j["img"]) and not os.environ.get("FORCE"):
+    if os.path.exists(j["out"]) and os.path.getmtime(j["out"]) > os.path.getmtime(j.get("anim") or j["img"]) and not os.environ.get("FORCE"):
         continue
     shot(j)
     print(os.path.basename(j["out"]), j["dur"], flush=True)
