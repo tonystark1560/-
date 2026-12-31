@@ -39,7 +39,7 @@ music: none
 - duration: 6.445s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Cole does the math. Twenty minutes of fuel. Two flares. Four candles. And a snowmachine with a full tank."
+- voiceover: "Cole does the math. Twenty minutes of fuel. Two flares. Three candles. And a snowmachine with a full tank."
 - src: compositions/frames/04-beat04.html
 
 ## Frame 5 — Beat05

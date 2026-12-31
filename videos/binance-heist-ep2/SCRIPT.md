@@ -6,36 +6,36 @@
 
 ## Line 1 — scene-1 (Frame 1)
 
-    The hackers didn't break the vault. They borrowed the keys. From the users.
+    The hackers never even touched the vault! Why bother? They just took the keys! From the users themselves!
 
 ## Line 2 — scene-2 (Frame 2)
 
-    Phishing sites. Fake login pages that looked exactly like the real one.
+    First, phishing. They build a fake site that looks exactly like the real one, and you type in your own password! Beautiful!
 
 ## Line 3 — scene-3 (Frame 3)
 
-    Viruses on laptops, quietly copying everything people typed.
+    Then, viruses. One sits in your laptop, very quietly… and writes down everything you type! Yes. Even that!
 
 ## Line 4 — scene-4 (Frame 4)
 
-    One by one, they collected accounts. API keys, the robot keys that let programs trade for you. And two-factor codes.
+    And so it goes, one account at a time! API keys, that's when a robot trades for you. Two-factor codes! They collected them like Pokemon!
 
 ## Line 5 — scene-5 (Frame 5)
 
-    Then they did the hardest thing in crime. Nothing. They waited.
+    And then they did the hardest thing a person with millions can do. Nothing! They just sat there… and waited.
 
 ## Line 6 — scene-6 (Frame 6)
 
-    Binance later said the hackers had the patience to wait, and struck at the most opportune time.
+    Binance later said the hackers had the patience to wait for the most opportune moment! I don't have the patience to wait for a bus!
 
 ## Line 7 — scene-7 (Frame 7)
 
-    Many accounts, each looking independent. Each acting like an ordinary user.
+    So many accounts, and each one pretends to be a normal, independent person! Hi! I'm Kevin! Just looking around!
 
 ## Line 8 — scene-8 (Frame 8)
 
-    Then, all at once, they moved. One transaction, built to pass every security check.
+    And then, all at once… they moved! One transaction, built so cleverly that it managed to pass every single check!
 
 ## Line 9 — scene-9 (Frame 9)
 
-    Seven thousand bitcoin walked out the front door. Part 3: who pays for it?
+    Seven thousand Bitcoin walked right out the front door. They even said goodbye! So who's paying for all this? Part three!

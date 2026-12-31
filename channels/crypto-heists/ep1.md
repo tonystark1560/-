@@ -4,22 +4,22 @@
 
 ## Сценарий
 
-One transaction. Seven thousand bitcoin. Forty million dollars. Gone in a single click.
+Did you know you can steal forty million dollars… with one click? Seven thousand Bitcoin. Click. And it's gone!
 
-May 7th, 2019. Binance, the biggest crypto exchange on Earth. Millions of users. Billions in coins.
+May 7th, 2019. Binance is the biggest crypto exchange on Earth. Millions of users! Billions in coins! What could possibly go wrong?
 
-Most of those coins sleep in cold wallets. Offline. Unreachable. But some live in the hot wallet, online, ready for withdrawals.
+Most of those coins nap in cold wallets. Offline. Good luck touching those! The pocket change sits in the hot wallet, online. You know… pocket change.
 
-At 17:15, the hot wallet sends out one withdrawal. Seven thousand and seventy-four bitcoin.
+And then, 17:15. The hot wallet goes: sure, here you go! And sends one little withdrawal. Seven thousand and seventy-four Bitcoin!
 
-About two percent of all the bitcoin Binance holds. In one move.
+That's about two percent of all the Bitcoin Binance has! In one move! I lose socks slower than that!
 
-The security system doesn't stop it. The transaction looks completely normal.
+And security? The system took one look and said… yeah, looks normal! Come on through!
 
-Binance freezes every deposit and every withdrawal. For millions of users, the money is suddenly locked.
+Binance panics and freezes every deposit and every withdrawal! Millions of people are staring at their own money… through a window!
 
-Then the statement. Hackers got user API keys, two-factor codes, and maybe more.
+Then comes the statement: hackers got API keys, two-factor codes, and… maybe more. Maybe? Wow. Very comforting!
 
-But how do you rob an exchange without ever breaking into it? Part 2.
+But how do you rob an exchange without ever breaking in? Sounds impossible, right? Nope! Part two!
 
 ---

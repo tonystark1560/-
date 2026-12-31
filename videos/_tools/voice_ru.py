@@ -3,7 +3,7 @@ word timings from GigaAM ctc aligned onto the script words.
 
 usage: voice_ru.py <project_dir>   (run setup_f5.sh once, stress_ru.py after every script change)
 env: RU_REF (reference wav, under 12 s), RU_REF_TEXT (its text with + stresses), RU_SPEED, NFE, CFG, TAKES
-     PITCH="1.25,1.05": pitch swings x1.25, whole voice x1.05
+     PITCH="1.1,1": stretch the pitch swings; off by default, resynthesis sounds robotic
      REDO="1,5" keeps the existing wavs except those lines, SEED for the redone ones
 """
 import difflib, json, os, re, subprocess, sys, wave
@@ -16,9 +16,9 @@ prj = os.path.abspath(sys.argv[1])
 S = "/home/user/-/.claude/skills/faceless-explainer/scripts"
 F5 = "/home/user/f5"
 REF, REF_TEXT = os.environ["RU_REF"], os.environ["RU_REF_TEXT"].strip() + " "
-SPEED, NFE = float(os.environ.get("RU_SPEED", "1.2")), int(os.environ.get("NFE", 7))
-CFG, TAKES = float(os.environ.get("CFG", "2.5")), int(os.environ.get("TAKES", 4))
-SWING, RAISE = map(float, os.environ.get("PITCH", "1.25,1.05").split(","))
+SPEED, NFE = float(os.environ.get("RU_SPEED", "1.08")), int(os.environ.get("NFE", 32))
+CFG, TAKES = float(os.environ.get("CFG", "2")), int(os.environ.get("TAKES", 2))
+SWING, RAISE = map(float, os.environ.get("PITCH", "1,1").split(","))
 SR = 24000
 torch.set_num_threads(4)
 torch.set_grad_enabled(False)
@@ -71,9 +71,10 @@ def synth(n, seed=0):
     torch.manual_seed(n * 100 + seed)
     x, sr, _ = infer_process(REF, REF_TEXT, stress[n], tts, vocoder, nfe_step=NFE, cfg_strength=CFG, speed=speed[n], device="cpu")
     x = tighten(librosa.effects.trim(np.asarray(x, dtype=float), top_db=38)[0], sr)
-    x = act(x, sr)
+    if (SWING, RAISE) != (1, 1):
+        x = act(x, sr)
     loud = np.sqrt((x[np.abs(x) > .01] ** 2).mean())
-    x = np.concatenate([np.zeros(int(.05 * sr)), np.tanh(x * .16 / loud), np.zeros(int(.12 * sr))])
+    x = np.concatenate([np.zeros(int(.05 * sr)), x * min(.14 / loud, .95 / np.abs(x).max()), np.zeros(int(.12 * sr))])
     sf.write(vpath(n), librosa.resample(x, orig_sr=sr, target_sr=48000), 48000, subtype="PCM_16")
 
 
@@ -120,7 +121,7 @@ for n, _ in lines:
             rank = (sc >= .96, min(lv, 7) if sc >= .96 else sc)
             if best is None or rank > best[0]:
                 best = (rank, tw, open(vpath(n), "rb").read())
-            if best[0][0] and (best[0][1] >= 5.3 or seed >= seed0 + TAKES - 1):
+            if best[0][0] and (best[0][1] >= 4.2 or seed >= seed0 + TAKES - 1):
                 break
         heard[n] = best[1]
         open(vpath(n), "wb").write(best[2])

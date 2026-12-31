@@ -4,20 +4,20 @@
 
 ## Сценарий
 
-October 6th, 2022. A new thief. And this one doesn't steal money. He prints it.
+October 6th, 2022. A new thief! And this one doesn't steal money. Please, that's so last century! This one… prints it!
 
-Binance has its own blockchain, BNB Chain. And a bridge that moves coins between two of its chains.
+Binance has its own blockchain, BNB Chain. And a bridge that moves coins between two chains. Remember that bridge. You'll need it!
 
-The bridge works like a machine. Show it a proof that coins were sent, and it releases coins on the other side.
+The bridge works like a vending machine! Show it proof that you paid, and it releases your coins on the other side!
 
-The hacker finds a flaw in how the bridge checks those proofs.
+And then a hacker spots a flaw: the bridge checks those proofs… sort of. With one eye closed!
 
-He forges a proof. The bridge believes it. And mints one million BNB. Out of nothing.
+So the hacker forges a proof. The bridge believes it! Oh, looks great! And mints a million BNB! Out of thin air!
 
-Then he does it again. Another million.
+Think that was enough? Ha! Let's do it again! Another fake proof… another million!
 
-Two million BNB. On paper, more than five hundred and sixty million dollars.
+Two million BNB! That's more than five hundred and sixty million dollars! Without leaving the chair!
 
-Now he has to get it out before anyone notices. Part 6.
+Now just one tiny detail: getting it all out before anyone notices! Think it worked? Part six!
 
 ---

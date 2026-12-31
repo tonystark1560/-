@@ -1,0 +1,118 @@
+"""Painted shots for 'The Dimmers': SHOTS[part][frame] = [(prompt, start cue or 0, look), ...]; one or two shots a frame.
+
+look: snow | ember | dust | none  (what floats in the air), plus "day" for the shots that are not at night
+dimmers_art.py jobs <out.json> writes the job list for the painter.
+"""
+import json, sys
+
+COLE = "rugged bearded man in green parka and brown fur trapper hat"
+RUTH = "elderly woman with gray hair bun, round glasses, red coat"
+BEAR = "gray husky dog"
+DIM = "tall thin black shadow creatures"
+STYLE = "dark graphic novel illustration, ink and gouache, cinematic lighting, night"
+DAY = "dark graphic novel illustration, ink and gouache, cinematic lighting"
+
+SHOTS = {
+1: [
+    [(f"close up of {COLE} holding a glowing oil lantern, afraid, looking aside, snowy dark forest behind", 0, "snow"),
+     (f"{DIM} standing between dark snowy pine trees, seen from far, faint warm light on snow", "dark", "snow")],
+    [("tiny log cabin in vast snowy mountains of Alaska, sun setting behind peaks, purple and orange sky", 0, "snow day")],
+    [(f"{COLE} sitting by a glowing wood stove in a log cabin, {BEAR} lying at his feet", 0, "ember")],
+    [("old radio with glowing green dial on a wooden table, oil lantern, dark log cabin interior", 0, "dust")],
+    [(f"{BEAR} growling, bared teeth, staring at a frosted window, dark log cabin interior", 0, "dust")],
+    [(f"back view of {COLE} with glowing lantern on a cabin porch, empty snow field, black forest", 0, "snow")],
+    [("extreme close up of an old oil lantern in a gloved hand, flame bending sideways, black background", 0, "snow")],
+    [(f"{DIM} leaning at the edge of warm lantern light on snow, long arms, black forest", 0, "snow")],
+    [(f"{COLE} with {BEAR} on snowy porch, lantern light", 0, "snow"),
+     (f"{COLE} firing a flare gun, bright red light floods snowy yard, red smoke, sparks", "fires", "ember")],
+    [(f"{DIM} recoiling from bright red light, snowy yard, red smoke", 0, "snow")],
+    [("long thin footprints in snow circling a log cabin, view from above, dim blue light", 0, "snow")],
+    [("glowing oil lantern standing alone on snow, circle of warm light, black darkness around", 0, "snow")]],
+2: [
+    [("close up of a hand holding a burning match, small orange flame, black background", 0, "dust")],
+    [("wooden table with matches, oil can, red flares, batteries, lantern light, view from above", 0, "dust")],
+    [("lonely small snowy cabin in dark pine forest, no light in windows, cold blue moonlight", 0, "snow")],
+    [(f"{COLE} with headlamp walking a snowy forest trail, {BEAR} walking ahead, white light beam", 0, "snow")],
+    [(f"{COLE} touching his fading headlamp, worried face, dark snowy forest", 0, "snow")],
+    [("light bulb dying, black smoke swallowing the glow, black background", 0, "dust")],
+    [("dark cabin window at night seen from outside, tiny warm candle glow inside, snow", 0, "snow"),
+     (f"{RUTH} sitting on the floor inside a circle of candles, dark cabin room", "circle", "ember")],
+    [(f"close up of {RUTH}, whispering, scared, candle light, {DIM} outside the window behind", 0, "ember")],
+    [("four half burned candles on wooden floor, dark room, close up", 0, "ember")],
+    [(f"{BEAR} whining, ears down, candles on floor, tall black shadow in dark corner", 0, "ember")],
+    [("one candle flame bending sideways, dark room, thin black shadow hand reaching to it", 0, "ember"),
+     ("extinguished candle with rising smoke, darkness, black shadow hand", "out", "dust")]],
+3: [
+    [(f"tall thin black shadow creature stepping out of a dark cabin corner, {RUTH} backing away, candle light", 0, "dust")],
+    [(f"{COLE} setting curtains on fire, bright flames, dark cabin interior", 0, "ember")],
+    [("tall black shadow creature screaming, dissolving in roaring flames, dark cabin interior", 0, "ember")],
+    [("roaring fire flames, sparks, black background", 0, "ember")],
+    [(f"{RUTH} and {COLE} talking face to face, burning torch between them, dark cabin", 0, "ember")],
+    [(f"{COLE} with burning torch and {RUTH} walking a snowy forest trail, {BEAR} running ahead", 0, "snow")],
+    [(f"small {COLE} with torch facing a huge wall of black darkness across snowy forest trail", 0, "snow")],
+    [("bright red flare flying into a wall of black smoke, splitting it open, snowy forest, sparks", 0, "ember"),
+     (f"{COLE} and {RUTH} running through red light and black smoke, snowy forest", "run", "snow")],
+    [("log cabin in snow lit by bright white floodlights, generator, black forest behind", 0, "snow")],
+    [(f"close up of {RUTH} laughing with relief, white light, snowy yard", 0, "snow"),
+     ("old yellow generator in snow leaking gasoline, dark drops, close up", "gasoline", "snow")],
+    [("old fuel gauge close up, needle almost empty, red glow, dark background", 0, "dust")]],
+4: [
+    [("log cabin in a small island of white floodlight, endless black forest around, view from above", 0, "snow")],
+    [(f"{COLE} leaning to an old radio with green dial, listening, lantern light, dark cabin", 0, "dust")],
+    [("snowmobile with one bright headlight in black snowy forest, front view", 0, "snow")],
+    [(f"{BEAR} sitting in a wooden sled with lantern, {RUTH} packing candles, snowy yard", 0, "snow")],
+    [("narrow snowy trail disappearing into pitch black forest", 0, "snow")],
+    [(f"{COLE} driving snowmobile between dense black pine trees, weak headlight", 0, "snow")],
+    [("snowmobile speeding on forest trail, tall black shadow creature running beside it, snow dust", 0, "snow"),
+     ("deep footprints in fresh snow beside a trail, dim light, close up", "step", "snow")],
+    [("dark silhouette of a stopped snowmobile in black snowy forest, no light, cold blue", 0, "snow")],
+    [("gloved hands fumbling with a red flare in darkness, snow, close up", 0, "snow"),
+     (f"close up of {RUTH} screaming in darkness, snow", "screams", "snow")],
+    [("empty wooden sled in snow, red flare light, dog footprints leading into black forest", 0, "snow")]],
+5: [
+    [(f"{COLE} running into black forest holding a burning red flare, back view", 0, "snow")],
+    [(f"{COLE} standing in a circle of red flare light, black snowy forest around", 0, "ember")],
+    [(f"close up of {COLE} listening, head turned, red flare light, black forest", 0, "snow")],
+    [(f"{RUTH} grabbing the arm of {COLE}, red flare light, snowy forest", 0, "snow")],
+    [("frozen river shining in moonlight, two small people walking on ice, dark pines", 0, "snow")],
+    [(f"huge full moon over frozen river, bright ice, {DIM} standing on dark banks", 0, "snow")],
+    [(f"happy {BEAR} sitting on frozen river ice under full moon", 0, "snow")],
+    [(f"two people and a dog walking on a frozen river, {DIM} on both dark banks, moonlight", 0, "snow")],
+    [("huge bright green aurora borealis over snowy mountains, stars", 0, "snow")],
+    [(f"{COLE}, {RUTH} and {BEAR} looking up at green aurora, snow field", 0, "snow")],
+    [("small town with few warm lights in a dark snowy valley, black fog coming, view from hill", 0, "snow")]],
+6: [
+    [(f"{COLE} running over snow field toward one distant bright light, back view, dark sky", 0, "snow")],
+    [("snowy airstrip hangar with floodlights, group of frightened people in winter coats", 0, "snow")],
+    [(f"hangar in small island of light surrounded by hundreds of {DIM}", 0, "snow")],
+    [(f"close up of {COLE} thinking, red flare in hand, hangar light", 0, "dust")],
+    [(f"{RUTH} pouring fuel on a snowmobile on snowy runway", 0, "snow"),
+     (f"{COLE} holding a burning red flare over his head, snowy runway, red light", "lights", "ember")],
+    [("gigantic bonfire explosion on snowy runway, huge orange flames, sparks", 0, "ember"),
+     (f"{DIM} screaming in orange firelight, snowy runway", "scream", "ember")],
+    [(f"dying small fire on snowy runway, {DIM} leaning closer around it", 0, "ember")],
+    [(f"brave {BEAR} barking at {DIM}, edge of orange firelight, snow", 0, "ember")],
+    [("close up of old wristwatch on a gloved wrist, orange firelight", 0, "ember")],
+    [("thin golden line of first sunrise on snowy horizon, dark blue sky", 0, "snow day")],
+    [("golden sunrise light hitting snow, tall black shadow creatures burning into ash and sparks", 0, "ember day")],
+    [("oil lantern standing on snow in golden sunrise, snowy mountains", 0, "snow day")]],
+}
+
+
+def jobs():
+    out = {}
+    for part, frames in SHOTS.items():
+        for i, shots in enumerate(frames, 1):
+            for k, (p, _, look) in enumerate(shots):
+                day = "day" in look
+                j = dict(p=f"{p}, {DAY if day else STYLE}", seed=part * 1000 + i * 10 + k)
+                if day:
+                    j["neg"] = "photo, text, watermark, signature, logo, frame, border, blurry, deformed, people"
+                out[f"p{part}f{i:02d}{'ab'[k]}"] = j
+    return out
+
+
+if __name__ == "__main__":
+    J = jobs()
+    json.dump(J, open(sys.argv[2], "w"), indent=1)
+    print(len(J), "shots")

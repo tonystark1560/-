@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 6.743s
+- duration: 7.425s
 - transition_in: cut
 - status: animated
 - voiceover: "Шестое октября две тысячи двадцать второго. Новый вор! И он не крадёт деньги. Фу, прошлый век! Он их… печатает!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 6.636s
+- duration: 8.172s
 - transition_in: crossfade
 - status: animated
 - voiceover: "У Binance есть свой блокчейн, BNB Chain. И мост, который гоняет монеты между двумя цепочками. Запомни этот мост. Он нам пригодится!"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 7.489s
+- duration: 6.129s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Мост — как автомат с газировкой! Показал чек, что монеты отправлены… получи монеты на той стороне!"
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 4.417s
+- duration: 4.364s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И хакер замечает: а чеки-то мост проверяет… так себе! Одним глазом!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 5.943s
+- duration: 5.420s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Рисует он фальшивый чек. Мост такой: о, отлично! И выдаёт миллион BNB! Из ниоткуда!"
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 3.191s
+- duration: 3.671s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Думаешь, он остановился? Ага! Ещё чек… ещё миллион!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 5.431s
+- duration: 5.975s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Два миллиона BNB! Это больше пятисот шестидесяти миллионов долларов! Не вставая со стула!"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 4.556s
+- duration: 6.135s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Осталась ерунда: вынести всё это, пока никто не заметил! Как думаешь, успел? Часть шестая!"

@@ -10,7 +10,7 @@ Kettle Creek airstrip. Floodlights flickering. Twelve survivors in a hangar. Fue
 
 The dark surrounds the hangar like water around a sinking boat.
 
-Cole does the math. Twenty minutes of fuel. Two flares. Four candles. And a snowmachine with a full tank.
+Cole does the math. Twenty minutes of fuel. Two flares. Three candles. And a snowmachine with a full tank.
 
 He drives the snowmachine to the middle of the runway. Ruth splashes the fuel. Cole lights a flare.
 

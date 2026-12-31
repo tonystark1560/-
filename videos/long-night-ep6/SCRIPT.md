@@ -18,7 +18,7 @@
 
 ## Line 4 — beat04 (Frame 4)
 
-    Cole does the math. Twenty minutes of fuel. Two flares. Four candles. And a snowmachine with a full tank.
+    Cole does the math. Twenty minutes of fuel. Two flares. Three candles. And a snowmachine with a full tank.
 
 ## Line 5 — beat05 (Frame 5)
 

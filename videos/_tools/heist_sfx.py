@@ -1,6 +1,6 @@
-"""Lay sound effects under a rendered Russian heist part, timed off the same cues the animation uses.
+"""Lay sound effects under a rendered heist part, timed off the same cues the animation uses.
 
-usage: heist_sfx.py <part> <in.mp4> <out.mp4>
+usage: heist_sfx.py en|ru <part> <in.mp4> <out.mp4>
 """
 import re, subprocess, sys
 
@@ -8,6 +8,7 @@ import numpy as np
 
 sys.path.insert(0, "/home/user/-/videos/_tools")
 from heist_build import EPS, ru_project
+from hf import Project
 
 LIB = "/home/user/-/.claude/skills/media-use/audio/assets/sfx/"
 SR = 48000
@@ -34,8 +35,9 @@ def effect(name, level, tail):
     return x * level / np.abs(x).max()
 
 
-n, src, dst = int(sys.argv[1]), sys.argv[2], sys.argv[3]
-P = ru_project(f"/home/user/-/videos/binance-heist-ru-ep{n}", n)
+lang, n, src, dst = sys.argv[1], int(sys.argv[2]), sys.argv[3], sys.argv[4]
+V = "/home/user/-/videos/binance-heist-"
+P = ru_project(f"{V}ru-ep{n}", n) if lang == "ru" else Project(f"{V}ep{n}")
 hits, t0 = [], 0
 for i, f in enumerate(EPS[n][1], 1):
     if i > 1:

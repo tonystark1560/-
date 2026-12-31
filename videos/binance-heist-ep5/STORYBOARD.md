@@ -12,7 +12,7 @@ music: none
 - duration: 5.826s
 - transition_in: cut
 - status: animated
-- voiceover: "October 6th, 2022. A new thief. And this one doesn't steal money. He prints it."
+- voiceover: "October 6th, 2022. A new thief! And this one doesn't steal money. Please, that's so last century! This one… prints it!"
 - src: compositions/frames/01-scene-1.html
 
 ## Frame 2 — Scene 2
@@ -21,7 +21,7 @@ music: none
 - duration: 6.871s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Binance has its own blockchain, BNB Chain. And a bridge that moves coins between two of its chains."
+- voiceover: "Binance has its own blockchain, BNB Chain. And a bridge that moves coins between two chains. Remember that bridge. You'll need it!"
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3
@@ -30,7 +30,7 @@ music: none
 - duration: 6.487s
 - transition_in: crossfade
 - status: animated
-- voiceover: "The bridge works like a machine. Show it a proof that coins were sent, and it releases coins on the other side."
+- voiceover: "The bridge works like a vending machine! Show it proof that you paid, and it releases your coins on the other side!"
 - src: compositions/frames/03-scene-3.html
 
 ## Frame 4 — Scene 4
@@ -39,7 +39,7 @@ music: none
 - duration: 3.373s
 - transition_in: crossfade
 - status: animated
-- voiceover: "The hacker finds a flaw in how the bridge checks those proofs."
+- voiceover: "And then a hacker spots a flaw: the bridge checks those proofs… sort of. With one eye closed!"
 - src: compositions/frames/04-scene-4.html
 
 ## Frame 5 — Scene 5
@@ -48,7 +48,7 @@ music: none
 - duration: 5.442s
 - transition_in: crossfade
 - status: animated
-- voiceover: "He forges a proof. The bridge believes it. And mints one million BNB. Out of nothing."
+- voiceover: "So the hacker forges a proof. The bridge believes it! Oh, looks great! And mints a million BNB! Out of thin air!"
 - src: compositions/frames/05-scene-5.html
 
 ## Frame 6 — Scene 6
@@ -57,7 +57,7 @@ music: none
 - duration: 2.263s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Then he does it again. Another million."
+- voiceover: "Think that was enough? Ha! Let's do it again! Another fake proof… another million!"
 - src: compositions/frames/06-scene-6.html
 
 ## Frame 7 — Scene 7
@@ -66,7 +66,7 @@ music: none
 - duration: 5.079s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Two million BNB. On paper, more than five hundred and sixty million dollars."
+- voiceover: "Two million BNB! That's more than five hundred and sixty million dollars! Without leaving the chair!"
 - src: compositions/frames/07-scene-7.html
 
 ## Frame 8 — Scene 8
@@ -75,5 +75,5 @@ music: none
 - duration: 4.055s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Now he has to get it out before anyone notices. Part 6."
+- voiceover: "Now just one tiny detail: getting it all out before anyone notices! Think it worked? Part six!"
 - src: compositions/frames/08-scene-8.html

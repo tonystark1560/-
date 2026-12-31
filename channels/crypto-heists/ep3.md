@@ -4,20 +4,20 @@
 
 ## Сценарий
 
-When an exchange gets robbed, the users usually lose. Not this time.
+You know how it goes: an exchange gets robbed, and the users lose everything! But not this time. This time… a miracle!
 
-In 2018, Binance had created a fund called SAFU. The Secure Asset Fund for Users.
+Back in 2018, Binance started a piggy bank for a very bad day. It's called SAFU. The Secure Asset Fund for Users!
 
-Ten percent of all trading fees flowed into it. An emergency vault built for exactly this day.
+Ten percent of all trading fees flowed in there. Drip! Drip! Drip! An emergency vault. And guess what? Here's your emergency!
 
-The CEO, Changpeng Zhao, known as CZ, announces it: SAFU covers the entire loss. No user loses a coin.
+Out comes the boss, CZ, and says: relax! SAFU covers everything! No user loses a single coin!
 
-Withdrawals stay frozen for about a week while the system is locked down.
+The catch? Withdrawals stay frozen for about a week. They locked the whole place down. Probably looking for the keys too!
 
-Every API key gets restricted to trading only. No more withdrawals by robot.
+And a new rule for every API key: trading, yes! Withdrawals, no! Dear robot… hands off the cash register!
 
-Crisis over? Not quite. Because CZ had another idea. A dangerous one.
+So, crisis over? Ha! Not even close! CZ had one more idea. And this idea… was dangerous!
 
-What if they could make the robbery never happen at all? Part 4.
+What if you could make it so the robbery never happened at all? Just rewind it, like an old tape! Part four!
 
 ---

@@ -39,7 +39,7 @@ music: none
 - duration: 6.742s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Коул считает. Двадцать минут топлива. Два фальшфейера. Четыре свечи. И снегоход с полным баком."
+- voiceover: "Коул считает. Двадцать минут топлива. Два фальшфейера. Три свечи. И снегоход с полным баком."
 - src: compositions/frames/04-beat04.html
 
 ## Frame 5 — Beat05

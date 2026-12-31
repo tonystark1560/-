@@ -12,7 +12,7 @@ music: none
 - duration: 6.338s
 - transition_in: cut
 - status: animated
-- voiceover: "The hacker starts moving the BNB out to other blockchains. Ethereum. Polygon. Avalanche."
+- voiceover: "The hacker starts moving the loot to other blockchains, fast! Ethereum! Polygon! Avalanche! Go, go, go!"
 - src: compositions/frames/01-scene-1.html
 
 ## Frame 2 — Scene 2
@@ -21,7 +21,7 @@ music: none
 - duration: 6.551s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Then Binance does something almost unthinkable. It asks the validators to stop the entire blockchain."
+- voiceover: "And then Binance does something nobody saw coming. It asks its validators… to stop the blockchain! The whole thing! Off!"
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3
@@ -30,7 +30,7 @@ music: none
 - duration: 4.653s
 - transition_in: crossfade
 - status: animated
-- voiceover: "BNB Chain halts. No blocks. No transactions. Everything frozen."
+- voiceover: "And BNB Chain just… halts! No blocks! No transactions! Frozen! Like somebody tripped over the power cord!"
 - src: compositions/frames/03-scene-3.html
 
 ## Frame 4 — Scene 4
@@ -39,7 +39,7 @@ music: none
 - duration: 6.530s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Most of the loot, around four hundred and thirty million dollars, is trapped in the hacker's wallet. It can't move."
+- voiceover: "About four hundred and thirty million dollars, trapped in the hacker's wallet! You can look… but you can't touch!"
 - src: compositions/frames/04-scene-4.html
 
 ## Frame 5 — Scene 5
@@ -48,7 +48,7 @@ music: none
 - duration: 3.735s
 - transition_in: crossfade
 - status: animated
-- voiceover: "But about a hundred million had already escaped to other chains."
+- voiceover: "But around a hundred million still escaped! So, enough for lunch!"
 - src: compositions/frames/05-scene-5.html
 
 ## Frame 6 — Scene 6
@@ -57,7 +57,7 @@ music: none
 - duration: 4.311s
 - transition_in: crossfade
 - status: animated
-- voiceover: "About a week later, a hard fork patches the hole. The bridge is fixed."
+- voiceover: "About a week later, a hard fork patches the hole. The bridge is fixed, and now it checks proofs with both eyes open!"
 - src: compositions/frames/06-scene-6.html
 
 ## Frame 7 — Scene 7
@@ -66,7 +66,7 @@ music: none
 - duration: 5.079s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Critics ask: if one company can stop a blockchain, how decentralized is it really?"
+- voiceover: "But people had a question. Hold on! If one company can switch off a blockchain… how decentralized is it, really?"
 - src: compositions/frames/07-scene-7.html
 
 ## Frame 8 — Scene 8
@@ -75,7 +75,7 @@ music: none
 - duration: 4.418s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Two heists. One almost rewrote history. One printed money from nothing."
+- voiceover: "Two heists! In the first one, they almost rewrote history. In the second, somebody printed half a billion dollars… out of nothing!"
 - src: compositions/frames/08-scene-8.html
 
 ## Frame 9 — Scene 9
@@ -84,5 +84,5 @@ music: none
 - duration: 8.877s
 - transition_in: crossfade
 - status: animated
-- voiceover: "In 2019, the rollback was rejected. In 2022, the chain was stopped. Which would you choose? Follow for the next heist."
+- voiceover: "2019: the rollback got cancelled. 2022: the whole chain got switched off. Which one would you pick? Tell me in the comments, and follow: it only gets crazier!"
 - src: compositions/frames/09-scene-9.html

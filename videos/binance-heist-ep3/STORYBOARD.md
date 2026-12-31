@@ -12,7 +12,7 @@ music: none
 - duration: 4.290s
 - transition_in: cut
 - status: animated
-- voiceover: "When an exchange gets robbed, the users usually lose. Not this time."
+- voiceover: "You know how it goes: an exchange gets robbed, and the users lose everything! But not this time. This time… a miracle!"
 - src: compositions/frames/01-scene-1.html
 
 ## Frame 2 — Scene 2
@@ -21,7 +21,7 @@ music: none
 - duration: 6.338s
 - transition_in: crossfade
 - status: animated
-- voiceover: "In 2018, Binance had created a fund called SAFU. The Secure Asset Fund for Users."
+- voiceover: "Back in 2018, Binance started a piggy bank for a very bad day. It's called SAFU. The Secure Asset Fund for Users!"
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3
@@ -30,7 +30,7 @@ music: none
 - duration: 6.082s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Ten percent of all trading fees flowed into it. An emergency vault built for exactly this day."
+- voiceover: "Ten percent of all trading fees flowed in there. Drip! Drip! Drip! An emergency vault. And guess what? Here's your emergency!"
 - src: compositions/frames/03-scene-3.html
 
 ## Frame 4 — Scene 4
@@ -39,7 +39,7 @@ music: none
 - duration: 7.874s
 - transition_in: crossfade
 - status: animated
-- voiceover: "The CEO, Changpeng Zhao, known as CZ, announces it: SAFU covers the entire loss. No user loses a coin."
+- voiceover: "Out comes the boss, CZ, and says: relax! SAFU covers everything! No user loses a single coin!"
 - src: compositions/frames/04-scene-4.html
 
 ## Frame 5 — Scene 5
@@ -48,7 +48,7 @@ music: none
 - duration: 4.290s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Withdrawals stay frozen for about a week while the system is locked down."
+- voiceover: "The catch? Withdrawals stay frozen for about a week. They locked the whole place down. Probably looking for the keys too!"
 - src: compositions/frames/05-scene-5.html
 
 ## Frame 6 — Scene 6
@@ -57,7 +57,7 @@ music: none
 - duration: 5.741s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Every API key gets restricted to trading only. No more withdrawals by robot."
+- voiceover: "And a new rule for every API key: trading, yes! Withdrawals, no! Dear robot… hands off the cash register!"
 - src: compositions/frames/06-scene-6.html
 
 ## Frame 7 — Scene 7
@@ -66,7 +66,7 @@ music: none
 - duration: 4.738s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Crisis over? Not quite. Because CZ had another idea. A dangerous one."
+- voiceover: "So, crisis over? Ha! Not even close! CZ had one more idea. And this idea… was dangerous!"
 - src: compositions/frames/07-scene-7.html
 
 ## Frame 8 — Scene 8
@@ -75,5 +75,5 @@ music: none
 - duration: 3.927s
 - transition_in: crossfade
 - status: animated
-- voiceover: "What if they could make the robbery never happen at all? Part 4."
+- voiceover: "What if you could make it so the robbery never happened at all? Just rewind it, like an old tape! Part four!"
 - src: compositions/frames/08-scene-8.html

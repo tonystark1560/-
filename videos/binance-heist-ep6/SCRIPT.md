@@ -6,36 +6,36 @@
 
 ## Line 1 — scene-1 (Frame 1)
 
-    The hacker starts moving the BNB out to other blockchains. Ethereum. Polygon. Avalanche.
+    The hacker starts moving the loot to other blockchains, fast! Ethereum! Polygon! Avalanche! Go, go, go!
 
 ## Line 2 — scene-2 (Frame 2)
 
-    Then Binance does something almost unthinkable. It asks the validators to stop the entire blockchain.
+    And then Binance does something nobody saw coming. It asks its validators… to stop the blockchain! The whole thing! Off!
 
 ## Line 3 — scene-3 (Frame 3)
 
-    BNB Chain halts. No blocks. No transactions. Everything frozen.
+    And BNB Chain just… halts! No blocks! No transactions! Frozen! Like somebody tripped over the power cord!
 
 ## Line 4 — scene-4 (Frame 4)
 
-    Most of the loot, around four hundred and thirty million dollars, is trapped in the hacker's wallet. It can't move.
+    About four hundred and thirty million dollars, trapped in the hacker's wallet! You can look… but you can't touch!
 
 ## Line 5 — scene-5 (Frame 5)
 
-    But about a hundred million had already escaped to other chains.
+    But around a hundred million still escaped! So, enough for lunch!
 
 ## Line 6 — scene-6 (Frame 6)
 
-    About a week later, a hard fork patches the hole. The bridge is fixed.
+    About a week later, a hard fork patches the hole. The bridge is fixed, and now it checks proofs with both eyes open!
 
 ## Line 7 — scene-7 (Frame 7)
 
-    Critics ask: if one company can stop a blockchain, how decentralized is it really?
+    But people had a question. Hold on! If one company can switch off a blockchain… how decentralized is it, really?
 
 ## Line 8 — scene-8 (Frame 8)
 
-    Two heists. One almost rewrote history. One printed money from nothing.
+    Two heists! In the first one, they almost rewrote history. In the second, somebody printed half a billion dollars… out of nothing!
 
 ## Line 9 — scene-9 (Frame 9)
 
-    In 2019, the rollback was rejected. In 2022, the chain was stopped. Which would you choose? Follow for the next heist.
+    2019: the rollback got cancelled. 2022: the whole chain got switched off. Which one would you pick? Tell me in the comments, and follow: it only gets crazier!
