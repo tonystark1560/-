@@ -1,6 +1,6 @@
 #!/bin/bash
-# The Dimmers: painted shots → living clips → build → render → sound. usage: pipeline_dimmers.sh en|ru parts...
-# needs videos/dimmers-art/*.jpg (dimmers_art.py) and the narration (voice_cb.py)
+# The Dimmers: painted shots → moving clips → build → render → sound. usage: pipeline_dimmers.sh en|ru parts...
+# needs videos/dimmers-art/*.jpg (dimmers_art.py), the moving clips (dimmers_move.py → animate.py) and the narration (voice_cb.py)
 cd /home/user/-/videos
 L=$1; shift
 for n in "$@"; do

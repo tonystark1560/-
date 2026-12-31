@@ -8,10 +8,12 @@ import copy, json, os, re, sys
 sys.path.insert(0, "/home/user/-/videos/_tools")
 import longnight_ru
 from dimmers_art import SHOTS
+from dimmers_move import MOVE
 from hf import Project, pop, shake
 from longnight_eps import EPS
 
 ART = "/home/user/-/videos/dimmers-art"
+ANIM = os.environ.get("ANIM", "/home/user/wan/clips")
 W, H = 1080, 1920
 GOLD, RED = "#FFC83D", "#FF3B30"
 GLOW = {"warm": "255,170,70", "red": "255,40,30", "white": "225,238,255", "green": "60,242,160", "fire": "255,120,30", "gold": "255,205,110"}
@@ -61,7 +63,10 @@ def clips(root, part, lang):
     P, out = project(root, part, lang)[0], []
     for n in P.frames:
         for name, _, length, look, seed in spans(P, part, n):
-            out.append({"img": f"{ART}/{name}.jpg", "out": f"{root}/assets/shots/{name}.mp4", "dur": round(length + .7, 2), "look": look, "seed": seed})
+            j = {"img": f"{ART}/{name}.jpg", "out": f"{root}/assets/shots/{name}.mp4", "dur": round(length + .7, 2), "look": look, "seed": seed}
+            if os.path.exists(f"{ANIM}/{name}.mp4"):  # the moving picture from animate.py; without it the still gets a parallax
+                j.update(anim=f"{ANIM}/{name}.mp4", kind=MOVE[name][0])
+            out.append(j)
     return out
 
 
