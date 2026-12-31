@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Beat06
 
 - scene: see .hyperframes/gen.py
-- duration: 6.913s
+- duration: 7.596s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Пять километров. Один факел. Четыре фальшфейера. И хаски впереди, который лает на каждую тень."
@@ -90,7 +90,7 @@ music: none
 ## Frame 10 — Beat10
 
 - scene: see .hyperframes/gen.py
-- duration: 7.041s
+- duration: 6.124s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Впервые за много дней Рут смеётся. А Коул чувствует запах. Бензин. Топливопровод течёт."
