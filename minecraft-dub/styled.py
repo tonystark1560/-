@@ -17,6 +17,7 @@ import os
 import re
 import ssl
 import subprocess
+import sys
 from pathlib import Path
 
 W, H = 1080, 1920
@@ -126,8 +127,20 @@ def content_crop(video):
     return f"crop={found[-1]}," if found else ""
 
 
-def render(video, clips, ass, out, music_volume, zoom):
+def separate_music(video, work):
+    """Убирает голос оригинала через Demucs, оставляя музыку и звуки игры."""
+    wav = work / "orig.wav"
+    run(["ffmpeg", "-y", "-i", str(video), "-vn", "-ac", "2", "-ar", "44100", str(wav)])
+    run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs",
+         "-o", str(work / "demucs"), str(wav)])
+    return next((work / "demucs").rglob("no_vocals.wav"))
+
+
+def render(video, clips, ass, out, music_volume, zoom, band_pos=0.5, music=None):
     inputs = ["-i", str(video)]
+    if music:
+        inputs += ["-i", str(music)]
+    first = 2 if music else 1
     for c in clips:
         inputs += ["-i", str(c["path"])]
     y = (H - BAND) // 2
@@ -136,12 +149,12 @@ def render(video, clips, ass, out, music_volume, zoom):
     f = [
         f"[0:v]{content_crop(video)}split[c1][c2]",
         f"[c1]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:2,eq=brightness=-0.04[bg]",
-        f"[c2]scale={zw}:-2,crop={W}:{BAND}[fg]",
+        f"[c2]scale={zw}:-2,crop={W}:{BAND}:(iw-{W})/2:(ih-{BAND})*{band_pos}[fg]",
         f"[bg][fg]overlay=0:{y},ass='{esc}'[v]",
-        f"[0:a]volume={music_volume}[m]",
+        f"[{1 if music else 0}:a]volume={music_volume}[m]",
     ]
     mix = ["[m]"]
-    for n, c in enumerate(clips, 1):
+    for n, c in enumerate(clips, first):
         ms = int(c["t"] * 1000)
         f.append(f"[{n}:a]aresample=48000,adelay={ms}|{ms},volume=1.5[s{n}]")
         mix.append(f"[s{n}]")
@@ -158,6 +171,9 @@ def main():
     p.add_argument("-o", "--out", required=True)
     p.add_argument("--music-volume", type=float, default=0.3, help="громкость звука оригинала")
     p.add_argument("--font", default="Montserrat Black")
+    p.add_argument("--separate", action="store_true", help="вырезать голос оригинала (Demucs)")
+    p.add_argument("--band-pos", type=float, default=0.5,
+                   help="положение окна обрезки по вертикали: 0 — верх, 0.5 — центр, 1 — низ")
     p.add_argument("--zoom", type=float, default=1.3, help="увеличение центральной полосы (обрезает края)")
     a = p.parse_args()
 
@@ -172,7 +188,11 @@ def main():
     ass = work / "words.ass"
     write_ass(clips, ass, a.font)
     print("Рендер…")
-    render(a.video, clips, ass, out, a.music_volume, a.zoom)
+    music = None
+    if a.separate:
+        print("Вырезаю голос оригинала…")
+        music = separate_music(a.video, work)
+    render(a.video, clips, ass, out, 0.6 if music else a.music_volume, a.zoom, a.band_pos, music)
     print(f"Готово: {out}")
 
 
