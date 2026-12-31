@@ -1,5 +1,5 @@
 {
-  "total_duration_s": 65.528,
+  "total_duration_s": 82.818,
   "width": 1080,
   "height": 1920,
   "groups": [
@@ -7,1571 +7,1526 @@
       "id": "caption-group-0",
       "frame": 1,
       "start": 0.04,
-      "end": 0.56,
-      "text": "Когда гаснет",
+      "end": 1.24,
+      "text": "Когда гаснет последний",
       "words": [
         {
           "id": "caption-word-0-0",
           "text": "Когда",
           "start": 0.04,
-          "end": 0.26
+          "end": 0.38
         },
         {
           "id": "caption-word-0-1",
           "text": "гаснет",
-          "start": 0.26,
-          "end": 0.56
+          "start": 0.4,
+          "end": 0.78
+        },
+        {
+          "id": "caption-word-0-2",
+          "text": "последний",
+          "start": 0.76,
+          "end": 1.3
         }
       ]
     },
     {
       "id": "caption-group-1",
       "frame": 1,
-      "start": 0.56,
-      "end": 1.19,
-      "text": "последний свет",
+      "start": 1.24,
+      "end": 2.18,
+      "text": "свет в городе,",
       "words": [
         {
           "id": "caption-word-1-0",
-          "text": "последний",
-          "start": 0.56,
-          "end": 1.02
+          "text": "свет",
+          "start": 1.24,
+          "end": 1.54
         },
         {
           "id": "caption-word-1-1",
-          "text": "свет",
-          "start": 1.02,
-          "end": 1.19
+          "text": "в",
+          "start": 1.52,
+          "end": 1.66
+        },
+        {
+          "id": "caption-word-1-2",
+          "text": "городе,",
+          "start": 1.64,
+          "end": 2.06
         }
       ]
     },
     {
       "id": "caption-group-2",
       "frame": 1,
-      "start": 1.19,
-      "end": 1.79,
-      "text": "в городе,",
+      "start": 2.24,
+      "end": 2.68,
+      "text": "от него",
       "words": [
         {
           "id": "caption-word-2-0",
-          "text": "в",
-          "start": 1.19,
-          "end": 1.29
+          "text": "от",
+          "start": 2.24,
+          "end": 2.42
         },
         {
           "id": "caption-word-2-1",
-          "text": "городе,",
-          "start": 1.29,
-          "end": 1.69
+          "text": "него",
+          "start": 2.4,
+          "end": 2.7
         }
       ]
     },
     {
       "id": "caption-group-3",
       "frame": 1,
-      "start": 1.79,
-      "end": 2.12,
-      "text": "от него",
+      "start": 2.68,
+      "end": 3.38,
+      "text": "не бегут.",
       "words": [
         {
           "id": "caption-word-3-0",
-          "text": "от",
-          "start": 1.79,
-          "end": 1.87
+          "text": "не",
+          "start": 2.68,
+          "end": 2.86
         },
         {
           "id": "caption-word-3-1",
-          "text": "него",
-          "start": 1.95,
-          "end": 2.12
+          "text": "бегут.",
+          "start": 2.88,
+          "end": 3.26
         }
       ]
     },
     {
       "id": "caption-group-4",
       "frame": 1,
-      "start": 2.12,
-      "end": 3.26,
-      "text": "не бегут.",
+      "start": 3.64,
+      "end": 4.58,
+      "text": "К нему бегут.",
       "words": [
         {
           "id": "caption-word-4-0",
-          "text": "не",
-          "start": 2.12,
-          "end": 2.26
+          "text": "К",
+          "start": 3.64,
+          "end": 3.78
         },
         {
           "id": "caption-word-4-1",
+          "text": "нему",
+          "start": 3.76,
+          "end": 4.06
+        },
+        {
+          "id": "caption-word-4-2",
           "text": "бегут.",
-          "start": 2.3,
-          "end": 3.26
+          "start": 4.12,
+          "end": 4.46
         }
       ]
     },
     {
       "id": "caption-group-5",
-      "frame": 1,
-      "start": 3.26,
-      "end": 3.35,
-      "text": "К нему",
+      "frame": 2,
+      "start": 5.447,
+      "end": 7.487,
+      "text": "Аэродром Кеттл-Крик.",
       "words": [
         {
           "id": "caption-word-5-0",
-          "text": "К",
-          "start": 3.26,
-          "end": 3.31
+          "text": "Аэродром",
+          "start": 5.447,
+          "end": 6.107
         },
         {
           "id": "caption-word-5-1",
-          "text": "нему",
-          "start": 3.29,
-          "end": 3.34
+          "text": "Кеттл-Крик.",
+          "start": 6.107,
+          "end": 7.487
         }
       ]
     },
     {
       "id": "caption-group-6",
-      "frame": 1,
-      "start": 3.35,
-      "end": 3.64,
-      "text": "бегут.",
+      "frame": 2,
+      "start": 7.487,
+      "end": 8.827,
+      "text": "Прожекторы мигают.",
       "words": [
         {
           "id": "caption-word-6-0",
-          "text": "бегут.",
-          "start": 3.35,
-          "end": 3.52
+          "text": "Прожекторы",
+          "start": 7.487,
+          "end": 8.147
+        },
+        {
+          "id": "caption-word-6-1",
+          "text": "мигают.",
+          "start": 8.207,
+          "end": 8.707
         }
       ]
     },
     {
       "id": "caption-group-7",
       "frame": 2,
-      "start": 4.115,
-      "end": 5.314,
-      "text": "Аэродром Кеттл-Крик.",
+      "start": 9.047,
+      "end": 10.787,
+      "text": "Двенадцать выживших в ангаре.",
       "words": [
         {
           "id": "caption-word-7-0",
-          "text": "Аэродром",
-          "start": 4.115,
-          "end": 4.645
+          "text": "Двенадцать",
+          "start": 9.047,
+          "end": 9.667
         },
         {
           "id": "caption-word-7-1",
-          "text": "Кеттл-Крик.",
-          "start": 4.645,
-          "end": 5.314
+          "text": "выживших",
+          "start": 9.687,
+          "end": 10.227
+        },
+        {
+          "id": "caption-word-7-2",
+          "text": "в",
+          "start": 10.207,
+          "end": 10.347
+        },
+        {
+          "id": "caption-word-7-3",
+          "text": "ангаре.",
+          "start": 10.327,
+          "end": 10.787
         }
       ]
     },
     {
       "id": "caption-group-8",
       "frame": 2,
-      "start": 5.314,
-      "end": 6.347,
-      "text": "Прожекторы мигают.",
+      "start": 10.787,
+      "end": 13.027,
+      "text": "Топлива на двадцать минут.",
       "words": [
         {
           "id": "caption-word-8-0",
-          "text": "Прожекторы",
-          "start": 5.314,
-          "end": 5.922
+          "text": "Топлива",
+          "start": 10.787,
+          "end": 11.927
         },
         {
           "id": "caption-word-8-1",
-          "text": "мигают.",
-          "start": 5.922,
-          "end": 6.347
+          "text": "на",
+          "start": 11.927,
+          "end": 12.107
+        },
+        {
+          "id": "caption-word-8-2",
+          "text": "двадцать",
+          "start": 12.087,
+          "end": 12.547
+        },
+        {
+          "id": "caption-word-8-3",
+          "text": "минут.",
+          "start": 12.567,
+          "end": 12.907
         }
       ]
     },
     {
       "id": "caption-group-9",
-      "frame": 2,
-      "start": 6.347,
-      "end": 8.395,
-      "text": "Двенадцать выживших в ангаре.",
+      "frame": 3,
+      "start": 13.691,
+      "end": 15.351,
+      "text": "Темнота окружает ангар,",
       "words": [
         {
           "id": "caption-word-9-0",
-          "text": "Двенадцать",
-          "start": 6.347,
-          "end": 6.955
+          "text": "Темнота",
+          "start": 13.691,
+          "end": 14.151
         },
         {
           "id": "caption-word-9-1",
-          "text": "выживших",
-          "start": 6.955,
-          "end": 7.475
+          "text": "окружает",
+          "start": 14.211,
+          "end": 14.751
         },
         {
           "id": "caption-word-9-2",
-          "text": "в",
-          "start": 7.555,
-          "end": 7.675
-        },
-        {
-          "id": "caption-word-9-3",
-          "text": "ангаре.",
-          "start": 7.715,
-          "end": 8.395
+          "text": "ангар,",
+          "start": 14.771,
+          "end": 15.231
         }
       ]
     },
     {
       "id": "caption-group-10",
-      "frame": 2,
-      "start": 8.395,
-      "end": 8.815,
-      "text": "Топлива на",
+      "frame": 3,
+      "start": 15.371,
+      "end": 16.491,
+      "text": "как вода тонущую",
       "words": [
         {
           "id": "caption-word-10-0",
-          "text": "Топлива",
-          "start": 8.395,
-          "end": 8.695
+          "text": "как",
+          "start": 15.371,
+          "end": 15.591
         },
         {
           "id": "caption-word-10-1",
-          "text": "на",
-          "start": 8.695,
-          "end": 8.815
+          "text": "вода",
+          "start": 15.611,
+          "end": 15.951
+        },
+        {
+          "id": "caption-word-10-2",
+          "text": "тонущую",
+          "start": 15.971,
+          "end": 16.511
         }
       ]
     },
     {
       "id": "caption-group-11",
-      "frame": 2,
-      "start": 8.815,
-      "end": 9.635,
-      "text": "двадцать минут.",
+      "frame": 3,
+      "start": 16.491,
+      "end": 17.031,
+      "text": "лодку.",
       "words": [
         {
           "id": "caption-word-11-0",
-          "text": "двадцать",
-          "start": 8.815,
-          "end": 9.185
-        },
-        {
-          "id": "caption-word-11-1",
-          "text": "минут.",
-          "start": 9.185,
-          "end": 9.515
+          "text": "лодку.",
+          "start": 16.491,
+          "end": 16.911
         }
       ]
     },
     {
       "id": "caption-group-12",
-      "frame": 3,
-      "start": 10.116,
-      "end": 11.576,
-      "text": "Темнота окружает ангар,",
+      "frame": 4,
+      "start": 17.623,
+      "end": 18.663,
+      "text": "Коул считает.",
       "words": [
         {
           "id": "caption-word-12-0",
-          "text": "Темнота",
-          "start": 10.116,
-          "end": 10.603
+          "text": "Коул",
+          "start": 17.623,
+          "end": 18.043
         },
         {
           "id": "caption-word-12-1",
-          "text": "окружает",
-          "start": 10.603,
-          "end": 11.159
-        },
-        {
-          "id": "caption-word-12-2",
-          "text": "ангар,",
-          "start": 11.159,
-          "end": 11.576
+          "text": "считает.",
+          "start": 18.063,
+          "end": 18.563
         }
       ]
     },
     {
       "id": "caption-group-13",
-      "frame": 3,
-      "start": 11.576,
-      "end": 12.146,
-      "text": "как вода",
+      "frame": 4,
+      "start": 18.663,
+      "end": 19.943,
+      "text": "Двадцать минут топлива.",
       "words": [
         {
           "id": "caption-word-13-0",
-          "text": "как",
-          "start": 11.576,
-          "end": 11.786
+          "text": "Двадцать",
+          "start": 18.663,
+          "end": 19.123
         },
         {
           "id": "caption-word-13-1",
-          "text": "вода",
-          "start": 11.786,
-          "end": 12.146
+          "text": "минут",
+          "start": 19.143,
+          "end": 19.483
+        },
+        {
+          "id": "caption-word-13-2",
+          "text": "топлива.",
+          "start": 19.503,
+          "end": 19.923
         }
       ]
     },
     {
       "id": "caption-group-14",
-      "frame": 3,
-      "start": 12.146,
-      "end": 12.606,
-      "text": "тонущую лодку.",
+      "frame": 4,
+      "start": 19.943,
+      "end": 21.183,
+      "text": "Два фальшфейера.",
       "words": [
         {
           "id": "caption-word-14-0",
-          "text": "тонущую",
-          "start": 12.146,
-          "end": 12.329
+          "text": "Два",
+          "start": 19.943,
+          "end": 20.203
         },
         {
           "id": "caption-word-14-1",
-          "text": "лодку.",
-          "start": 12.329,
-          "end": 12.486
+          "text": "фальшфейера.",
+          "start": 20.203,
+          "end": 21.183
         }
       ]
     },
     {
       "id": "caption-group-15",
       "frame": 4,
-      "start": 13.17,
-      "end": 14.052,
-      "text": "Коул считает.",
+      "start": 21.183,
+      "end": 21.903,
+      "text": "Три свечи.",
       "words": [
         {
           "id": "caption-word-15-0",
-          "text": "Коул",
-          "start": 13.17,
-          "end": 13.464
+          "text": "Три",
+          "start": 21.183,
+          "end": 21.403
         },
         {
           "id": "caption-word-15-1",
-          "text": "считает.",
-          "start": 13.464,
-          "end": 14.052
+          "text": "свечи.",
+          "start": 21.423,
+          "end": 21.803
         }
       ]
     },
     {
       "id": "caption-group-16",
       "frame": 4,
-      "start": 14.052,
-      "end": 15.61,
-      "text": "Двадцать минут топлива.",
+      "start": 21.903,
+      "end": 22.543,
+      "text": "И снегоход",
       "words": [
         {
           "id": "caption-word-16-0",
-          "text": "Двадцать",
-          "start": 14.052,
-          "end": 14.64
+          "text": "И",
+          "start": 21.903,
+          "end": 22.043
         },
         {
           "id": "caption-word-16-1",
-          "text": "минут",
-          "start": 14.64,
-          "end": 14.95
-        },
-        {
-          "id": "caption-word-16-2",
-          "text": "топлива.",
-          "start": 15.04,
-          "end": 15.61
+          "text": "снегоход",
+          "start": 22.023,
+          "end": 22.523
         }
       ]
     },
     {
       "id": "caption-group-17",
       "frame": 4,
-      "start": 15.61,
-      "end": 16.71,
-      "text": "Два фальшфейера.",
+      "start": 22.543,
+      "end": 23.563,
+      "text": "с полным баком.",
       "words": [
         {
           "id": "caption-word-17-0",
-          "text": "Два",
-          "start": 15.61,
-          "end": 15.83
+          "text": "с",
+          "start": 22.543,
+          "end": 22.683
         },
         {
           "id": "caption-word-17-1",
-          "text": "фальшфейера.",
-          "start": 15.83,
-          "end": 16.71
+          "text": "полным",
+          "start": 22.663,
+          "end": 23.083
+        },
+        {
+          "id": "caption-word-17-2",
+          "text": "баком.",
+          "start": 23.103,
+          "end": 23.443
         }
       ]
     },
     {
       "id": "caption-group-18",
-      "frame": 4,
-      "start": 16.71,
-      "end": 17.92,
-      "text": "Четыре свечи.",
+      "frame": 5,
+      "start": 24.107,
+      "end": 25.387,
+      "text": "Он выгоняет снегоход",
       "words": [
         {
           "id": "caption-word-18-0",
-          "text": "Четыре",
-          "start": 16.71,
-          "end": 17.15
+          "text": "Он",
+          "start": 24.107,
+          "end": 24.327
         },
         {
           "id": "caption-word-18-1",
-          "text": "свечи.",
-          "start": 17.15,
-          "end": 17.87
+          "text": "выгоняет",
+          "start": 24.307,
+          "end": 24.847
+        },
+        {
+          "id": "caption-word-18-2",
+          "text": "снегоход",
+          "start": 24.827,
+          "end": 25.367
         }
       ]
     },
     {
       "id": "caption-group-19",
-      "frame": 4,
-      "start": 17.92,
-      "end": 18.39,
-      "text": "И снегоход",
+      "frame": 5,
+      "start": 25.387,
+      "end": 26.607,
+      "text": "на середину полосы.",
       "words": [
         {
           "id": "caption-word-19-0",
-          "text": "И",
-          "start": 17.92,
-          "end": 18.01
+          "text": "на",
+          "start": 25.387,
+          "end": 25.567
         },
         {
           "id": "caption-word-19-1",
-          "text": "снегоход",
-          "start": 18.01,
-          "end": 18.39
+          "text": "середину",
+          "start": 25.547,
+          "end": 26.087
+        },
+        {
+          "id": "caption-word-19-2",
+          "text": "полосы.",
+          "start": 26.067,
+          "end": 26.487
         }
       ]
     },
     {
       "id": "caption-group-20",
-      "frame": 4,
-      "start": 18.39,
-      "end": 19.33,
-      "text": "с полным баком.",
+      "frame": 5,
+      "start": 26.987,
+      "end": 28.067,
+      "text": "Рут обливает его",
       "words": [
         {
           "id": "caption-word-20-0",
-          "text": "с",
-          "start": 18.39,
-          "end": 18.45
+          "text": "Рут",
+          "start": 26.987,
+          "end": 27.287
         },
         {
           "id": "caption-word-20-1",
-          "text": "полным",
-          "start": 18.46,
-          "end": 18.82
+          "text": "обливает",
+          "start": 27.307,
+          "end": 27.847
         },
         {
           "id": "caption-word-20-2",
-          "text": "баком.",
-          "start": 18.82,
-          "end": 19.21
+          "text": "его",
+          "start": 27.827,
+          "end": 28.087
         }
       ]
     },
     {
       "id": "caption-group-21",
       "frame": 5,
-      "start": 19.902,
-      "end": 20.402,
-      "text": "Он выгоняет",
+      "start": 28.067,
+      "end": 28.687,
+      "text": "топливом.",
       "words": [
         {
           "id": "caption-word-21-0",
-          "text": "Он",
-          "start": 19.902,
-          "end": 19.962
-        },
-        {
-          "id": "caption-word-21-1",
-          "text": "выгоняет",
-          "start": 19.962,
-          "end": 20.402
+          "text": "топливом.",
+          "start": 28.067,
+          "end": 28.567
         }
       ]
     },
     {
       "id": "caption-group-22",
       "frame": 5,
-      "start": 20.402,
-      "end": 21.412,
-      "text": "снегоход на середину",
+      "start": 28.787,
+      "end": 30.647,
+      "text": "Коул зажигает фальшфейер.",
       "words": [
         {
           "id": "caption-word-22-0",
-          "text": "снегоход",
-          "start": 20.402,
-          "end": 20.852
+          "text": "Коул",
+          "start": 28.787,
+          "end": 29.207
         },
         {
           "id": "caption-word-22-1",
-          "text": "на",
-          "start": 20.852,
-          "end": 20.902
+          "text": "зажигает",
+          "start": 29.187,
+          "end": 29.687
         },
         {
           "id": "caption-word-22-2",
-          "text": "середину",
-          "start": 20.972,
-          "end": 21.412
+          "text": "фальшфейер.",
+          "start": 29.707,
+          "end": 30.527
         }
       ]
     },
     {
       "id": "caption-group-23",
-      "frame": 5,
-      "start": 21.412,
-      "end": 22.282,
-      "text": "полосы.",
+      "frame": 6,
+      "start": 31.274,
+      "end": 32.834,
+      "text": "Огонь поднимается на десять",
       "words": [
         {
           "id": "caption-word-23-0",
-          "text": "полосы.",
-          "start": 21.412,
-          "end": 22.232
+          "text": "Огонь",
+          "start": 31.274,
+          "end": 31.654
+        },
+        {
+          "id": "caption-word-23-1",
+          "text": "поднимается",
+          "start": 31.634,
+          "end": 32.294
+        },
+        {
+          "id": "caption-word-23-2",
+          "text": "на",
+          "start": 32.274,
+          "end": 32.454
+        },
+        {
+          "id": "caption-word-23-3",
+          "text": "десять",
+          "start": 32.434,
+          "end": 32.814
         }
       ]
     },
     {
       "id": "caption-group-24",
-      "frame": 5,
-      "start": 22.282,
-      "end": 22.952,
-      "text": "Рут обливает",
+      "frame": 6,
+      "start": 32.834,
+      "end": 33.334,
+      "text": "метров.",
       "words": [
         {
           "id": "caption-word-24-0",
-          "text": "Рут",
-          "start": 22.282,
-          "end": 22.422
-        },
-        {
-          "id": "caption-word-24-1",
-          "text": "обливает",
-          "start": 22.422,
-          "end": 22.892
+          "text": "метров.",
+          "start": 32.834,
+          "end": 33.214
         }
       ]
     },
     {
       "id": "caption-group-25",
-      "frame": 5,
-      "start": 22.952,
-      "end": 23.912,
-      "text": "его топливом.",
+      "frame": 6,
+      "start": 33.514,
+      "end": 34.534,
+      "text": "Тени визжат.",
       "words": [
         {
           "id": "caption-word-25-0",
-          "text": "его",
-          "start": 22.952,
-          "end": 23.132
+          "text": "Тени",
+          "start": 33.514,
+          "end": 33.894
         },
         {
           "id": "caption-word-25-1",
-          "text": "топливом.",
-          "start": 23.152,
-          "end": 23.912
+          "text": "визжат.",
+          "start": 33.914,
+          "end": 34.414
         }
       ]
     },
     {
       "id": "caption-group-26",
-      "frame": 5,
-      "start": 23.912,
-      "end": 25.272,
-      "text": "Коул зажигает фальшфейер.",
+      "frame": 6,
+      "start": 34.554,
+      "end": 35.954,
+      "text": "Весь аэродром становится",
       "words": [
         {
           "id": "caption-word-26-0",
-          "text": "Коул",
-          "start": 23.912,
-          "end": 24.092
+          "text": "Весь",
+          "start": 34.554,
+          "end": 34.814
         },
         {
           "id": "caption-word-26-1",
-          "text": "зажигает",
-          "start": 24.092,
-          "end": 24.462
+          "text": "аэродром",
+          "start": 34.834,
+          "end": 35.374
         },
         {
           "id": "caption-word-26-2",
-          "text": "фальшфейер.",
-          "start": 24.462,
-          "end": 25.152
+          "text": "становится",
+          "start": 35.354,
+          "end": 35.934
         }
       ]
     },
     {
       "id": "caption-group-27",
       "frame": 6,
-      "start": 25.83,
-      "end": 26.83,
-      "text": "Огонь поднимается на",
+      "start": 35.954,
+      "end": 36.694,
+      "text": "оранжевым.",
       "words": [
         {
           "id": "caption-word-27-0",
-          "text": "Огонь",
-          "start": 25.83,
-          "end": 26.05
-        },
-        {
-          "id": "caption-word-27-1",
-          "text": "поднимается",
-          "start": 26.05,
-          "end": 26.71
-        },
-        {
-          "id": "caption-word-27-2",
-          "text": "на",
-          "start": 26.71,
-          "end": 26.83
+          "text": "оранжевым.",
+          "start": 35.954,
+          "end": 36.574
         }
       ]
     },
     {
       "id": "caption-group-28",
-      "frame": 6,
-      "start": 26.83,
-      "end": 27.79,
-      "text": "десять метров.",
+      "frame": 7,
+      "start": 37.331,
+      "end": 38.331,
+      "text": "Но огонь горит",
       "words": [
         {
           "id": "caption-word-28-0",
-          "text": "десять",
-          "start": 26.83,
-          "end": 27.19
+          "text": "Но",
+          "start": 37.331,
+          "end": 37.511
         },
         {
           "id": "caption-word-28-1",
-          "text": "метров.",
-          "start": 27.19,
-          "end": 27.77
+          "text": "огонь",
+          "start": 37.571,
+          "end": 37.911
+        },
+        {
+          "id": "caption-word-28-2",
+          "text": "горит",
+          "start": 37.931,
+          "end": 38.311
         }
       ]
     },
     {
       "id": "caption-group-29",
-      "frame": 6,
-      "start": 27.79,
-      "end": 28.79,
-      "text": "Тени визжат.",
+      "frame": 7,
+      "start": 38.331,
+      "end": 38.871,
+      "text": "быстро.",
       "words": [
         {
           "id": "caption-word-29-0",
-          "text": "Тени",
-          "start": 27.79,
-          "end": 28.01
-        },
-        {
-          "id": "caption-word-29-1",
-          "text": "визжат.",
-          "start": 28.01,
-          "end": 28.79
+          "text": "быстро.",
+          "start": 38.331,
+          "end": 38.751
         }
       ]
     },
     {
       "id": "caption-group-30",
-      "frame": 6,
-      "start": 28.79,
-      "end": 29.8,
-      "text": "Весь аэродром становится",
+      "frame": 7,
+      "start": 39.131,
+      "end": 40.031,
+      "text": "Десять минут.",
       "words": [
         {
           "id": "caption-word-30-0",
-          "text": "Весь",
-          "start": 28.79,
-          "end": 28.95
+          "text": "Десять",
+          "start": 39.131,
+          "end": 39.551
         },
         {
           "id": "caption-word-30-1",
-          "text": "аэродром",
-          "start": 28.95,
-          "end": 29.31
-        },
-        {
-          "id": "caption-word-30-2",
-          "text": "становится",
-          "start": 29.31,
-          "end": 29.8
+          "text": "минут.",
+          "start": 39.531,
+          "end": 39.911
         }
       ]
     },
     {
       "id": "caption-group-31",
-      "frame": 6,
-      "start": 29.8,
-      "end": 30.45,
-      "text": "оранжевым.",
+      "frame": 7,
+      "start": 40.051,
+      "end": 40.471,
+      "text": "Пять.",
       "words": [
         {
           "id": "caption-word-31-0",
-          "text": "оранжевым.",
-          "start": 29.8,
-          "end": 30.33
+          "text": "Пять.",
+          "start": 40.051,
+          "end": 40.351
         }
       ]
     },
     {
       "id": "caption-group-32",
       "frame": 7,
-      "start": 30.962,
-      "end": 31.422,
-      "text": "Но огонь",
+      "start": 40.531,
+      "end": 42.111,
+      "text": "Пламя начинает сжиматься.",
       "words": [
         {
           "id": "caption-word-32-0",
-          "text": "Но",
-          "start": 30.962,
-          "end": 31.072
+          "text": "Пламя",
+          "start": 40.531,
+          "end": 40.871
         },
         {
           "id": "caption-word-32-1",
-          "text": "огонь",
-          "start": 31.072,
-          "end": 31.422
+          "text": "начинает",
+          "start": 40.891,
+          "end": 41.391
+        },
+        {
+          "id": "caption-word-32-2",
+          "text": "сжиматься.",
+          "start": 41.371,
+          "end": 41.991
         }
       ]
     },
     {
       "id": "caption-group-33",
       "frame": 7,
-      "start": 31.422,
-      "end": 32.452,
-      "text": "горит быстро.",
+      "start": 42.171,
+      "end": 43.791,
+      "text": "Темнота наклоняется ближе.",
       "words": [
         {
           "id": "caption-word-33-0",
-          "text": "горит",
-          "start": 31.422,
-          "end": 31.752
+          "text": "Темнота",
+          "start": 42.171,
+          "end": 42.631
         },
         {
           "id": "caption-word-33-1",
-          "text": "быстро.",
-          "start": 31.822,
-          "end": 32.412
+          "text": "наклоняется",
+          "start": 42.611,
+          "end": 43.271
+        },
+        {
+          "id": "caption-word-33-2",
+          "text": "ближе.",
+          "start": 43.291,
+          "end": 43.671
         }
       ]
     },
     {
       "id": "caption-group-34",
-      "frame": 7,
-      "start": 32.452,
-      "end": 33.442,
-      "text": "Десять минут.",
+      "frame": 8,
+      "start": 45.015,
+      "end": 45.695,
+      "text": "Бэр стоит",
       "words": [
         {
           "id": "caption-word-34-0",
-          "text": "Десять",
-          "start": 32.452,
-          "end": 32.772
+          "text": "Бэр",
+          "start": 45.015,
+          "end": 45.355
         },
         {
           "id": "caption-word-34-1",
-          "text": "минут.",
-          "start": 32.852,
-          "end": 33.412
+          "text": "стоит",
+          "start": 45.375,
+          "end": 45.715
         }
       ]
     },
     {
       "id": "caption-group-35",
-      "frame": 7,
-      "start": 33.442,
-      "end": 34.452,
-      "text": "Пять.",
+      "frame": 8,
+      "start": 45.695,
+      "end": 46.695,
+      "text": "на краю света",
       "words": [
         {
           "id": "caption-word-35-0",
-          "text": "Пять.",
-          "start": 33.442,
-          "end": 34.412
+          "text": "на",
+          "start": 45.695,
+          "end": 45.875
+        },
+        {
+          "id": "caption-word-35-1",
+          "text": "краю",
+          "start": 45.855,
+          "end": 46.195
+        },
+        {
+          "id": "caption-word-35-2",
+          "text": "света",
+          "start": 46.215,
+          "end": 46.595
         }
       ]
     },
     {
       "id": "caption-group-36",
-      "frame": 7,
-      "start": 34.452,
-      "end": 35.477,
-      "text": "Пламя начинает сжиматься.",
+      "frame": 8,
+      "start": 46.695,
+      "end": 47.215,
+      "text": "и лает",
       "words": [
         {
           "id": "caption-word-36-0",
-          "text": "Пламя",
-          "start": 34.452,
-          "end": 34.572
+          "text": "и",
+          "start": 46.695,
+          "end": 46.835
         },
         {
           "id": "caption-word-36-1",
-          "text": "начинает",
-          "start": 34.642,
-          "end": 34.942
-        },
-        {
-          "id": "caption-word-36-2",
-          "text": "сжиматься.",
-          "start": 34.942,
-          "end": 35.477
+          "text": "лает",
+          "start": 46.855,
+          "end": 47.235
         }
       ]
     },
     {
       "id": "caption-group-37",
-      "frame": 7,
-      "start": 35.477,
-      "end": 36.932,
-      "text": "Темнота наклоняется ближе.",
+      "frame": 8,
+      "start": 47.215,
+      "end": 47.915,
+      "text": "на тени.",
       "words": [
         {
           "id": "caption-word-37-0",
-          "text": "Темнота",
-          "start": 35.477,
-          "end": 35.852
+          "text": "на",
+          "start": 47.215,
+          "end": 47.395
         },
         {
           "id": "caption-word-37-1",
-          "text": "наклоняется",
-          "start": 35.852,
-          "end": 36.412
-        },
-        {
-          "id": "caption-word-37-2",
-          "text": "ближе.",
-          "start": 36.412,
-          "end": 36.812
+          "text": "тени.",
+          "start": 47.415,
+          "end": 47.795
         }
       ]
     },
     {
       "id": "caption-group-38",
       "frame": 8,
-      "start": 37.493,
-      "end": 37.973,
-      "text": "Бэр стоит",
+      "start": 48.135,
+      "end": 49.315,
+      "text": "Он не отступает.",
       "words": [
         {
           "id": "caption-word-38-0",
-          "text": "Бэр",
-          "start": 37.493,
-          "end": 37.633
+          "text": "Он",
+          "start": 48.135,
+          "end": 48.315
         },
         {
           "id": "caption-word-38-1",
-          "text": "стоит",
-          "start": 37.633,
-          "end": 37.883
+          "text": "не",
+          "start": 48.335,
+          "end": 48.515
+        },
+        {
+          "id": "caption-word-38-2",
+          "text": "отступает.",
+          "start": 48.535,
+          "end": 49.195
         }
       ]
     },
     {
       "id": "caption-group-39",
       "frame": 8,
-      "start": 37.973,
-      "end": 38.343,
-      "text": "на краю",
+      "start": 49.455,
+      "end": 50.275,
+      "text": "Ни на шаг.",
       "words": [
         {
           "id": "caption-word-39-0",
-          "text": "на",
-          "start": 37.973,
-          "end": 38.023
+          "text": "Ни",
+          "start": 49.455,
+          "end": 49.635
         },
         {
           "id": "caption-word-39-1",
-          "text": "краю",
-          "start": 38.023,
-          "end": 38.343
+          "text": "на",
+          "start": 49.655,
+          "end": 49.835
+        },
+        {
+          "id": "caption-word-39-2",
+          "text": "шаг.",
+          "start": 49.895,
+          "end": 50.155
         }
       ]
     },
     {
       "id": "caption-group-40",
-      "frame": 8,
-      "start": 38.343,
-      "end": 38.733,
-      "text": "света и",
+      "frame": 9,
+      "start": 51.072,
+      "end": 52.352,
+      "text": "Тут Рут смотрит",
       "words": [
         {
           "id": "caption-word-40-0",
-          "text": "света",
-          "start": 38.343,
-          "end": 38.653
+          "text": "Тут",
+          "start": 51.072,
+          "end": 51.332
         },
         {
           "id": "caption-word-40-1",
-          "text": "и",
-          "start": 38.693,
-          "end": 38.743
+          "text": "Рут",
+          "start": 51.512,
+          "end": 51.852
+        },
+        {
+          "id": "caption-word-40-2",
+          "text": "смотрит",
+          "start": 51.872,
+          "end": 52.332
         }
       ]
     },
     {
       "id": "caption-group-41",
-      "frame": 8,
-      "start": 38.733,
-      "end": 39.853,
-      "text": "лает на тени.",
+      "frame": 9,
+      "start": 52.352,
+      "end": 52.852,
+      "text": "на часы.",
       "words": [
         {
           "id": "caption-word-41-0",
-          "text": "лает",
-          "start": 38.733,
-          "end": 38.963
+          "text": "на",
+          "start": 52.352,
+          "end": 52.532
         },
         {
           "id": "caption-word-41-1",
-          "text": "на",
-          "start": 39.053,
-          "end": 39.103
-        },
-        {
-          "id": "caption-word-41-2",
-          "text": "тени.",
-          "start": 39.103,
-          "end": 39.813
+          "text": "часы.",
+          "start": 52.512,
+          "end": 52.852
         }
       ]
     },
     {
       "id": "caption-group-42",
-      "frame": 8,
-      "start": 39.853,
-      "end": 40.983,
-      "text": "Он не отступает.",
+      "frame": 9,
+      "start": 52.852,
+      "end": 53.912,
+      "text": "Коул,",
       "words": [
         {
           "id": "caption-word-42-0",
-          "text": "Он",
-          "start": 39.853,
-          "end": 39.973
-        },
-        {
-          "id": "caption-word-42-1",
-          "text": "не",
-          "start": 39.973,
-          "end": 40.043
-        },
-        {
-          "id": "caption-word-42-2",
-          "text": "отступает.",
-          "start": 40.153,
-          "end": 40.983
+          "text": "Коул,",
+          "start": 52.852,
+          "end": 53.912
         }
       ]
     },
     {
       "id": "caption-group-43",
-      "frame": 8,
-      "start": 40.983,
-      "end": 41.733,
-      "text": "Ни на шаг.",
+      "frame": 9,
+      "start": 53.912,
+      "end": 55.212,
+      "text": "какое сегодня число?",
       "words": [
         {
           "id": "caption-word-43-0",
-          "text": "Ни",
-          "start": 40.983,
-          "end": 41.143
+          "text": "какое",
+          "start": 53.912,
+          "end": 54.252
         },
         {
           "id": "caption-word-43-1",
-          "text": "на",
-          "start": 41.143,
-          "end": 41.303
+          "text": "сегодня",
+          "start": 54.312,
+          "end": 54.732
         },
         {
           "id": "caption-word-43-2",
-          "text": "шаг.",
-          "start": 41.303,
-          "end": 41.613
+          "text": "число?",
+          "start": 54.752,
+          "end": 55.092
         }
       ]
     },
     {
       "id": "caption-group-44",
       "frame": 9,
-      "start": 42.3,
-      "end": 42.72,
-      "text": "Тут Рут",
+      "start": 55.392,
+      "end": 56.972,
+      "text": "Двадцать первое января.",
       "words": [
         {
           "id": "caption-word-44-0",
-          "text": "Тут",
-          "start": 42.3,
-          "end": 42.48
+          "text": "Двадцать",
+          "start": 55.392,
+          "end": 55.932
         },
         {
           "id": "caption-word-44-1",
-          "text": "Рут",
-          "start": 42.48,
-          "end": 42.72
+          "text": "первое",
+          "start": 55.952,
+          "end": 56.372
+        },
+        {
+          "id": "caption-word-44-2",
+          "text": "января.",
+          "start": 56.392,
+          "end": 56.852
         }
       ]
     },
     {
       "id": "caption-group-45",
       "frame": 9,
-      "start": 42.72,
-      "end": 43.79,
-      "text": "смотрит на часы.",
+      "start": 60.592,
+      "end": 62.012,
+      "text": "Конец долгой ночи.",
       "words": [
         {
           "id": "caption-word-45-0",
-          "text": "смотрит",
-          "start": 42.72,
-          "end": 43.25
+          "text": "Конец",
+          "start": 60.592,
+          "end": 61.012
         },
         {
           "id": "caption-word-45-1",
-          "text": "на",
-          "start": 43.25,
-          "end": 43.4
+          "text": "долгой",
+          "start": 61.072,
+          "end": 61.492
         },
         {
           "id": "caption-word-45-2",
-          "text": "часы.",
-          "start": 43.4,
-          "end": 43.79
+          "text": "ночи.",
+          "start": 61.552,
+          "end": 61.892
         }
       ]
     },
     {
       "id": "caption-group-46",
-      "frame": 9,
-      "start": 43.79,
-      "end": 44.05,
-      "text": "Коул,",
+      "frame": 10,
+      "start": 63.345,
+      "end": 65.265,
+      "text": "На горизонте тонкая золотая",
       "words": [
         {
           "id": "caption-word-46-0",
-          "text": "Коул,",
-          "start": 43.79,
-          "end": 44.05
+          "text": "На",
+          "start": 63.345,
+          "end": 63.525
+        },
+        {
+          "id": "caption-word-46-1",
+          "text": "горизонте",
+          "start": 63.505,
+          "end": 64.165
+        },
+        {
+          "id": "caption-word-46-2",
+          "text": "тонкая",
+          "start": 64.345,
+          "end": 64.805
+        },
+        {
+          "id": "caption-word-46-3",
+          "text": "золотая",
+          "start": 64.785,
+          "end": 65.245
         }
       ]
     },
     {
       "id": "caption-group-47",
-      "frame": 9,
-      "start": 44.05,
-      "end": 45.45,
-      "text": "какое сегодня число?",
+      "frame": 10,
+      "start": 65.265,
+      "end": 65.805,
+      "text": "линия.",
       "words": [
         {
           "id": "caption-word-47-0",
-          "text": "какое",
-          "start": 44.05,
-          "end": 44.39
-        },
-        {
-          "id": "caption-word-47-1",
-          "text": "сегодня",
-          "start": 44.39,
-          "end": 44.87
-        },
-        {
-          "id": "caption-word-47-2",
-          "text": "число?",
-          "start": 44.87,
-          "end": 45.45
+          "text": "линия.",
+          "start": 65.265,
+          "end": 65.685
         }
       ]
     },
     {
       "id": "caption-group-48",
-      "frame": 9,
-      "start": 45.45,
-      "end": 47.18,
-      "text": "Двадцать первое января.",
+      "frame": 10,
+      "start": 65.905,
+      "end": 66.945,
+      "text": "Первый рассвет за",
       "words": [
         {
           "id": "caption-word-48-0",
-          "text": "Двадцать",
-          "start": 45.45,
-          "end": 45.919
+          "text": "Первый",
+          "start": 65.905,
+          "end": 66.285
         },
         {
           "id": "caption-word-48-1",
-          "text": "первое",
-          "start": 45.919,
-          "end": 46.27
+          "text": "рассвет",
+          "start": 66.265,
+          "end": 66.765
         },
         {
           "id": "caption-word-48-2",
-          "text": "января.",
-          "start": 46.27,
-          "end": 47.13
+          "text": "за",
+          "start": 66.785,
+          "end": 66.965
         }
       ]
     },
     {
       "id": "caption-group-49",
-      "frame": 9,
-      "start": 47.18,
-      "end": 48.25,
-      "text": "Конец долгой ночи.",
+      "frame": 10,
+      "start": 66.945,
+      "end": 68.245,
+      "text": "шестьдесят четыре дня.",
       "words": [
         {
           "id": "caption-word-49-0",
-          "text": "Конец",
-          "start": 47.18,
-          "end": 47.44
+          "text": "шестьдесят",
+          "start": 66.945,
+          "end": 67.485
         },
         {
           "id": "caption-word-49-1",
-          "text": "долгой",
-          "start": 47.5,
-          "end": 47.78
+          "text": "четыре",
+          "start": 67.505,
+          "end": 67.885
         },
         {
           "id": "caption-word-49-2",
-          "text": "ночи.",
-          "start": 47.86,
-          "end": 48.13
+          "text": "дня.",
+          "start": 67.865,
+          "end": 68.125
         }
       ]
     },
     {
       "id": "caption-group-50",
-      "frame": 10,
-      "start": 48.765,
-      "end": 49.795,
-      "text": "На горизонте тонкая",
+      "frame": 11,
+      "start": 68.957,
+      "end": 70.237,
+      "text": "Солнечный свет падает",
       "words": [
         {
           "id": "caption-word-50-0",
-          "text": "На",
-          "start": 48.765,
-          "end": 48.855
+          "text": "Солнечный",
+          "start": 68.957,
+          "end": 69.537
         },
         {
           "id": "caption-word-50-1",
-          "text": "горизонте",
-          "start": 48.855,
-          "end": 49.368
+          "text": "свет",
+          "start": 69.517,
+          "end": 69.817
         },
         {
           "id": "caption-word-50-2",
-          "text": "тонкая",
-          "start": 49.425,
-          "end": 49.795
+          "text": "падает",
+          "start": 69.837,
+          "end": 70.257
         }
       ]
     },
     {
       "id": "caption-group-51",
-      "frame": 10,
-      "start": 49.795,
-      "end": 50.955,
-      "text": "золотая линия.",
+      "frame": 11,
+      "start": 70.237,
+      "end": 70.837,
+      "text": "на снег.",
       "words": [
         {
           "id": "caption-word-51-0",
-          "text": "золотая",
-          "start": 49.795,
-          "end": 50.235
+          "text": "на",
+          "start": 70.237,
+          "end": 70.417
         },
         {
           "id": "caption-word-51-1",
-          "text": "линия.",
-          "start": 50.265,
-          "end": 50.905
+          "text": "снег.",
+          "start": 70.397,
+          "end": 70.737
         }
       ]
     },
     {
       "id": "caption-group-52",
-      "frame": 10,
-      "start": 50.955,
-      "end": 51.555,
-      "text": "Первый рассвет",
+      "frame": 11,
+      "start": 70.837,
+      "end": 71.317,
+      "text": "И тени",
       "words": [
         {
           "id": "caption-word-52-0",
-          "text": "Первый",
-          "start": 50.955,
-          "end": 51.175
+          "text": "И",
+          "start": 70.837,
+          "end": 70.977
         },
         {
           "id": "caption-word-52-1",
-          "text": "рассвет",
-          "start": 51.175,
-          "end": 51.475
+          "text": "тени",
+          "start": 70.997,
+          "end": 71.297
         }
       ]
     },
     {
       "id": "caption-group-53",
-      "frame": 10,
-      "start": 51.555,
-      "end": 52.15,
-      "text": "за шестьдесят",
+      "frame": 11,
+      "start": 71.317,
+      "end": 72.157,
+      "text": "не отступают.",
       "words": [
         {
           "id": "caption-word-53-0",
-          "text": "за",
-          "start": 51.555,
-          "end": 51.625
+          "text": "не",
+          "start": 71.317,
+          "end": 71.497
         },
         {
           "id": "caption-word-53-1",
-          "text": "шестьдесят",
-          "start": 51.625,
-          "end": 52.15
+          "text": "отступают.",
+          "start": 71.477,
+          "end": 72.097
         }
       ]
     },
     {
       "id": "caption-group-54",
-      "frame": 10,
-      "start": 52.15,
-      "end": 52.865,
-      "text": "четыре дня.",
+      "frame": 11,
+      "start": 72.157,
+      "end": 72.877,
+      "text": "Они горят.",
       "words": [
         {
           "id": "caption-word-54-0",
-          "text": "четыре",
-          "start": 52.15,
-          "end": 52.465
+          "text": "Они",
+          "start": 72.157,
+          "end": 72.417
         },
         {
           "id": "caption-word-54-1",
-          "text": "дня.",
-          "start": 52.465,
-          "end": 52.745
+          "text": "горят.",
+          "start": 72.437,
+          "end": 72.817
         }
       ]
     },
     {
       "id": "caption-group-55",
       "frame": 11,
-      "start": 53.329,
-      "end": 54.539,
-      "text": "Солнечный свет падает",
+      "start": 72.877,
+      "end": 73.777,
+      "text": "Все до одной.",
       "words": [
         {
           "id": "caption-word-55-0",
-          "text": "Солнечный",
-          "start": 53.329,
-          "end": 53.869
+          "text": "Все",
+          "start": 72.877,
+          "end": 73.137
         },
         {
           "id": "caption-word-55-1",
-          "text": "свет",
-          "start": 53.979,
-          "end": 54.159
+          "text": "до",
+          "start": 73.117,
+          "end": 73.297
         },
         {
           "id": "caption-word-55-2",
-          "text": "падает",
-          "start": 54.159,
-          "end": 54.539
+          "text": "одной.",
+          "start": 73.277,
+          "end": 73.657
         }
       ]
     },
     {
       "id": "caption-group-56",
-      "frame": 11,
-      "start": 54.539,
-      "end": 55.109,
-      "text": "на снег.",
+      "frame": 12,
+      "start": 74.425,
+      "end": 75.465,
+      "text": "Последнее правило:",
       "words": [
         {
           "id": "caption-word-56-0",
-          "text": "на",
-          "start": 54.539,
-          "end": 54.619
+          "text": "Последнее",
+          "start": 74.425,
+          "end": 75.005
         },
         {
           "id": "caption-word-56-1",
-          "text": "снег.",
-          "start": 54.679,
-          "end": 55.109
+          "text": "правило:",
+          "start": 74.985,
+          "end": 75.445
         }
       ]
     },
     {
       "id": "caption-group-57",
-      "frame": 11,
-      "start": 55.109,
-      "end": 55.469,
-      "text": "И тени",
+      "frame": 12,
+      "start": 75.465,
+      "end": 76.505,
+      "text": "в долгой темноте",
       "words": [
         {
           "id": "caption-word-57-0",
-          "text": "И",
-          "start": 55.109,
-          "end": 55.179
+          "text": "в",
+          "start": 75.465,
+          "end": 75.605
         },
         {
           "id": "caption-word-57-1",
-          "text": "тени",
-          "start": 55.179,
-          "end": 55.459
+          "text": "долгой",
+          "start": 75.585,
+          "end": 75.965
+        },
+        {
+          "id": "caption-word-57-2",
+          "text": "темноте",
+          "start": 76.025,
+          "end": 76.445
         }
       ]
     },
     {
       "id": "caption-group-58",
-      "frame": 11,
-      "start": 55.469,
-      "end": 56.329,
-      "text": "не отступают.",
+      "frame": 12,
+      "start": 76.505,
+      "end": 76.965,
+      "text": "свет",
       "words": [
         {
           "id": "caption-word-58-0",
-          "text": "не",
-          "start": 55.469,
-          "end": 55.609
-        },
-        {
-          "id": "caption-word-58-1",
-          "text": "отступают.",
-          "start": 55.609,
-          "end": 56.319
+          "text": "свет",
+          "start": 76.505,
+          "end": 76.845
         }
       ]
     },
     {
       "id": "caption-group-59",
-      "frame": 11,
-      "start": 56.329,
-      "end": 57.019,
-      "text": "Они горят.",
+      "frame": 12,
+      "start": 77.025,
+      "end": 77.925,
+      "text": "это патроны.",
       "words": [
         {
           "id": "caption-word-59-0",
-          "text": "Они",
-          "start": 56.329,
-          "end": 56.529
+          "text": "это",
+          "start": 77.025,
+          "end": 77.245
         },
         {
           "id": "caption-word-59-1",
-          "text": "горят.",
-          "start": 56.529,
-          "end": 57.019
+          "text": "патроны.",
+          "start": 77.265,
+          "end": 77.805
         }
       ]
     },
     {
       "id": "caption-group-60",
-      "frame": 11,
-      "start": 57.019,
-      "end": 58.079,
-      "text": "Все до одной.",
+      "frame": 12,
+      "start": 78.025,
+      "end": 78.545,
+      "text": "Не трать",
       "words": [
         {
           "id": "caption-word-60-0",
-          "text": "Все",
-          "start": 57.019,
-          "end": 57.179
+          "text": "Не",
+          "start": 78.025,
+          "end": 78.205
         },
         {
           "id": "caption-word-60-1",
-          "text": "до",
-          "start": 57.249,
-          "end": 57.369
-        },
-        {
-          "id": "caption-word-60-2",
-          "text": "одной.",
-          "start": 57.369,
-          "end": 57.959
+          "text": "трать",
+          "start": 78.185,
+          "end": 78.565
         }
       ]
     },
     {
       "id": "caption-group-61",
       "frame": 12,
-      "start": 58.58,
-      "end": 59.518,
-      "text": "Последнее правило:",
+      "start": 78.545,
+      "end": 79.165,
+      "text": "его зря.",
       "words": [
         {
           "id": "caption-word-61-0",
-          "text": "Последнее",
-          "start": 58.58,
-          "end": 59.076
+          "text": "его",
+          "start": 78.545,
+          "end": 78.805
         },
         {
           "id": "caption-word-61-1",
-          "text": "правило:",
-          "start": 59.076,
-          "end": 59.518
+          "text": "зря.",
+          "start": 78.785,
+          "end": 79.045
         }
       ]
     },
     {
       "id": "caption-group-62",
       "frame": 12,
-      "start": 59.518,
-      "end": 59.904,
-      "text": "в долгой",
+      "start": 79.225,
+      "end": 79.665,
+      "text": "Ведь до",
       "words": [
         {
           "id": "caption-word-62-0",
-          "text": "в",
-          "start": 59.518,
-          "end": 59.573
+          "text": "Ведь",
+          "start": 79.225,
+          "end": 79.525
         },
         {
           "id": "caption-word-62-1",
-          "text": "долгой",
-          "start": 59.573,
-          "end": 59.904
+          "text": "до",
+          "start": 79.505,
+          "end": 79.685
         }
       ]
     },
     {
       "id": "caption-group-63",
       "frame": 12,
-      "start": 59.904,
-      "end": 60.72,
-      "text": "темноте свет",
+      "start": 79.665,
+      "end": 80.785,
+      "text": "следующей зимы всего",
       "words": [
         {
           "id": "caption-word-63-0",
-          "text": "темноте",
-          "start": 59.904,
-          "end": 60.29
+          "text": "следующей",
+          "start": 79.665,
+          "end": 80.205
         },
         {
           "id": "caption-word-63-1",
-          "text": "свет",
-          "start": 60.29,
-          "end": 60.63
+          "text": "зимы",
+          "start": 80.185,
+          "end": 80.485
+        },
+        {
+          "id": "caption-word-63-2",
+          "text": "всего",
+          "start": 80.465,
+          "end": 80.805
         }
       ]
     },
     {
       "id": "caption-group-64",
       "frame": 12,
-      "start": 60.72,
-      "end": 61.66,
-      "text": "это патроны.",
+      "start": 80.785,
+      "end": 81.645,
+      "text": "триста дней.",
       "words": [
         {
           "id": "caption-word-64-0",
-          "text": "это",
-          "start": 60.72,
-          "end": 60.77
+          "text": "триста",
+          "start": 80.785,
+          "end": 81.205
         },
         {
           "id": "caption-word-64-1",
-          "text": "патроны.",
-          "start": 60.83,
-          "end": 61.64
-        }
-      ]
-    },
-    {
-      "id": "caption-group-65",
-      "frame": 12,
-      "start": 61.66,
-      "end": 62.27,
-      "text": "Не трать",
-      "words": [
-        {
-          "id": "caption-word-65-0",
-          "text": "Не",
-          "start": 61.66,
-          "end": 61.82
-        },
-        {
-          "id": "caption-word-65-1",
-          "text": "трать",
-          "start": 61.82,
-          "end": 62.27
-        }
-      ]
-    },
-    {
-      "id": "caption-group-66",
-      "frame": 12,
-      "start": 62.27,
-      "end": 62.86,
-      "text": "его зря.",
-      "words": [
-        {
-          "id": "caption-word-66-0",
-          "text": "его",
-          "start": 62.27,
-          "end": 62.44
-        },
-        {
-          "id": "caption-word-66-1",
-          "text": "зря.",
-          "start": 62.56,
-          "end": 62.84
-        }
-      ]
-    },
-    {
-      "id": "caption-group-67",
-      "frame": 12,
-      "start": 62.86,
-      "end": 63.15,
-      "text": "Ведь до",
-      "words": [
-        {
-          "id": "caption-word-67-0",
-          "text": "Ведь",
-          "start": 62.86,
-          "end": 63.04
-        },
-        {
-          "id": "caption-word-67-1",
-          "text": "до",
-          "start": 63.05,
-          "end": 63.15
-        }
-      ]
-    },
-    {
-      "id": "caption-group-68",
-      "frame": 12,
-      "start": 63.15,
-      "end": 63.84,
-      "text": "следующей зимы",
-      "words": [
-        {
-          "id": "caption-word-68-0",
-          "text": "следующей",
-          "start": 63.15,
-          "end": 63.62
-        },
-        {
-          "id": "caption-word-68-1",
-          "text": "зимы",
-          "start": 63.62,
-          "end": 63.77
-        }
-      ]
-    },
-    {
-      "id": "caption-group-69",
-      "frame": 12,
-      "start": 63.84,
-      "end": 65.05,
-      "text": "всего триста дней.",
-      "words": [
-        {
-          "id": "caption-word-69-0",
-          "text": "всего",
-          "start": 63.84,
-          "end": 64.07
-        },
-        {
-          "id": "caption-word-69-1",
-          "text": "триста",
-          "start": 64.07,
-          "end": 64.55
-        },
-        {
-          "id": "caption-word-69-2",
           "text": "дней.",
-          "start": 64.55,
-          "end": 64.93
+          "start": 81.225,
+          "end": 81.525
         }
       ]
     }

@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Beat02
 
 - scene: see .hyperframes/gen.py
-- duration: 7.660s
+- duration: 8.364s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Аэродром Кеттл-Крик. Прожекторы мигают. Двенадцать выживших в ангаре. Топлива на двадцать минут."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Beat09
 
 - scene: see .hyperframes/gen.py
-- duration: 7.319s
+- duration: 12.313s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Тут Рут смотрит на часы. Коул, какое сегодня число? Двадцать первое января. Конец долгой ночи."
