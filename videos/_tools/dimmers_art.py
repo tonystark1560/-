@@ -44,7 +44,7 @@ SHOTS = {
     [("one candle flame bending sideways, dark room, thin black shadow hand reaching to it", 0, "ember"),
      ("extinguished candle with rising smoke, darkness, black shadow hand", "out", "dust")]],
 3: [
-    [(f"{ONE}, stepping out of a dark cabin corner, {RUTH} backing away, candle light", 0, "dust")],
+    [(f"{ONE}, glowing eyes, stepping out of the darkest corner of a log cabin room, one candle on the floor", 0, "dust")],
     [(f"{COLE} setting curtains on fire, bright flames, dark cabin interior", 0, "ember")],
     [(f"{ONE}, screaming, dissolving in roaring flames, dark cabin interior", 0, "ember")],
     [("roaring fire flames, sparks, black background", 0, "ember")],
@@ -85,7 +85,7 @@ SHOTS = {
 6: [
     [(f"{COLE} running over snow field toward one distant bright light, back view, dark sky", 0, "snow")],
     [("snowy airstrip hangar with floodlights, group of frightened people in winter coats", 0, "snow")],
-    [(f"hangar in small island of light surrounded by hundreds of {DIM}", 0, "snow")],
+    [(f"airplane hangar with bright light inside on a snowy field, crowd of {DIM} around it in the dark", 0, "snow")],
     [(f"close up of {COLE} thinking, red flare in hand, hangar light", 0, "dust")],
     [(f"{RUTH} pouring fuel on a snowmobile on snowy runway", 0, "snow"),
      (f"{COLE} holding a burning red flare over his head, snowy runway, red light", "lights", "ember")],
@@ -111,7 +111,7 @@ def jobs():
                 j = dict(p=f"{p}, {DAY if day else STYLE}", seed=part * 1000 + i * 10 + k)
                 if day:
                     j["neg"] = "photo, text, watermark, signature, logo, frame, border, blurry, deformed, people"
-                elif "alien silhouette" in p and BEAR not in p:
+                elif "alien silhouette" in p and not any(who in p for who in (BEAR, RUTH, COLE)):
                     j["neg"] = "clothes, suit, jacket, trousers, shoes, robe, hood, veil, dress, eyes, animal, horns, " + NEG
                 out[f"p{part}f{i:02d}{'ab'[k]}"] = j
     return out
