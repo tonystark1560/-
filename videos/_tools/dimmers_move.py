@@ -22,7 +22,7 @@ MOVE = {
 "p1f07a": ("loop", "Extreme close up of an old oil lantern. The flame bends sideways as if something pulls it, flutters, stretches long and shivers, the light trembles on the man's face."),
 "p1f08a": ("act", f"{DIM} stand in a row at the edge of firelight on snow. They sway, lift their long arms, the first one bends forward and steps closer, the others follow."),
 "p1f09a": ("act", f"{COLE.capitalize()} stands on a snowy porch with {BEAR}. The man turns his head and stares into the dark, puts his hand on the dog, the dog stands up and growls, snow falls."),
-"p1f09b": ("act", f"{COLE.capitalize()} fires a flare gun up into the sky, red sparks burst from the barrel, bright red light floods the snowy yard, red smoke rolls, his arm jerks back."),
+"p1f09b": ("act", f"{COLE.capitalize()} seen from behind fires a flare gun up into the sky, red sparks burst from the barrel, bright red light floods the snowy yard, red smoke rolls, his arm jerks back."),
 "p1f10a": ("act", f"{DIM} recoil from bright red light on a snowy field. They throw their long arms over their heads, bend backwards and stagger away."),
 "p1f11a": ("loop", "Long footprints in the snow lead to a log cabin at night. Wind blows snow over the tracks, the light in the windows flickers, pine branches sway."),
 "p1f12a": ("loop", "A glowing oil lantern stands alone on the snow in black darkness. The flame flickers and shrinks, the circle of light breathes, snow falls."),
