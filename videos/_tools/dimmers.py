@@ -24,7 +24,7 @@ CSS = f"""
 .glow{{position:absolute;inset:-200px;opacity:0;mix-blend-mode:screen;}}
 .loc{{position:absolute;left:0;right:0;top:74px;text-align:center;font-weight:800;font-size:30px;letter-spacing:.24em;color:#C9D2E0;text-transform:uppercase;text-shadow:0 2px 10px #000;}}
 .row{{position:absolute;left:0;right:0;top:128px;display:flex;justify-content:center;gap:14px;}}
-.ctr{{padding:10px 18px;border-radius:8px;background:rgba(6,9,16,.72);border-bottom:4px solid {GOLD};font-weight:900;font-size:28px;letter-spacing:.06em;color:#F2F4F8;}}
+.ctr{{padding:10px 18px;border-radius:8px;background:rgba(6,9,16,.72);border-bottom:4px solid {GOLD};font-weight:900;font-size:28px;letter-spacing:.06em;color:#F2F4F8;white-space:nowrap;}}
 .ctr b{{color:{GOLD};}}
 .tag{{position:absolute;left:50%;padding:14px 28px;border-radius:8px;font-weight:900;font-size:42px;letter-spacing:.03em;text-transform:uppercase;color:#fff;background:{RED};white-space:nowrap;box-shadow:0 10px 40px rgba(0,0,0,.6);}}
 .tag.gold{{background:{GOLD};color:#14100a;}} .tag.white{{background:#F2F4F8;color:#10131a;}} .tag.green{{background:#3CF2A0;color:#04210f;}}
