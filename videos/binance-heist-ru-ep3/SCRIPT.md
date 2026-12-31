@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep3
 
-**Voice:** XTTS-v2 from a reference clip, tempo 1.15
+**Voice:** ESpeech (F5-TTS) from a reference clip, stresses in stress.json
 
 ---
 

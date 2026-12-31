@@ -21,7 +21,7 @@ music: none
 - duration: 4.904s
 - transition_in: crossfade
 - status: animated
-- voiceover: "Фишинговые сайты. Поддельные страницы входа, точь-в-точь как настоящая."
+- voiceover: "Фишинговые сайты. Поддельные страницы входа, точь-в-точь как настоящие."
 - src: compositions/frames/02-scene-2.html
 
 ## Frame 3 — Scene 3

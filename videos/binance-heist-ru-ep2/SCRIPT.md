@@ -1,6 +1,6 @@
 # SCRIPT — binance-heist-ru-ep2
 
-**Voice:** XTTS-v2 from a reference clip, tempo 1.15
+**Voice:** ESpeech (F5-TTS) from a reference clip, stresses in stress.json
 
 ---
 
@@ -10,7 +10,7 @@
 
 ## Line 2 — scene-2 (Frame 2)
 
-    Фишинговые сайты. Поддельные страницы входа, точь-в-точь как настоящая.
+    Фишинговые сайты. Поддельные страницы входа, точь-в-точь как настоящие.
 
 ## Line 3 — scene-3 (Frame 3)
 
