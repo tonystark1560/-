@@ -8,8 +8,8 @@ import json, sys
 COLE = "bearded man in green parka with fur hood"
 RUTH = "elderly woman with gray hair bun, round glasses, red coat"
 BEAR = "gray husky dog"
-DIM = "slender man silhouettes, stick thin black bodies, small round blank heads, extremely long arms"
-ONE = "one slender man silhouette, stick thin black body, small round blank head, extremely long arms"
+DIM = "skinny black alien silhouettes, stick thin bodies, small round blank heads, very long arms reaching the ground"
+ONE = "one skinny black alien silhouette, stick thin body, small round blank head, very long arms"
 STYLE = "dark graphic novel illustration, ink, bold shadows, cinematic lighting, night"
 DAY = "dark graphic novel illustration, ink, bold shadows, cinematic lighting"
 
@@ -20,7 +20,7 @@ SHOTS = {
     [("tiny log cabin in vast snowy mountains of Alaska, sun setting behind peaks, purple and orange sky", 0, "snow day")],
     [(f"{COLE} sitting by a glowing wood stove in a log cabin, {BEAR} lying at his feet", 0, "ember")],
     [("old radio with glowing green dial on a wooden table, oil lantern, dark log cabin interior", 0, "dust")],
-    [(f"{BEAR} growling, bared teeth, staring at a frosted window, dark log cabin interior", 0, "dust")],
+    [(f"angry snarling {BEAR}, bared fangs, ears back, side view, staring at a black window at night, dark log cabin, dim orange light", 0, "dust")],
     [(f"back view of {COLE} with glowing lantern on a cabin porch, empty snow field, black forest", 0, "snow")],
     [("extreme close up of an old oil lantern in a gloved hand, flame bending sideways, black background", 0, "snow")],
     [(f"{DIM}, standing in a row at the edge of orange firelight on snow, black pine forest", 0, "snow")],
@@ -111,8 +111,8 @@ def jobs():
                 j = dict(p=f"{p}, {DAY if day else STYLE}", seed=part * 1000 + i * 10 + k)
                 if day:
                     j["neg"] = "photo, text, watermark, signature, logo, frame, border, blurry, deformed, people"
-                elif "slender man" in p and BEAR not in p:
-                    j["neg"] = "robe, hood, veil, dress, cloak, eyes, face, animal, horns, " + NEG
+                elif "alien silhouette" in p and BEAR not in p:
+                    j["neg"] = "clothes, suit, jacket, trousers, shoes, robe, hood, veil, dress, eyes, animal, horns, " + NEG
                 out[f"p{part}f{i:02d}{'ab'[k]}"] = j
     return out
 
