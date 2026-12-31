@@ -3,3 +3,6 @@ faster-whisper
 edge-tts
 deep-translator
 numpy
+torch
+demucs
+soundfile
