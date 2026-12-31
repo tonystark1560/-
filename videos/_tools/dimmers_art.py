@@ -8,7 +8,8 @@ import json, sys
 COLE = "bearded man in green parka with fur hood"
 RUTH = "elderly woman with gray hair bun, round glasses, red coat"
 BEAR = "gray husky dog"
-DIM = "tall faceless humanoid shadow figures, pitch black silhouettes, long thin arms"
+DIM = "gaunt elongated shadow people made of black smoke, no face, very long thin arms and legs"
+ONE = "gaunt elongated shadow person made of black smoke, no face, very long thin arms"
 STYLE = "dark graphic novel illustration, ink, bold shadows, cinematic lighting, night"
 DAY = "dark graphic novel illustration, ink, bold shadows, cinematic lighting"
 
@@ -22,7 +23,7 @@ SHOTS = {
     [(f"{BEAR} growling, bared teeth, staring at a frosted window, dark log cabin interior", 0, "dust")],
     [(f"back view of {COLE} with glowing lantern on a cabin porch, empty snow field, black forest", 0, "snow")],
     [("extreme close up of an old oil lantern in a gloved hand, flame bending sideways, black background", 0, "snow")],
-    [(f"{DIM} leaning at the edge of warm lantern light on snow, long arms, black forest", 0, "snow")],
+    [(f"{DIM}, standing in a row at the edge of orange firelight on snow, black pine forest", 0, "snow")],
     [(f"{COLE} with {BEAR} on snowy porch, lantern light", 0, "snow"),
      (f"{COLE} firing a flare gun, bright red light floods snowy yard, red smoke, sparks", "fires", "ember")],
     [(f"{DIM} recoiling from bright red light, snowy yard, red smoke", 0, "snow")],
@@ -43,9 +44,9 @@ SHOTS = {
     [("one candle flame bending sideways, dark room, thin black shadow hand reaching to it", 0, "ember"),
      ("extinguished candle with rising smoke, darkness, black shadow hand", "out", "dust")]],
 3: [
-    [(f"tall faceless humanoid shadow figure stepping out of a dark cabin corner, {RUTH} backing away, candle light", 0, "dust")],
+    [(f"{ONE}, stepping out of a dark cabin corner, {RUTH} backing away, candle light", 0, "dust")],
     [(f"{COLE} setting curtains on fire, bright flames, dark cabin interior", 0, "ember")],
-    [("tall faceless humanoid shadow figure screaming, dissolving in roaring flames, dark cabin interior", 0, "ember")],
+    [(f"{ONE}, screaming, dissolving in roaring flames, dark cabin interior", 0, "ember")],
     [("roaring fire flames, sparks, black background", 0, "ember")],
     [(f"{RUTH} and {COLE} talking face to face, burning torch between them, dark cabin", 0, "ember")],
     [(f"{COLE} with burning torch and {RUTH} walking a snowy forest trail, {BEAR} running ahead", 0, "snow")],
@@ -63,7 +64,7 @@ SHOTS = {
     [(f"{BEAR} sitting in a wooden sled with lantern, {RUTH} packing candles, snowy yard", 0, "snow")],
     [("narrow snowy trail disappearing into pitch black forest", 0, "snow")],
     [(f"{COLE} driving snowmobile between dense black pine trees, weak headlight", 0, "snow")],
-    [("snowmobile speeding on forest trail, tall faceless humanoid shadow figure running beside it, snow dust", 0, "snow"),
+    [(f"snowmobile speeding on forest trail, {ONE}, running beside it, snow dust", 0, "snow"),
      ("deep footprints in fresh snow beside a trail, dim light, close up", "step", "snow")],
     [("dark silhouette of a stopped snowmobile in black snowy forest, no light, cold blue", 0, "snow")],
     [("gloved hands fumbling with a red flare in darkness, snow, close up", 0, "snow"),
@@ -94,7 +95,7 @@ SHOTS = {
     [(f"brave {BEAR} barking at {DIM}, edge of orange firelight, snow", 0, "ember")],
     [("close up of old wristwatch on a gloved wrist, orange firelight", 0, "ember")],
     [("thin golden line of first sunrise on snowy horizon, dark blue sky", 0, "snow day")],
-    [("golden sunrise light hitting snow, tall faceless humanoid shadow figures burning into ash and sparks", 0, "ember day")],
+    [(f"golden sunrise light hitting snow, {DIM}, burning into ash and sparks", 0, "ember day")],
     [("oil lantern standing on snow in golden sunrise, snowy mountains", 0, "snow day")]],
 }
 
@@ -110,8 +111,8 @@ def jobs():
                 j = dict(p=f"{p}, {DAY if day else STYLE}", seed=part * 1000 + i * 10 + k)
                 if day:
                     j["neg"] = "photo, text, watermark, signature, logo, frame, border, blurry, deformed, people"
-                elif "shadow figure" in p and BEAR not in p:
-                    j["neg"] = "animal, wolf, fur, horns, beak, clothes, " + NEG
+                elif "elongated shadow" in p and BEAR not in p:
+                    j["neg"] = "animal, wolf, fur, horns, beak, coat, cloak, hood, face, " + NEG
                 out[f"p{part}f{i:02d}{'ab'[k]}"] = j
     return out
 
