@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Beat01
 
 - scene: see .hyperframes/gen.py
-- duration: 4.052s
+- duration: 6.079s
 - transition_in: cut
 - status: animated
 - voiceover: "В долгой темноте свет — это патроны. А у Коула они кончаются."
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Beat02
 
 - scene: see .hyperframes/gen.py
-- duration: 5.764s
+- duration: 7.745s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Спички: двадцать три. Масло для лампы: четыре литра. Фальшфейеры: четыре. Батарейки: две."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Beat03
 
 - scene: see .hyperframes/gen.py
-- duration: 6.606s
+- duration: 8.748s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Ближайшая соседка — Рут, медсестра на пенсии, в пяти километрах вверх по ручью. Её труба не дымит уже два дня."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Beat04
 
 - scene: see .hyperframes/gen.py
-- duration: 4.937s
+- duration: 5.612s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Коул надевает налобный фонарь. Бэр идёт первым. Бэр всегда идёт первым."
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Beat05
 
 - scene: see .hyperframes/gen.py
-- duration: 4.832s
+- duration: 5.569s
 - transition_in: crossfade
 - status: animated
 - voiceover: "На полпути фонарь начинает тускнеть. Коул его не трогал. Батарейки новые."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Beat06
 
 - scene: see .hyperframes/gen.py
-- duration: 3.959s
+- duration: 5.143s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Правило второе: они пьют свет. И электрический гаснет первым."
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Beat07
 
 - scene: see .hyperframes/gen.py
-- duration: 6.904s
+- duration: 7.361s
 - transition_in: crossfade
 - status: animated
 - voiceover: "В хижине Рут темно. Но в окне — крошечный огонёк. Круг из свечей на полу. И Рут, сидящая в центре. Живая."
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Beat08
 
 - scene: see .hyperframes/gen.py
-- duration: 4.855s
+- duration: 6.019s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Три дня, шепчет она. Они стоят у окна три дня. Не дай свечам погаснуть."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Beat09
 
 - scene: see .hyperframes/gen.py
-- duration: 4.728s
+- duration: 5.591s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Коул считает. Осталось четыре свечи. Каждая уже наполовину сгорела."
@@ -90,7 +90,7 @@ music: none
 ## Frame 10 — Beat10
 
 - scene: see .hyperframes/gen.py
-- duration: 5.041s
+- duration: 6.167s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Тут Бэр скулит. За их спинами пламя одной свечи ложится набок. Ветра нет."
@@ -99,7 +99,7 @@ music: none
 ## Frame 11 — Beat11
 
 - scene: see .hyperframes/gen.py
-- duration: 1.251s
+- duration: 2.156s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И она гаснет."
