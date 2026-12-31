@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 5.815s
+- duration: 7.127s
 - transition_in: cut
 - status: animated
 - voiceover: "Хакеры даже не трогали сейф! Зачем? Они просто взяли ключи! У самих же пользователей!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 7.020s
+- duration: 7.894s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Сначала фишинг. Делают сайт, точь-в-точь как настоящий, и человек сам, своими руками, вводит туда пароль! Красота!"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 6.529s
+- duration: 7.703s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Потом вирусы. Сидит такой в ноутбуке, тихонечко… и записывает всё, что ты печатаешь! Даже то, за что стыдно!"
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 7.340s
+- duration: 7.276s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И так аккаунт за аккаунтом! API-ключи — это когда за тебя торгует робот. Коды двухфакторки! Собирали, как покемонов!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 7.105s
+- duration: 6.871s
 - transition_in: crossfade
 - status: animated
 - voiceover: "А потом они сделали самое сложное, что может сделать человек с миллионами. Ничего! Просто сидели… и ждали."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 7.575s
+- duration: 8.420s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Binance потом скажет: хакерам хватило терпения дождаться самого удачного момента! У меня на маршрутку терпения не хватает!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 6.103s
+- duration: 7.191s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Куча аккаунтов, и каждый прикидывается обычным человеком. Здрасьте! Я Валера! Я просто посмотреть!"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 6.145s
+- duration: 7.852s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И вдруг, все разом… погнали! Одна транзакция, собранная так хитро, что прошла вообще все проверки!"
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 7.473s
+- duration: 7.511s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Семь тысяч биткоинов вышли через парадную дверь. Ещё и попрощались! А кто теперь за это заплатит? Часть третья!"

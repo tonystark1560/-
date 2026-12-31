@@ -92,9 +92,17 @@ def listen(n):
     return [w for w in out if norm(w["text"])]
 
 
+def spell(t):
+    """the English recogniser writes numbers as digits: 7,000 Bitcoin, $40 million, Part 3"""
+    ones = "zero one two three four five six seven eight nine ten".split()
+    t = re.sub(r"\$(\d+) (million|billion)", r"\1 \2 dollars", t)
+    t = re.sub(r"\b(\d+),000\b", r"\1 thousand", t).replace("40", "forty").replace("560", "fivehundredandsixty")
+    return re.sub(r"\b(\d|10)\b", lambda m: ones[int(m[1])], t)
+
+
 def score(n, tw):
     """0..1 against the spoken text; the line ending counts for half, that is where takes break"""
-    a, b = norm(said[n]), norm("".join(w["text"] for w in tw))
+    a, b = norm(said[n]), norm(" ".join(w["text"] for w in tw) if RU else spell(" ".join(w["text"] for w in tw)))
     sim = lambda x, y: difflib.SequenceMatcher(None, x, y, autojunk=False).ratio()
     return (sim(a, b) + sim(a[-14:], b[-14:])) / 2
 
