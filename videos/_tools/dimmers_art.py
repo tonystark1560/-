@@ -114,6 +114,8 @@ REDO = {
     "p4f09b": f"drawn comic close up of one {RUTH}, screaming in terror, wide open mouth, darkness, falling snow",
     "p5f04a": f"drawn comic portrait of one {RUTH}, reaching out one hand to stop someone, alarmed, dim red light, black snowy forest",
     "p6f09a": "old wristwatch on a man's wrist, green parka sleeve, warm firelight, black background, close up",
+    "p6f06a": "gigantic fireball explosion over an empty snowy field, huge flames and black smoke, sparks, wide shot, nobody",
+    "p6f10a": "first sliver of sunrise behind snowy mountains, empty snow field with long shadows, golden light on the ridge, wide shot",
 }
 
 

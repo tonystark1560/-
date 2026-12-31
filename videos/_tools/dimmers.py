@@ -13,6 +13,7 @@ from hf import Project, pop, shake
 from longnight_eps import EPS
 
 ART = "/home/user/-/videos/dimmers-art"
+BUBBLE = {(4, 9, 0): (400, 1230), (5, 4, 0): (250, 1200)}  # (part, frame, bubble): a place that leaves Ruth's face free in the moving shot
 ANIM = os.environ.get("ANIM", "/home/user/wan/clips")
 W, H = 1080, 1920
 GOLD, RED = "#FFC83D", "#FF3B30"
@@ -158,6 +159,7 @@ def build(root, part, lang):
             hud.append(f'<div class="card" id="{p}-card" style="top:{top}px">{text}</div>')
             js += [f'tl.fromTo("#{p}-card",{{scale:1.5,opacity:0}},{{scale:1,opacity:1,duration:.28,ease:"power4.in"}},{at(P, n, w):.2f});', shake(f"#{p}-cam", at(P, n, w) + .28, 14)]
         for i, (text, x, y, w) in enumerate(f.get("bubbles", [])):
+            x, y = BUBBLE.get((part, n, i), (x, y))
             hud.append(f'<div class="bub" id="{p}-b{i}" style="left:{min(x, 620)}px;top:{y}px">{text}</div>')
             js.append(pop(f"#{p}-b{i}", at(P, n, w)))
         for ev in f.get("ev", []):
