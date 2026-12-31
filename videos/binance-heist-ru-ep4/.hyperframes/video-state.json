@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "3a89ac06-4a6a-4489-8617-20c80b289e17",
-  "currentRevision": "8b60ab18-b7b8-45c8-be2a-87538236a669",
+  "currentRevision": "ceba344e-df3f-407c-9873-903fd3366aaf",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -137,8 +137,8 @@
       "content": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/57/5799f95156913e3644b62685169dc0c9530d9ec40cf706a94e6429696e0ee7c1"
     },
     "compositions/frames/07-scene-7.html": {
-      "hash": "774086ed778fca0b4e20215b049e3b2f05e197c24060994afc575cffe9a81446",
-      "content": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/77/774086ed778fca0b4e20215b049e3b2f05e197c24060994afc575cffe9a81446"
+      "hash": "e186579300e3c89c431acd722723e3317b100f7b93d929e2949af9d20ad8ddde",
+      "content": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/e1/e186579300e3c89c431acd722723e3317b100f7b93d929e2949af9d20ad8ddde"
     },
     "compositions/frames/08-scene-8.html": {
       "hash": "275e279744235bdd76754872623b6cf71fce8b4539e1f649b80c34bc674c757d",
@@ -169,8 +169,8 @@
       "content": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/ef/ef1630e90f816683ef54d389b3c15cd9f4dbe65a40843bad01a5d727f28f61e9"
     },
     "render.log": {
-      "hash": "2cc43ecd2155ea199f99c3f27323a599e39d4bca95e105da4b413724d76d73b2",
-      "content": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/2c/2cc43ecd2155ea199f99c3f27323a599e39d4bca95e105da4b413724d76d73b2"
+      "hash": "f9631cb16b4fc7b5157e3b26076a95060b229a3fe029f82d7b8b6ccaa5d97516",
+      "content": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/f9/f9631cb16b4fc7b5157e3b26076a95060b229a3fe029f82d7b8b6ccaa5d97516"
     },
     "tts_map.json": {
       "hash": "5f3605b0b65221f36cac18def799f308b41e0850baec67d67cf35cad71ea017c",
@@ -490,6 +490,25 @@
           "after": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/83/83a08f3a1387dfbdbb673129c5d61c9b1c04fb5d0fbb4a8c86f7b43dcbc85c3e"
         }
       }
+    },
+    "ceba344e-df3f-407c-9873-903fd3366aaf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798693850310,
+      "endedAt": 1798693850314,
+      "files": {
+        "compositions/frames/07-scene-7.html": {
+          "before": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/77/774086ed778fca0b4e20215b049e3b2f05e197c24060994afc575cffe9a81446",
+          "after": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/e1/e186579300e3c89c431acd722723e3317b100f7b93d929e2949af9d20ad8ddde"
+        },
+        "render.log": {
+          "before": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/2c/2cc43ecd2155ea199f99c3f27323a599e39d4bca95e105da4b413724d76d73b2",
+          "after": "/root/.cache/hyperframes/history/3a89ac06-4a6a-4489-8617-20c80b289e17/blobs/f9/f9631cb16b4fc7b5157e3b26076a95060b229a3fe029f82d7b8b6ccaa5d97516"
+        }
+      }
     }
   },
   "checks": {
@@ -504,8 +523,8 @@
   },
   "renders": {
     "latest": {
-      "id": "8e434096-ff3f-4958-8a34-90023f5081e9",
-      "completedAt": 1798691011043,
+      "id": "d3e2bca1-6f41-43e9-ac80-fb5abdf6821d",
+      "completedAt": 1798694086435,
       "output": "/home/user/-/videos/binance-heist-ru-ep4/renders/raw.mp4",
       "status": "completed",
       "revision": null
