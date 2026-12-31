@@ -1,1079 +1,1436 @@
 {
-  "total_duration_s": 53.964,
+  "total_duration_s": 66.876,
   "width": 1080,
   "height": 1920,
   "groups": [
     {
       "id": "caption-group-0",
       "frame": 1,
-      "start": 0,
-      "end": 1.4,
-      "text": "Идея называлась откат.",
+      "start": 0.08,
+      "end": 1.28,
+      "text": "Идея называлась:",
       "words": [
         {
           "id": "caption-word-0-0",
           "text": "Идея",
-          "start": 0,
-          "end": 0.38
+          "start": 0.08,
+          "end": 0.54
         },
         {
           "id": "caption-word-0-1",
-          "text": "называлась",
-          "start": 0.36,
-          "end": 0.94
-        },
-        {
-          "id": "caption-word-0-2",
-          "text": "откат.",
-          "start": 0.92,
-          "end": 1.34
+          "text": "называлась:",
+          "start": 0.6,
+          "end": 1.26
         }
       ]
     },
     {
       "id": "caption-group-1",
       "frame": 1,
-      "start": 1.4,
-      "end": 3.2,
-      "text": "Переписать историю биткоина и",
+      "start": 1.28,
+      "end": 1.9,
+      "text": "откат!",
       "words": [
         {
           "id": "caption-word-1-0",
-          "text": "Переписать",
-          "start": 1.4,
-          "end": 1.98
-        },
-        {
-          "id": "caption-word-1-1",
-          "text": "историю",
-          "start": 1.96,
-          "end": 2.42
-        },
-        {
-          "id": "caption-word-1-2",
-          "text": "биткоина",
-          "start": 2.4,
-          "end": 3.02
-        },
-        {
-          "id": "caption-word-1-3",
-          "text": "и",
-          "start": 3.08,
-          "end": 3.22
+          "text": "откат!",
+          "start": 1.28,
+          "end": 1.78
         }
       ]
     },
     {
       "id": "caption-group-2",
       "frame": 1,
-      "start": 3.2,
-      "end": 4.26,
-      "text": "стереть кражу.",
+      "start": 2,
+      "end": 3.56,
+      "text": "Берём историю биткоина,",
       "words": [
         {
           "id": "caption-word-2-0",
-          "text": "стереть",
-          "start": 3.2,
-          "end": 3.7
+          "text": "Берём",
+          "start": 2,
+          "end": 2.34
         },
         {
           "id": "caption-word-2-1",
-          "text": "кражу.",
-          "start": 3.68,
-          "end": 4.14
+          "text": "историю",
+          "start": 2.4,
+          "end": 2.86
+        },
+        {
+          "id": "caption-word-2-2",
+          "text": "биткоина,",
+          "start": 2.88,
+          "end": 3.5
         }
       ]
     },
     {
       "id": "caption-group-3",
-      "frame": 2,
-      "start": 4.807,
-      "end": 6.167,
-      "text": "Биткоин это цепочка",
+      "frame": 1,
+      "start": 3.56,
+      "end": 4.42,
+      "text": "переписываем,",
       "words": [
         {
           "id": "caption-word-3-0",
-          "text": "Биткоин",
-          "start": 4.807,
-          "end": 5.387
-        },
-        {
-          "id": "caption-word-3-1",
-          "text": "это",
-          "start": 5.407,
-          "end": 5.627
-        },
-        {
-          "id": "caption-word-3-2",
-          "text": "цепочка",
-          "start": 5.687,
-          "end": 6.187
+          "text": "переписываем,",
+          "start": 3.56,
+          "end": 4.3
         }
       ]
     },
     {
       "id": "caption-group-4",
-      "frame": 2,
-      "start": 6.167,
-      "end": 6.687,
-      "text": "блоков.",
+      "frame": 1,
+      "start": 4.44,
+      "end": 4.7,
+      "text": "и…",
       "words": [
         {
           "id": "caption-word-4-0",
-          "text": "блоков.",
-          "start": 6.167,
-          "end": 6.587
+          "text": "и…",
+          "start": 4.44,
+          "end": 4.58
         }
       ]
     },
     {
       "id": "caption-group-5",
-      "frame": 2,
-      "start": 6.687,
-      "end": 7.827,
-      "text": "Каждый новый блок",
+      "frame": 1,
+      "start": 4.92,
+      "end": 5.36,
+      "text": "опа!",
       "words": [
         {
           "id": "caption-word-5-0",
-          "text": "Каждый",
-          "start": 6.687,
-          "end": 7.027
-        },
-        {
-          "id": "caption-word-5-1",
-          "text": "новый",
-          "start": 7.047,
-          "end": 7.387
-        },
-        {
-          "id": "caption-word-5-2",
-          "text": "блок",
-          "start": 7.367,
-          "end": 7.707
+          "text": "опа!",
+          "start": 4.92,
+          "end": 5.26
         }
       ]
     },
     {
       "id": "caption-group-6",
-      "frame": 2,
-      "start": 7.887,
-      "end": 9.867,
-      "text": "намертво закрепляет предыдущие.",
+      "frame": 1,
+      "start": 5.36,
+      "end": 6.16,
+      "text": "Никакой кражи",
       "words": [
         {
           "id": "caption-word-6-0",
-          "text": "намертво",
-          "start": 7.887,
-          "end": 8.467
+          "text": "Никакой",
+          "start": 5.36,
+          "end": 5.78
         },
         {
           "id": "caption-word-6-1",
-          "text": "закрепляет",
-          "start": 8.447,
-          "end": 9.067
-        },
-        {
-          "id": "caption-word-6-2",
-          "text": "предыдущие.",
-          "start": 9.047,
-          "end": 9.747
+          "text": "кражи",
+          "start": 5.8,
+          "end": 6.18
         }
       ]
     },
     {
       "id": "caption-group-7",
-      "frame": 3,
-      "start": 10.275,
-      "end": 11.435,
-      "text": "Чтобы стереть кражу,",
+      "frame": 1,
+      "start": 6.16,
+      "end": 6.74,
+      "text": "не было!",
       "words": [
         {
           "id": "caption-word-7-0",
-          "text": "Чтобы",
-          "start": 10.275,
-          "end": 10.655
+          "text": "не",
+          "start": 6.16,
+          "end": 6.34
         },
         {
           "id": "caption-word-7-1",
-          "text": "стереть",
-          "start": 10.635,
-          "end": 11.095
-        },
-        {
-          "id": "caption-word-7-2",
-          "text": "кражу,",
-          "start": 11.075,
-          "end": 11.455
+          "text": "было!",
+          "start": 6.32,
+          "end": 6.62
         }
       ]
     },
     {
       "id": "caption-group-8",
-      "frame": 3,
-      "start": 11.435,
-      "end": 12.515,
-      "text": "майнерам пришлось бы",
+      "frame": 2,
+      "start": 7.439,
+      "end": 8.059,
+      "text": "Смотри.",
       "words": [
         {
           "id": "caption-word-8-0",
-          "text": "майнерам",
-          "start": 11.435,
-          "end": 11.975
-        },
-        {
-          "id": "caption-word-8-1",
-          "text": "пришлось",
-          "start": 11.955,
-          "end": 12.375
-        },
-        {
-          "id": "caption-word-8-2",
-          "text": "бы",
-          "start": 12.355,
-          "end": 12.535
+          "text": "Смотри.",
+          "start": 7.439,
+          "end": 7.939
         }
       ]
     },
     {
       "id": "caption-group-9",
-      "frame": 3,
-      "start": 12.515,
-      "end": 14.255,
-      "text": "пересобрать цепочку без неё",
+      "frame": 2,
+      "start": 8.319,
+      "end": 9.679,
+      "text": "Биткоин это цепочка",
       "words": [
         {
           "id": "caption-word-9-0",
-          "text": "пересобрать",
-          "start": 12.515,
-          "end": 13.175
+          "text": "Биткоин",
+          "start": 8.319,
+          "end": 8.939
         },
         {
           "id": "caption-word-9-1",
-          "text": "цепочку",
-          "start": 13.155,
-          "end": 13.615
+          "text": "это",
+          "start": 8.959,
+          "end": 9.179
         },
         {
           "id": "caption-word-9-2",
-          "text": "без",
-          "start": 13.595,
-          "end": 13.855
-        },
-        {
-          "id": "caption-word-9-3",
-          "text": "неё",
-          "start": 13.835,
-          "end": 14.135
+          "text": "цепочка",
+          "start": 9.239,
+          "end": 9.699
         }
       ]
     },
     {
       "id": "caption-group-10",
-      "frame": 3,
-      "start": 14.515,
-      "end": 15.155,
-      "text": "и обогнать",
+      "frame": 2,
+      "start": 9.679,
+      "end": 10.259,
+      "text": "блоков.",
       "words": [
         {
           "id": "caption-word-10-0",
-          "text": "и",
-          "start": 14.515,
-          "end": 14.655
-        },
-        {
-          "id": "caption-word-10-1",
-          "text": "обогнать",
-          "start": 14.675,
-          "end": 15.215
+          "text": "блоков.",
+          "start": 9.679,
+          "end": 10.139
         }
       ]
     },
     {
       "id": "caption-group-11",
-      "frame": 3,
-      "start": 15.155,
-      "end": 16.455,
-      "text": "всю остальную сеть.",
+      "frame": 2,
+      "start": 10.439,
+      "end": 11.679,
+      "text": "Каждый новый намертво",
       "words": [
         {
           "id": "caption-word-11-0",
-          "text": "всю",
-          "start": 15.155,
-          "end": 15.415
+          "text": "Каждый",
+          "start": 10.439,
+          "end": 10.819
         },
         {
           "id": "caption-word-11-1",
-          "text": "остальную",
-          "start": 15.435,
-          "end": 15.975
+          "text": "новый",
+          "start": 10.839,
+          "end": 11.179
         },
         {
           "id": "caption-word-11-2",
-          "text": "сеть.",
-          "start": 16.035,
-          "end": 16.335
+          "text": "намертво",
+          "start": 11.159,
+          "end": 11.699
         }
       ]
     },
     {
       "id": "caption-group-12",
-      "frame": 4,
-      "start": 16.93,
-      "end": 17.93,
-      "text": "CZ говорил об",
+      "frame": 2,
+      "start": 11.679,
+      "end": 12.479,
+      "text": "держит старый.",
       "words": [
         {
           "id": "caption-word-12-0",
-          "text": "CZ",
-          "start": 16.93,
-          "end": 17.37
+          "text": "держит",
+          "start": 11.679,
+          "end": 12.059
         },
         {
           "id": "caption-word-12-1",
-          "text": "говорил",
-          "start": 17.37,
-          "end": 17.79
-        },
-        {
-          "id": "caption-word-12-2",
-          "text": "об",
-          "start": 17.77,
-          "end": 17.99
+          "text": "старый.",
+          "start": 12.039,
+          "end": 12.419
         }
       ]
     },
     {
       "id": "caption-group-13",
-      "frame": 4,
-      "start": 17.93,
-      "end": 18.57,
-      "text": "этом открыто,",
+      "frame": 2,
+      "start": 12.479,
+      "end": 12.799,
+      "text": "Как в",
       "words": [
         {
           "id": "caption-word-13-0",
-          "text": "этом",
-          "start": 17.93,
-          "end": 18.19
+          "text": "Как",
+          "start": 12.479,
+          "end": 12.699
         },
         {
           "id": "caption-word-13-1",
-          "text": "открыто,",
-          "start": 18.17,
-          "end": 18.63
+          "text": "в",
+          "start": 12.679,
+          "end": 12.819
         }
       ]
     },
     {
       "id": "caption-group-14",
-      "frame": 4,
-      "start": 18.57,
-      "end": 19.55,
-      "text": "в прямом эфире.",
+      "frame": 2,
+      "start": 12.799,
+      "end": 13.319,
+      "text": "дженге:",
       "words": [
         {
           "id": "caption-word-14-0",
-          "text": "в",
-          "start": 18.57,
-          "end": 18.71
-        },
-        {
-          "id": "caption-word-14-1",
-          "text": "прямом",
-          "start": 18.69,
-          "end": 19.11
-        },
-        {
-          "id": "caption-word-14-2",
-          "text": "эфире.",
-          "start": 19.09,
-          "end": 19.43
+          "text": "дженге:",
+          "start": 12.799,
+          "end": 13.299
         }
       ]
     },
     {
       "id": "caption-group-15",
-      "frame": 4,
-      "start": 19.65,
-      "end": 20.45,
-      "text": "Он советовался",
+      "frame": 2,
+      "start": 13.319,
+      "end": 14.819,
+      "text": "вытащи нижний… и всё!",
       "words": [
         {
           "id": "caption-word-15-0",
-          "text": "Он",
-          "start": 19.65,
-          "end": 19.83
+          "text": "вытащи",
+          "start": 13.319,
+          "end": 13.819
         },
         {
           "id": "caption-word-15-1",
-          "text": "советовался",
-          "start": 19.85,
-          "end": 20.51
+          "text": "нижний…",
+          "start": 13.879,
+          "end": 14.299
+        },
+        {
+          "id": "caption-word-15-2",
+          "text": "и",
+          "start": 14.319,
+          "end": 14.459
+        },
+        {
+          "id": "caption-word-15-3",
+          "text": "всё!",
+          "start": 14.439,
+          "end": 14.699
         }
       ]
     },
     {
       "id": "caption-group-16",
-      "frame": 4,
-      "start": 20.45,
-      "end": 21.51,
-      "text": "с разработчиками.",
+      "frame": 3,
+      "start": 15.614,
+      "end": 17.034,
+      "text": "Чтобы стереть кражу,",
       "words": [
         {
           "id": "caption-word-16-0",
-          "text": "с",
-          "start": 20.45,
-          "end": 20.59
+          "text": "Чтобы",
+          "start": 15.614,
+          "end": 15.994
         },
         {
           "id": "caption-word-16-1",
-          "text": "разработчиками.",
-          "start": 20.57,
-          "end": 21.39
+          "text": "стереть",
+          "start": 15.974,
+          "end": 16.474
+        },
+        {
+          "id": "caption-word-16-2",
+          "text": "кражу,",
+          "start": 16.454,
+          "end": 16.914
         }
       ]
     },
     {
       "id": "caption-group-17",
-      "frame": 4,
-      "start": 21.65,
-      "end": 22.49,
-      "text": "Он советовался",
+      "frame": 3,
+      "start": 17.254,
+      "end": 18.694,
+      "text": "майнерам надо пересобрать",
       "words": [
         {
           "id": "caption-word-17-0",
-          "text": "Он",
-          "start": 21.65,
-          "end": 21.83
+          "text": "майнерам",
+          "start": 17.254,
+          "end": 17.794
         },
         {
           "id": "caption-word-17-1",
-          "text": "советовался",
-          "start": 21.85,
-          "end": 22.51
+          "text": "надо",
+          "start": 17.774,
+          "end": 18.034
+        },
+        {
+          "id": "caption-word-17-2",
+          "text": "пересобрать",
+          "start": 18.054,
+          "end": 18.714
         }
       ]
     },
     {
       "id": "caption-group-18",
-      "frame": 4,
-      "start": 22.49,
-      "end": 23.35,
-      "text": "с майнерами.",
+      "frame": 3,
+      "start": 18.694,
+      "end": 19.314,
+      "text": "цепочку,",
       "words": [
         {
           "id": "caption-word-18-0",
-          "text": "с",
-          "start": 22.49,
-          "end": 22.63
-        },
-        {
-          "id": "caption-word-18-1",
-          "text": "майнерами.",
-          "start": 22.61,
-          "end": 23.23
+          "text": "цепочку,",
+          "start": 18.694,
+          "end": 19.194
         }
       ]
     },
     {
       "id": "caption-group-19",
-      "frame": 5,
-      "start": 23.718,
-      "end": 24.418,
-      "text": "Криптомир",
+      "frame": 3,
+      "start": 19.334,
+      "end": 19.774,
+      "text": "а потом",
       "words": [
         {
           "id": "caption-word-19-0",
-          "text": "Криптомир",
-          "start": 23.718,
-          "end": 24.298
+          "text": "а",
+          "start": 19.334,
+          "end": 19.474
+        },
+        {
+          "id": "caption-word-19-1",
+          "text": "потом",
+          "start": 19.454,
+          "end": 19.754
         }
       ]
     },
     {
       "id": "caption-group-20",
-      "frame": 5,
-      "start": 24.558,
-      "end": 25.278,
-      "text": "взорвался.",
+      "frame": 3,
+      "start": 19.774,
+      "end": 20.134,
+      "text": "ещё и",
       "words": [
         {
           "id": "caption-word-20-0",
-          "text": "взорвался.",
-          "start": 24.558,
-          "end": 25.258
+          "text": "ещё",
+          "start": 19.774,
+          "end": 20.034
+        },
+        {
+          "id": "caption-word-20-1",
+          "text": "и",
+          "start": 20.014,
+          "end": 20.154
         }
       ]
     },
     {
       "id": "caption-group-21",
-      "frame": 5,
-      "start": 25.278,
-      "end": 26.958,
-      "text": "Переписать биткоин ради одной",
+      "frame": 3,
+      "start": 20.134,
+      "end": 21.454,
+      "text": "обогнать всю остальную",
       "words": [
         {
           "id": "caption-word-21-0",
-          "text": "Переписать",
-          "start": 25.278,
-          "end": 25.898
+          "text": "обогнать",
+          "start": 20.134,
+          "end": 20.634
         },
         {
           "id": "caption-word-21-1",
-          "text": "биткоин",
-          "start": 25.878,
-          "end": 26.378
+          "text": "всю",
+          "start": 20.574,
+          "end": 20.834
         },
         {
           "id": "caption-word-21-2",
-          "text": "ради",
-          "start": 26.398,
-          "end": 26.658
-        },
-        {
-          "id": "caption-word-21-3",
-          "text": "одной",
-          "start": 26.638,
-          "end": 26.938
+          "text": "остальную",
+          "start": 20.854,
+          "end": 21.394
         }
       ]
     },
     {
       "id": "caption-group-22",
-      "frame": 5,
-      "start": 26.958,
-      "end": 27.618,
-      "text": "компании?",
+      "frame": 3,
+      "start": 21.454,
+      "end": 21.754,
+      "text": "сеть!",
       "words": [
         {
           "id": "caption-word-22-0",
-          "text": "компании?",
-          "start": 26.958,
-          "end": 27.498
+          "text": "сеть!",
+          "start": 21.454,
+          "end": 21.754
         }
       ]
     },
     {
       "id": "caption-group-23",
-      "frame": 5,
-      "start": 27.638,
-      "end": 28.678,
-      "text": "Это ломает главное",
+      "frame": 3,
+      "start": 21.754,
+      "end": 22.634,
+      "text": "Делов-то!",
       "words": [
         {
           "id": "caption-word-23-0",
-          "text": "Это",
-          "start": 27.638,
-          "end": 27.858
-        },
-        {
-          "id": "caption-word-23-1",
-          "text": "ломает",
-          "start": 27.878,
-          "end": 28.298
-        },
-        {
-          "id": "caption-word-23-2",
-          "text": "главное",
-          "start": 28.278,
-          "end": 28.698
+          "text": "Делов-то!",
+          "start": 21.754,
+          "end": 22.514
         }
       ]
     },
     {
       "id": "caption-group-24",
-      "frame": 5,
-      "start": 28.678,
-      "end": 29.938,
-      "text": "обещание биткоина.",
+      "frame": 4,
+      "start": 23.207,
+      "end": 23.767,
+      "text": "И CZ",
       "words": [
         {
           "id": "caption-word-24-0",
-          "text": "обещание",
-          "start": 28.678,
-          "end": 29.258
+          "text": "И",
+          "start": 23.207,
+          "end": 23.394
         },
         {
           "id": "caption-word-24-1",
-          "text": "биткоина.",
-          "start": 29.238,
-          "end": 29.818
+          "text": "CZ",
+          "start": 23.394,
+          "end": 23.767
         }
       ]
     },
     {
       "id": "caption-group-25",
-      "frame": 6,
-      "start": 30.383,
-      "end": 31.503,
-      "text": "Обещание такое:",
+      "frame": 4,
+      "start": 23.767,
+      "end": 24.847,
+      "text": "на полном серьёзе",
       "words": [
         {
           "id": "caption-word-25-0",
-          "text": "Обещание",
-          "start": 30.383,
-          "end": 30.963
+          "text": "на",
+          "start": 23.767,
+          "end": 23.947
         },
         {
           "id": "caption-word-25-1",
-          "text": "такое:",
-          "start": 30.963,
-          "end": 31.503
+          "text": "полном",
+          "start": 23.967,
+          "end": 24.347
+        },
+        {
+          "id": "caption-word-25-2",
+          "text": "серьёзе",
+          "start": 24.367,
+          "end": 24.827
         }
       ]
     },
     {
       "id": "caption-group-26",
-      "frame": 6,
-      "start": 31.503,
-      "end": 32.383,
-      "text": "если записано,",
+      "frame": 4,
+      "start": 24.847,
+      "end": 25.647,
+      "text": "обсуждает это",
       "words": [
         {
           "id": "caption-word-26-0",
-          "text": "если",
-          "start": 31.503,
-          "end": 31.803
+          "text": "обсуждает",
+          "start": 24.847,
+          "end": 25.427
         },
         {
           "id": "caption-word-26-1",
-          "text": "записано,",
-          "start": 31.823,
-          "end": 32.363
+          "text": "это",
+          "start": 25.447,
+          "end": 25.667
         }
       ]
     },
     {
       "id": "caption-group-27",
-      "frame": 6,
-      "start": 32.383,
-      "end": 33.263,
-      "text": "изменить нельзя.",
+      "frame": 4,
+      "start": 25.647,
+      "end": 26.707,
+      "text": "в прямом эфире!",
       "words": [
         {
           "id": "caption-word-27-0",
-          "text": "изменить",
-          "start": 32.383,
-          "end": 32.883
+          "text": "в",
+          "start": 25.647,
+          "end": 25.787
         },
         {
           "id": "caption-word-27-1",
-          "text": "нельзя.",
-          "start": 32.863,
-          "end": 33.243
+          "text": "прямом",
+          "start": 25.767,
+          "end": 26.187
+        },
+        {
+          "id": "caption-word-27-2",
+          "text": "эфире!",
+          "start": 26.167,
+          "end": 26.587
         }
       ]
     },
     {
       "id": "caption-group-28",
-      "frame": 6,
-      "start": 33.263,
-      "end": 34.023,
-      "text": "Ни банкам.",
+      "frame": 4,
+      "start": 26.767,
+      "end": 28.227,
+      "text": "С разработчиками говорил!",
       "words": [
         {
           "id": "caption-word-28-0",
-          "text": "Ни",
-          "start": 33.263,
-          "end": 33.443
+          "text": "С",
+          "start": 26.767,
+          "end": 26.907
         },
         {
           "id": "caption-word-28-1",
-          "text": "банкам.",
-          "start": 33.443,
-          "end": 34.023
+          "text": "разработчиками",
+          "start": 26.887,
+          "end": 27.707
+        },
+        {
+          "id": "caption-word-28-2",
+          "text": "говорил!",
+          "start": 27.687,
+          "end": 28.107
         }
       ]
     },
     {
       "id": "caption-group-29",
-      "frame": 6,
-      "start": 34.023,
-      "end": 34.983,
-      "text": "Ни правительствам.",
+      "frame": 4,
+      "start": 28.247,
+      "end": 29.507,
+      "text": "С майнерами говорил!",
       "words": [
         {
           "id": "caption-word-29-0",
-          "text": "Ни",
-          "start": 34.023,
-          "end": 34.203
+          "text": "С",
+          "start": 28.247,
+          "end": 28.387
         },
         {
           "id": "caption-word-29-1",
-          "text": "правительствам.",
-          "start": 34.203,
-          "end": 34.983
+          "text": "майнерами",
+          "start": 28.367,
+          "end": 28.987
+        },
+        {
+          "id": "caption-word-29-2",
+          "text": "говорил!",
+          "start": 28.967,
+          "end": 29.387
         }
       ]
     },
     {
       "id": "caption-group-30",
-      "frame": 6,
-      "start": 34.983,
-      "end": 36.143,
-      "text": "Ни крупнейшей бирже",
+      "frame": 5,
+      "start": 30.016,
+      "end": 31.296,
+      "text": "Криптомир взорвался!",
       "words": [
         {
           "id": "caption-word-30-0",
-          "text": "Ни",
-          "start": 34.983,
-          "end": 35.163
+          "text": "Криптомир",
+          "start": 30.016,
+          "end": 30.636
         },
         {
           "id": "caption-word-30-1",
-          "text": "крупнейшей",
-          "start": 35.183,
-          "end": 35.763
-        },
-        {
-          "id": "caption-word-30-2",
-          "text": "бирже",
-          "start": 35.743,
-          "end": 36.083
+          "text": "взорвался!",
+          "start": 30.616,
+          "end": 31.236
         }
       ]
     },
     {
       "id": "caption-group-31",
-      "frame": 6,
-      "start": 36.143,
-      "end": 36.723,
-      "text": "планеты.",
+      "frame": 5,
+      "start": 31.296,
+      "end": 32.296,
+      "text": "Вы там нормальные?",
       "words": [
         {
           "id": "caption-word-31-0",
-          "text": "планеты.",
-          "start": 36.143,
-          "end": 36.603
+          "text": "Вы",
+          "start": 31.296,
+          "end": 31.476
+        },
+        {
+          "id": "caption-word-31-1",
+          "text": "там",
+          "start": 31.456,
+          "end": 31.676
+        },
+        {
+          "id": "caption-word-31-2",
+          "text": "нормальные?",
+          "start": 31.696,
+          "end": 32.276
         }
       ]
     },
     {
       "id": "caption-group-32",
-      "frame": 7,
-      "start": 37.232,
-      "end": 37.792,
-      "text": "Меньше чем",
+      "frame": 5,
+      "start": 32.296,
+      "end": 33.936,
+      "text": "Переписать биткоин ради одной",
       "words": [
         {
           "id": "caption-word-32-0",
-          "text": "Меньше",
-          "start": 37.232,
-          "end": 37.612
+          "text": "Переписать",
+          "start": 32.296,
+          "end": 32.876
         },
         {
           "id": "caption-word-32-1",
-          "text": "чем",
-          "start": 37.592,
-          "end": 37.812
+          "text": "биткоин",
+          "start": 32.896,
+          "end": 33.356
+        },
+        {
+          "id": "caption-word-32-2",
+          "text": "ради",
+          "start": 33.376,
+          "end": 33.676
+        },
+        {
+          "id": "caption-word-32-3",
+          "text": "одной",
+          "start": 33.616,
+          "end": 33.956
         }
       ]
     },
     {
       "id": "caption-group-33",
-      "frame": 7,
-      "start": 37.792,
-      "end": 39.192,
-      "text": "через сутки CZ",
+      "frame": 5,
+      "start": 33.936,
+      "end": 34.596,
+      "text": "компании?",
       "words": [
         {
           "id": "caption-word-33-0",
-          "text": "через",
-          "start": 37.792,
-          "end": 38.132
-        },
-        {
-          "id": "caption-word-33-1",
-          "text": "сутки",
-          "start": 38.112,
-          "end": 38.492
-        },
-        {
-          "id": "caption-word-33-2",
-          "text": "CZ",
-          "start": 38.492,
-          "end": 39.192
+          "text": "компании?",
+          "start": 33.936,
+          "end": 34.476
         }
       ]
     },
     {
       "id": "caption-group-34",
-      "frame": 7,
-      "start": 39.192,
-      "end": 39.972,
-      "text": "отступил.",
+      "frame": 5,
+      "start": 34.656,
+      "end": 35.056,
+      "text": "Да это",
       "words": [
         {
           "id": "caption-word-34-0",
-          "text": "отступил.",
-          "start": 39.192,
-          "end": 39.852
+          "text": "Да",
+          "start": 34.656,
+          "end": 34.836
+        },
+        {
+          "id": "caption-word-34-1",
+          "text": "это",
+          "start": 34.816,
+          "end": 35.076
         }
       ]
     },
     {
       "id": "caption-group-35",
-      "frame": 7,
-      "start": 39.992,
-      "end": 41.092,
-      "text": "Отката не будет.",
+      "frame": 5,
+      "start": 35.056,
+      "end": 36.096,
+      "text": "ломает вообще всё,",
       "words": [
         {
           "id": "caption-word-35-0",
-          "text": "Отката",
-          "start": 39.992,
-          "end": 40.492
+          "text": "ломает",
+          "start": 35.056,
+          "end": 35.436
         },
         {
           "id": "caption-word-35-1",
-          "text": "не",
-          "start": 40.512,
-          "end": 40.692
+          "text": "вообще",
+          "start": 35.416,
+          "end": 35.836
         },
         {
           "id": "caption-word-35-2",
-          "text": "будет.",
-          "start": 40.672,
-          "end": 40.972
+          "text": "всё,",
+          "start": 35.816,
+          "end": 36.036
         }
       ]
     },
     {
       "id": "caption-group-36",
-      "frame": 8,
-      "start": 41.471,
-      "end": 42.031,
-      "text": "Он написал,",
+      "frame": 5,
+      "start": 36.096,
+      "end": 36.616,
+      "text": "ради чего",
       "words": [
         {
           "id": "caption-word-36-0",
-          "text": "Он",
-          "start": 41.471,
-          "end": 41.651
+          "text": "ради",
+          "start": 36.096,
+          "end": 36.396
         },
         {
           "id": "caption-word-36-1",
-          "text": "написал,",
-          "start": 41.631,
-          "end": 42.051
+          "text": "чего",
+          "start": 36.336,
+          "end": 36.636
         }
       ]
     },
     {
       "id": "caption-group-37",
-      "frame": 8,
-      "start": 42.031,
-      "end": 43.351,
-      "text": "что реестр биткоина",
+      "frame": 5,
+      "start": 36.616,
+      "end": 37.476,
+      "text": "он придуман!",
       "words": [
         {
           "id": "caption-word-37-0",
-          "text": "что",
-          "start": 42.031,
-          "end": 42.251
+          "text": "он",
+          "start": 36.616,
+          "end": 36.796
         },
         {
           "id": "caption-word-37-1",
-          "text": "реестр",
-          "start": 42.231,
-          "end": 42.691
-        },
-        {
-          "id": "caption-word-37-2",
-          "text": "биткоина",
-          "start": 42.711,
-          "end": 43.291
+          "text": "придуман!",
+          "start": 36.856,
+          "end": 37.356
         }
       ]
     },
     {
       "id": "caption-group-38",
-      "frame": 8,
-      "start": 43.351,
-      "end": 45.011,
-      "text": "самый неизменяемый реестр",
+      "frame": 6,
+      "start": 37.913,
+      "end": 38.593,
+      "text": "У биткоина",
       "words": [
         {
           "id": "caption-word-38-0",
-          "text": "самый",
-          "start": 43.351,
-          "end": 43.691
+          "text": "У",
+          "start": 37.913,
+          "end": 38.053
         },
         {
           "id": "caption-word-38-1",
-          "text": "неизменяемый",
-          "start": 43.671,
-          "end": 44.451
-        },
-        {
-          "id": "caption-word-38-2",
-          "text": "реестр",
-          "start": 44.391,
-          "end": 44.891
+          "text": "биткоина",
+          "start": 38.033,
+          "end": 38.613
         }
       ]
     },
     {
       "id": "caption-group-39",
-      "frame": 8,
-      "start": 45.111,
-      "end": 45.931,
-      "text": "на планете.",
+      "frame": 6,
+      "start": 38.593,
+      "end": 39.393,
+      "text": "одно обещание:",
       "words": [
         {
           "id": "caption-word-39-0",
-          "text": "на",
-          "start": 45.111,
-          "end": 45.291
+          "text": "одно",
+          "start": 38.593,
+          "end": 38.853
         },
         {
           "id": "caption-word-39-1",
-          "text": "планете.",
-          "start": 45.271,
-          "end": 45.811
+          "text": "обещание:",
+          "start": 38.833,
+          "end": 39.413
         }
       ]
     },
     {
       "id": "caption-group-40",
-      "frame": 9,
-      "start": 46.459,
-      "end": 47.919,
-      "text": "Семь тысяч биткоинов",
+      "frame": 6,
+      "start": 39.393,
+      "end": 40.353,
+      "text": "записано значит,",
       "words": [
         {
           "id": "caption-word-40-0",
-          "text": "Семь",
-          "start": 46.459,
-          "end": 46.719
+          "text": "записано",
+          "start": 39.393,
+          "end": 39.973
         },
         {
           "id": "caption-word-40-1",
-          "text": "тысяч",
-          "start": 46.739,
-          "end": 47.079
-        },
-        {
-          "id": "caption-word-40-2",
-          "text": "биткоинов",
-          "start": 47.099,
-          "end": 47.799
+          "text": "значит,",
+          "start": 39.953,
+          "end": 40.333
         }
       ]
     },
     {
       "id": "caption-group-41",
-      "frame": 9,
-      "start": 47.939,
-      "end": 49.119,
-      "text": "пропали навсегда.",
+      "frame": 6,
+      "start": 40.353,
+      "end": 41.013,
+      "text": "навсегда!",
       "words": [
         {
           "id": "caption-word-41-0",
-          "text": "пропали",
-          "start": 47.939,
-          "end": 48.439
-        },
-        {
-          "id": "caption-word-41-1",
-          "text": "навсегда.",
-          "start": 48.419,
-          "end": 48.999
+          "text": "навсегда!",
+          "start": 40.353,
+          "end": 40.893
         }
       ]
     },
     {
       "id": "caption-group-42",
-      "frame": 9,
-      "start": 49.419,
-      "end": 50.419,
-      "text": "Но самое крупное",
+      "frame": 6,
+      "start": 41.033,
+      "end": 41.993,
+      "text": "Банк попросит?",
       "words": [
         {
           "id": "caption-word-42-0",
-          "text": "Но",
-          "start": 49.419,
-          "end": 49.599
+          "text": "Банк",
+          "start": 41.033,
+          "end": 41.333
         },
         {
           "id": "caption-word-42-1",
-          "text": "самое",
-          "start": 49.659,
-          "end": 49.999
-        },
-        {
-          "id": "caption-word-42-2",
-          "text": "крупное",
-          "start": 49.979,
-          "end": 50.439
+          "text": "попросит?",
+          "start": 41.353,
+          "end": 41.893
         }
       ]
     },
     {
       "id": "caption-group-43",
-      "frame": 9,
-      "start": 50.419,
-      "end": 52.059,
-      "text": "ограбление Binance было ещё",
+      "frame": 6,
+      "start": 41.993,
+      "end": 42.353,
+      "text": "Нет!",
       "words": [
         {
           "id": "caption-word-43-0",
-          "text": "ограбление",
-          "start": 50.419,
-          "end": 50.999
-        },
-        {
-          "id": "caption-word-43-1",
-          "text": "Binance",
-          "start": 50.999,
-          "end": 51.499
-        },
-        {
-          "id": "caption-word-43-2",
-          "text": "было",
-          "start": 51.499,
-          "end": 51.759
-        },
-        {
-          "id": "caption-word-43-3",
-          "text": "ещё",
-          "start": 51.779,
-          "end": 52.039
+          "text": "Нет!",
+          "start": 41.993,
+          "end": 42.253
         }
       ]
     },
     {
       "id": "caption-group-44",
-      "frame": 9,
-      "start": 52.059,
-      "end": 52.659,
-      "text": "впереди.",
+      "frame": 6,
+      "start": 42.353,
+      "end": 43.233,
+      "text": "Правительство?",
       "words": [
         {
           "id": "caption-word-44-0",
-          "text": "впереди.",
-          "start": 52.059,
-          "end": 52.599
+          "text": "Правительство?",
+          "start": 42.353,
+          "end": 43.133
         }
       ]
     },
     {
       "id": "caption-group-45",
-      "frame": 9,
-      "start": 52.659,
-      "end": 53.519,
-      "text": "Часть пятая.",
+      "frame": 6,
+      "start": 43.233,
+      "end": 43.613,
+      "text": "Нет!",
       "words": [
         {
           "id": "caption-word-45-0",
-          "text": "Часть",
-          "start": 52.659,
-          "end": 52.999
+          "text": "Нет!",
+          "start": 43.233,
+          "end": 43.493
+        }
+      ]
+    },
+    {
+      "id": "caption-group-46",
+      "frame": 6,
+      "start": 43.753,
+      "end": 44.953,
+      "text": "Самая большая биржа?",
+      "words": [
+        {
+          "id": "caption-word-46-0",
+          "text": "Самая",
+          "start": 43.753,
+          "end": 44.093
         },
         {
-          "id": "caption-word-45-1",
-          "text": "пятая.",
-          "start": 53.019,
-          "end": 53.399
+          "id": "caption-word-46-1",
+          "text": "большая",
+          "start": 44.073,
+          "end": 44.493
+        },
+        {
+          "id": "caption-word-46-2",
+          "text": "биржа?",
+          "start": 44.513,
+          "end": 44.893
+        }
+      ]
+    },
+    {
+      "id": "caption-group-47",
+      "frame": 6,
+      "start": 44.953,
+      "end": 45.653,
+      "text": "Тоже нет!",
+      "words": [
+        {
+          "id": "caption-word-47-0",
+          "text": "Тоже",
+          "start": 44.953,
+          "end": 45.293
+        },
+        {
+          "id": "caption-word-47-1",
+          "text": "нет!",
+          "start": 45.313,
+          "end": 45.533
+        }
+      ]
+    },
+    {
+      "id": "caption-group-48",
+      "frame": 7,
+      "start": 46.709,
+      "end": 47.309,
+      "text": "Не прошло",
+      "words": [
+        {
+          "id": "caption-word-48-0",
+          "text": "Не",
+          "start": 46.709,
+          "end": 46.929
+        },
+        {
+          "id": "caption-word-48-1",
+          "text": "прошло",
+          "start": 46.869,
+          "end": 47.289
+        }
+      ]
+    },
+    {
+      "id": "caption-group-49",
+      "frame": 7,
+      "start": 47.309,
+      "end": 47.909,
+      "text": "и суток,",
+      "words": [
+        {
+          "id": "caption-word-49-0",
+          "text": "и",
+          "start": 47.309,
+          "end": 47.449
+        },
+        {
+          "id": "caption-word-49-1",
+          "text": "суток,",
+          "start": 47.469,
+          "end": 47.849
+        }
+      ]
+    },
+    {
+      "id": "caption-group-50",
+      "frame": 7,
+      "start": 47.909,
+      "end": 49.169,
+      "text": "и CZ… сдулся.",
+      "words": [
+        {
+          "id": "caption-word-50-0",
+          "text": "и",
+          "start": 47.909,
+          "end": 48.049
+        },
+        {
+          "id": "caption-word-50-1",
+          "text": "CZ…",
+          "start": 48.049,
+          "end": 48.549
+        },
+        {
+          "id": "caption-word-50-2",
+          "text": "сдулся.",
+          "start": 48.549,
+          "end": 49.049
+        }
+      ]
+    },
+    {
+      "id": "caption-group-51",
+      "frame": 7,
+      "start": 49.349,
+      "end": 49.789,
+      "text": "Ладно,",
+      "words": [
+        {
+          "id": "caption-word-51-0",
+          "text": "Ладно,",
+          "start": 49.349,
+          "end": 49.769
+        }
+      ]
+    },
+    {
+      "id": "caption-group-52",
+      "frame": 7,
+      "start": 49.789,
+      "end": 50.329,
+      "text": "ладно!",
+      "words": [
+        {
+          "id": "caption-word-52-0",
+          "text": "ладно!",
+          "start": 49.789,
+          "end": 50.209
+        }
+      ]
+    },
+    {
+      "id": "caption-group-53",
+      "frame": 7,
+      "start": 50.349,
+      "end": 51.489,
+      "text": "Никакого отката!",
+      "words": [
+        {
+          "id": "caption-word-53-0",
+          "text": "Никакого",
+          "start": 50.349,
+          "end": 50.889
+        },
+        {
+          "id": "caption-word-53-1",
+          "text": "отката!",
+          "start": 50.909,
+          "end": 51.369
+        }
+      ]
+    },
+    {
+      "id": "caption-group-54",
+      "frame": 8,
+      "start": 52.489,
+      "end": 53.129,
+      "text": "И написал:",
+      "words": [
+        {
+          "id": "caption-word-54-0",
+          "text": "И",
+          "start": 52.489,
+          "end": 52.629
+        },
+        {
+          "id": "caption-word-54-1",
+          "text": "написал:",
+          "start": 52.609,
+          "end": 53.069
+        }
+      ]
+    },
+    {
+      "id": "caption-group-55",
+      "frame": 8,
+      "start": 53.129,
+      "end": 55.409,
+      "text": "биткоин самый неизменяемый реестр",
+      "words": [
+        {
+          "id": "caption-word-55-0",
+          "text": "биткоин",
+          "start": 53.129,
+          "end": 53.709
+        },
+        {
+          "id": "caption-word-55-1",
+          "text": "самый",
+          "start": 53.889,
+          "end": 54.229
+        },
+        {
+          "id": "caption-word-55-2",
+          "text": "неизменяемый",
+          "start": 54.209,
+          "end": 55.029
+        },
+        {
+          "id": "caption-word-55-3",
+          "text": "реестр",
+          "start": 54.969,
+          "end": 55.429
+        }
+      ]
+    },
+    {
+      "id": "caption-group-56",
+      "frame": 8,
+      "start": 55.409,
+      "end": 56.049,
+      "text": "на планете!",
+      "words": [
+        {
+          "id": "caption-word-56-0",
+          "text": "на",
+          "start": 55.409,
+          "end": 55.589
+        },
+        {
+          "id": "caption-word-56-1",
+          "text": "планете!",
+          "start": 55.529,
+          "end": 55.989
+        }
+      ]
+    },
+    {
+      "id": "caption-group-57",
+      "frame": 8,
+      "start": 56.049,
+      "end": 56.649,
+      "text": "А вчера-то",
+      "words": [
+        {
+          "id": "caption-word-57-0",
+          "text": "А",
+          "start": 56.049,
+          "end": 56.189
+        },
+        {
+          "id": "caption-word-57-1",
+          "text": "вчера-то",
+          "start": 56.189,
+          "end": 56.649
+        }
+      ]
+    },
+    {
+      "id": "caption-group-58",
+      "frame": 8,
+      "start": 56.649,
+      "end": 57.429,
+      "text": "что говорил?",
+      "words": [
+        {
+          "id": "caption-word-58-0",
+          "text": "что",
+          "start": 56.649,
+          "end": 56.909
+        },
+        {
+          "id": "caption-word-58-1",
+          "text": "говорил?",
+          "start": 56.889,
+          "end": 57.309
+        }
+      ]
+    },
+    {
+      "id": "caption-group-59",
+      "frame": 9,
+      "start": 58.077,
+      "end": 58.697,
+      "text": "Короче,",
+      "words": [
+        {
+          "id": "caption-word-59-0",
+          "text": "Короче,",
+          "start": 58.077,
+          "end": 58.577
+        }
+      ]
+    },
+    {
+      "id": "caption-group-60",
+      "frame": 9,
+      "start": 58.797,
+      "end": 60.077,
+      "text": "семь тысяч биткоинов",
+      "words": [
+        {
+          "id": "caption-word-60-0",
+          "text": "семь",
+          "start": 58.797,
+          "end": 59.097
+        },
+        {
+          "id": "caption-word-60-1",
+          "text": "тысяч",
+          "start": 59.117,
+          "end": 59.457
+        },
+        {
+          "id": "caption-word-60-2",
+          "text": "биткоинов",
+          "start": 59.477,
+          "end": 60.097
+        }
+      ]
+    },
+    {
+      "id": "caption-group-61",
+      "frame": 9,
+      "start": 60.077,
+      "end": 61.217,
+      "text": "пропали навсегда.",
+      "words": [
+        {
+          "id": "caption-word-61-0",
+          "text": "пропали",
+          "start": 60.077,
+          "end": 60.537
+        },
+        {
+          "id": "caption-word-61-1",
+          "text": "навсегда.",
+          "start": 60.517,
+          "end": 61.097
+        }
+      ]
+    },
+    {
+      "id": "caption-group-62",
+      "frame": 9,
+      "start": 61.397,
+      "end": 61.877,
+      "text": "Но это",
+      "words": [
+        {
+          "id": "caption-word-62-0",
+          "text": "Но",
+          "start": 61.397,
+          "end": 61.577
+        },
+        {
+          "id": "caption-word-62-1",
+          "text": "это",
+          "start": 61.597,
+          "end": 61.817
+        }
+      ]
+    },
+    {
+      "id": "caption-group-63",
+      "frame": 9,
+      "start": 61.877,
+      "end": 63.057,
+      "text": "была… разминка!",
+      "words": [
+        {
+          "id": "caption-word-63-0",
+          "text": "была…",
+          "start": 61.877,
+          "end": 62.137
+        },
+        {
+          "id": "caption-word-63-1",
+          "text": "разминка!",
+          "start": 62.277,
+          "end": 62.937
+        }
+      ]
+    },
+    {
+      "id": "caption-group-64",
+      "frame": 9,
+      "start": 63.117,
+      "end": 64.877,
+      "text": "Главное ограбление Binance ещё",
+      "words": [
+        {
+          "id": "caption-word-64-0",
+          "text": "Главное",
+          "start": 63.117,
+          "end": 63.577
+        },
+        {
+          "id": "caption-word-64-1",
+          "text": "ограбление",
+          "start": 63.557,
+          "end": 64.177
+        },
+        {
+          "id": "caption-word-64-2",
+          "text": "Binance",
+          "start": 64.177,
+          "end": 64.637
+        },
+        {
+          "id": "caption-word-64-3",
+          "text": "ещё",
+          "start": 64.637,
+          "end": 64.857
+        }
+      ]
+    },
+    {
+      "id": "caption-group-65",
+      "frame": 9,
+      "start": 64.877,
+      "end": 65.437,
+      "text": "впереди!",
+      "words": [
+        {
+          "id": "caption-word-65-0",
+          "text": "впереди!",
+          "start": 64.877,
+          "end": 65.337
+        }
+      ]
+    },
+    {
+      "id": "caption-group-66",
+      "frame": 9,
+      "start": 65.437,
+      "end": 66.337,
+      "text": "Часть пятая!",
+      "words": [
+        {
+          "id": "caption-word-66-0",
+          "text": "Часть",
+          "start": 65.437,
+          "end": 65.777
+        },
+        {
+          "id": "caption-word-66-1",
+          "text": "пятая!",
+          "start": 65.797,
+          "end": 66.217
         }
       ]
     }

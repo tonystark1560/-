@@ -8,8 +8,8 @@ import json, sys
 COLE = "bearded man in green parka with fur hood"
 RUTH = "elderly woman with gray hair bun, round glasses, red coat"
 BEAR = "gray husky dog"
-DIM = "gaunt elongated shadow people made of black smoke, no face, very long thin arms and legs"
-ONE = "gaunt elongated shadow person made of black smoke, no face, very long thin arms"
+DIM = "slender man silhouettes, stick thin black bodies, small round blank heads, extremely long arms"
+ONE = "one slender man silhouette, stick thin black body, small round blank head, extremely long arms"
 STYLE = "dark graphic novel illustration, ink, bold shadows, cinematic lighting, night"
 DAY = "dark graphic novel illustration, ink, bold shadows, cinematic lighting"
 
@@ -111,8 +111,8 @@ def jobs():
                 j = dict(p=f"{p}, {DAY if day else STYLE}", seed=part * 1000 + i * 10 + k)
                 if day:
                     j["neg"] = "photo, text, watermark, signature, logo, frame, border, blurry, deformed, people"
-                elif "elongated shadow" in p and BEAR not in p:
-                    j["neg"] = "animal, wolf, fur, horns, beak, coat, cloak, hood, face, " + NEG
+                elif "slender man" in p and BEAR not in p:
+                    j["neg"] = "robe, hood, veil, dress, cloak, eyes, face, animal, horns, " + NEG
                 out[f"p{part}f{i:02d}{'ab'[k]}"] = j
     return out
 
