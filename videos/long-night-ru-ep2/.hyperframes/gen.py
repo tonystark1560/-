@@ -1,7 +1,7 @@
-"""Гасители · Часть 2 — builds compositions/frames from the Russian variant of longnight_eps.EPS[2]."""
+"""Гасители · Часть 2 — builds compositions/frames from the painted shot system (videos/_tools/dimmers.py)."""
 import os, sys
 sys.path.insert(0, "/home/user/-/videos/_tools")
-from longnight_ru import build
+from dimmers import build
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-print("ok", build(ROOT, 2))
+print("ok", build(ROOT, 2, "ru"))

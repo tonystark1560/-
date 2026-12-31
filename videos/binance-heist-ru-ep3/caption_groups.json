@@ -1,1028 +1,1271 @@
 {
-  "total_duration_s": 45.761,
+  "total_duration_s": 61.608,
   "width": 1080,
   "height": 1920,
   "groups": [
     {
       "id": "caption-group-0",
       "frame": 1,
-      "start": 0,
-      "end": 1,
-      "text": "Когда биржу грабят,",
+      "start": 0.12,
+      "end": 1.06,
+      "text": "Обычно как?",
       "words": [
         {
           "id": "caption-word-0-0",
-          "text": "Когда",
-          "start": 0,
-          "end": 0.34
+          "text": "Обычно",
+          "start": 0.12,
+          "end": 0.62
         },
         {
           "id": "caption-word-0-1",
-          "text": "биржу",
-          "start": 0.32,
-          "end": 0.66
-        },
-        {
-          "id": "caption-word-0-2",
-          "text": "грабят,",
+          "text": "как?",
           "start": 0.64,
-          "end": 1.02
+          "end": 0.94
         }
       ]
     },
     {
       "id": "caption-group-1",
       "frame": 1,
-      "start": 1,
-      "end": 2.5,
-      "text": "обычно теряют пользователи.",
+      "start": 1.56,
+      "end": 2.62,
+      "text": "Биржу обчистили,",
       "words": [
         {
           "id": "caption-word-1-0",
-          "text": "обычно",
-          "start": 1,
-          "end": 1.38
+          "text": "Биржу",
+          "start": 1.56,
+          "end": 1.98
         },
         {
           "id": "caption-word-1-1",
-          "text": "теряют",
-          "start": 1.36,
-          "end": 1.74
-        },
-        {
-          "id": "caption-word-1-2",
-          "text": "пользователи.",
-          "start": 1.72,
-          "end": 2.38
+          "text": "обчистили,",
+          "start": 2,
+          "end": 2.62
         }
       ]
     },
     {
       "id": "caption-group-2",
       "frame": 1,
-      "start": 2.88,
-      "end": 3.28,
-      "text": "Но не",
+      "start": 2.62,
+      "end": 4.04,
+      "text": "а плачут пользователи!",
       "words": [
         {
           "id": "caption-word-2-0",
-          "text": "Но",
-          "start": 2.88,
-          "end": 3.06
+          "text": "а",
+          "start": 2.62,
+          "end": 2.691
         },
         {
           "id": "caption-word-2-1",
-          "text": "не",
-          "start": 3.12,
-          "end": 3.3
+          "text": "плачут",
+          "start": 2.691,
+          "end": 3.117
+        },
+        {
+          "id": "caption-word-2-2",
+          "text": "пользователи!",
+          "start": 3.117,
+          "end": 4.04
         }
       ]
     },
     {
       "id": "caption-group-3",
       "frame": 1,
-      "start": 3.28,
-      "end": 4.06,
-      "text": "в этот раз.",
+      "start": 4.04,
+      "end": 4.32,
+      "text": "Но в",
       "words": [
         {
           "id": "caption-word-3-0",
-          "text": "в",
-          "start": 3.28,
-          "end": 3.42
+          "text": "Но",
+          "start": 4.04,
+          "end": 4.22
         },
         {
           "id": "caption-word-3-1",
-          "text": "этот",
-          "start": 3.4,
-          "end": 3.7
-        },
-        {
-          "id": "caption-word-3-2",
-          "text": "раз.",
-          "start": 3.68,
-          "end": 3.94
+          "text": "в",
+          "start": 4.2,
+          "end": 4.34
         }
       ]
     },
     {
       "id": "caption-group-4",
-      "frame": 2,
-      "start": 4.503,
-      "end": 5.543,
-      "text": "Ещё в восемнадцатом",
+      "frame": 1,
+      "start": 4.32,
+      "end": 5.48,
+      "text": "этот раз… случилось",
       "words": [
         {
           "id": "caption-word-4-0",
-          "text": "Ещё",
-          "start": 4.503,
-          "end": 4.763
+          "text": "этот",
+          "start": 4.32,
+          "end": 4.58
         },
         {
           "id": "caption-word-4-1",
-          "text": "в",
-          "start": 4.743,
-          "end": 4.883
+          "text": "раз…",
+          "start": 4.56,
+          "end": 4.78
         },
         {
           "id": "caption-word-4-2",
-          "text": "восемнадцатом",
-          "start": 4.863,
-          "end": 5.563
+          "text": "случилось",
+          "start": 4.88,
+          "end": 5.46
         }
       ]
     },
     {
       "id": "caption-group-5",
-      "frame": 2,
-      "start": 5.543,
-      "end": 6.823,
-      "text": "году Binance создала",
+      "frame": 1,
+      "start": 5.48,
+      "end": 5.94,
+      "text": "чудо!",
       "words": [
         {
           "id": "caption-word-5-0",
-          "text": "году",
-          "start": 5.543,
-          "end": 5.803
-        },
-        {
-          "id": "caption-word-5-1",
-          "text": "Binance",
-          "start": 5.803,
-          "end": 6.343
-        },
-        {
-          "id": "caption-word-5-2",
-          "text": "создала",
-          "start": 6.343,
-          "end": 6.803
+          "text": "чудо!",
+          "start": 5.48,
+          "end": 5.82
         }
       ]
     },
     {
       "id": "caption-group-6",
       "frame": 2,
-      "start": 6.823,
-      "end": 7.863,
-      "text": "фонд SAFU.",
+      "start": 6.713,
+      "end": 7.813,
+      "text": "Ещё в восемнадцатом",
       "words": [
         {
           "id": "caption-word-6-0",
-          "text": "фонд",
-          "start": 6.823,
-          "end": 7.123
+          "text": "Ещё",
+          "start": 6.713,
+          "end": 6.973
         },
         {
           "id": "caption-word-6-1",
-          "text": "SAFU.",
-          "start": 7.123,
-          "end": 7.863
+          "text": "в",
+          "start": 6.993,
+          "end": 7.133
+        },
+        {
+          "id": "caption-word-6-2",
+          "text": "восемнадцатом",
+          "start": 7.113,
+          "end": 7.813
         }
       ]
     },
     {
       "id": "caption-group-7",
       "frame": 2,
-      "start": 7.863,
-      "end": 8.663,
-      "text": "Защитный фонд",
+      "start": 7.813,
+      "end": 9.113,
+      "text": "Binance завёл копилку",
       "words": [
         {
           "id": "caption-word-7-0",
-          "text": "Защитный",
-          "start": 7.863,
-          "end": 8.403
+          "text": "Binance",
+          "start": 7.813,
+          "end": 8.338
         },
         {
           "id": "caption-word-7-1",
-          "text": "фонд",
-          "start": 8.383,
-          "end": 8.683
+          "text": "завёл",
+          "start": 8.338,
+          "end": 8.713
+        },
+        {
+          "id": "caption-word-7-2",
+          "text": "копилку",
+          "start": 8.713,
+          "end": 9.133
         }
       ]
     },
     {
       "id": "caption-group-8",
       "frame": 2,
-      "start": 8.663,
-      "end": 9.643,
-      "text": "для пользователей.",
+      "start": 9.113,
+      "end": 9.633,
+      "text": "на чёрный",
       "words": [
         {
           "id": "caption-word-8-0",
-          "text": "для",
-          "start": 8.663,
-          "end": 8.883
+          "text": "на",
+          "start": 9.113,
+          "end": 9.293
         },
         {
           "id": "caption-word-8-1",
-          "text": "пользователей.",
-          "start": 8.823,
-          "end": 9.523
+          "text": "чёрный",
+          "start": 9.273,
+          "end": 9.653
         }
       ]
     },
     {
       "id": "caption-group-9",
-      "frame": 3,
-      "start": 10.08,
-      "end": 10.56,
-      "text": "Туда шли",
+      "frame": 2,
+      "start": 9.633,
+      "end": 10.013,
+      "text": "день.",
       "words": [
         {
           "id": "caption-word-9-0",
-          "text": "Туда",
-          "start": 10.08,
-          "end": 10.34
-        },
-        {
-          "id": "caption-word-9-1",
-          "text": "шли",
-          "start": 10.36,
-          "end": 10.58
+          "text": "день.",
+          "start": 9.633,
+          "end": 9.893
         }
       ]
     },
     {
       "id": "caption-group-10",
-      "frame": 3,
-      "start": 10.56,
-      "end": 11.64,
-      "text": "десять процентов всех",
+      "frame": 2,
+      "start": 10.033,
+      "end": 11.433,
+      "text": "Называется SAFU!",
       "words": [
         {
           "id": "caption-word-10-0",
-          "text": "десять",
-          "start": 10.56,
-          "end": 10.94
+          "text": "Называется",
+          "start": 10.033,
+          "end": 10.653
         },
         {
           "id": "caption-word-10-1",
-          "text": "процентов",
-          "start": 10.88,
-          "end": 11.38
-        },
-        {
-          "id": "caption-word-10-2",
-          "text": "всех",
-          "start": 11.36,
-          "end": 11.66
+          "text": "SAFU!",
+          "start": 10.653,
+          "end": 11.433
         }
       ]
     },
     {
       "id": "caption-group-11",
-      "frame": 3,
-      "start": 11.64,
-      "end": 12.8,
-      "text": "торговых комиссий.",
+      "frame": 2,
+      "start": 11.433,
+      "end": 12.553,
+      "text": "Защитный фонд для",
       "words": [
         {
           "id": "caption-word-11-0",
-          "text": "торговых",
-          "start": 11.64,
-          "end": 12.14
+          "text": "Защитный",
+          "start": 11.433,
+          "end": 12.013
         },
         {
           "id": "caption-word-11-1",
-          "text": "комиссий.",
-          "start": 12.12,
-          "end": 12.74
+          "text": "фонд",
+          "start": 12.033,
+          "end": 12.333
+        },
+        {
+          "id": "caption-word-11-2",
+          "text": "для",
+          "start": 12.353,
+          "end": 12.573
         }
       ]
     },
     {
       "id": "caption-group-12",
-      "frame": 3,
-      "start": 12.8,
-      "end": 13.72,
-      "text": "Аварийный сейф,",
+      "frame": 2,
+      "start": 12.553,
+      "end": 13.413,
+      "text": "пользователей.",
       "words": [
         {
           "id": "caption-word-12-0",
-          "text": "Аварийный",
-          "start": 12.8,
-          "end": 13.42
-        },
-        {
-          "id": "caption-word-12-1",
-          "text": "сейф,",
-          "start": 13.4,
-          "end": 13.74
+          "text": "пользователей.",
+          "start": 12.553,
+          "end": 13.293
         }
       ]
     },
     {
       "id": "caption-group-13",
       "frame": 3,
-      "start": 13.72,
-      "end": 14.54,
-      "text": "построенный",
+      "start": 14.519,
+      "end": 14.939,
+      "text": "Туда",
       "words": [
         {
           "id": "caption-word-13-0",
-          "text": "построенный",
-          "start": 13.72,
-          "end": 14.42
+          "text": "Туда",
+          "start": 14.519,
+          "end": 14.819
         }
       ]
     },
     {
       "id": "caption-group-14",
       "frame": 3,
-      "start": 14.92,
-      "end": 15.48,
-      "text": "ровно для",
+      "start": 15.039,
+      "end": 16.319,
+      "text": "капало десять процентов",
       "words": [
         {
           "id": "caption-word-14-0",
-          "text": "ровно",
-          "start": 14.92,
-          "end": 15.26
+          "text": "капало",
+          "start": 15.039,
+          "end": 15.459
         },
         {
           "id": "caption-word-14-1",
-          "text": "для",
-          "start": 15.24,
-          "end": 15.46
+          "text": "десять",
+          "start": 15.439,
+          "end": 15.819
+        },
+        {
+          "id": "caption-word-14-2",
+          "text": "процентов",
+          "start": 15.799,
+          "end": 16.299
         }
       ]
     },
     {
       "id": "caption-group-15",
       "frame": 3,
-      "start": 15.48,
-      "end": 16.14,
-      "text": "этого дня.",
+      "start": 16.319,
+      "end": 17.499,
+      "text": "со всех комиссий.",
       "words": [
         {
           "id": "caption-word-15-0",
-          "text": "этого",
-          "start": 15.48,
-          "end": 15.82
+          "text": "со",
+          "start": 16.319,
+          "end": 16.499
         },
         {
           "id": "caption-word-15-1",
-          "text": "дня.",
-          "start": 15.8,
-          "end": 16.02
+          "text": "всех",
+          "start": 16.479,
+          "end": 16.739
+        },
+        {
+          "id": "caption-word-15-2",
+          "text": "комиссий.",
+          "start": 16.759,
+          "end": 17.379
         }
       ]
     },
     {
       "id": "caption-group-16",
-      "frame": 4,
-      "start": 16.663,
-      "end": 17.443,
-      "text": "Глава биржи,",
+      "frame": 3,
+      "start": 21.799,
+      "end": 22.199,
+      "text": "Кап!",
       "words": [
         {
           "id": "caption-word-16-0",
-          "text": "Глава",
-          "start": 16.663,
-          "end": 17.043
-        },
-        {
-          "id": "caption-word-16-1",
-          "text": "биржи,",
-          "start": 17.063,
-          "end": 17.443
+          "text": "Кап!",
+          "start": 21.799,
+          "end": 22.139
         }
       ]
     },
     {
       "id": "caption-group-17",
-      "frame": 4,
-      "start": 17.443,
-      "end": 18.303,
-      "text": "Чанпэн Чжао,",
+      "frame": 3,
+      "start": 22.199,
+      "end": 22.479,
+      "text": "Кап!",
       "words": [
         {
           "id": "caption-word-17-0",
-          "text": "Чанпэн",
-          "start": 17.443,
-          "end": 17.912
-        },
-        {
-          "id": "caption-word-17-1",
-          "text": "Чжао,",
-          "start": 17.912,
-          "end": 18.303
+          "text": "Кап!",
+          "start": 22.199,
+          "end": 22.459
         }
       ]
     },
     {
       "id": "caption-group-18",
-      "frame": 4,
-      "start": 18.303,
-      "end": 18.683,
-      "text": "он же",
+      "frame": 3,
+      "start": 22.479,
+      "end": 22.839,
+      "text": "Кап!",
       "words": [
         {
           "id": "caption-word-18-0",
-          "text": "он",
-          "start": 18.303,
-          "end": 18.483
-        },
-        {
-          "id": "caption-word-18-1",
-          "text": "же",
-          "start": 18.503,
-          "end": 18.683
+          "text": "Кап!",
+          "start": 22.479,
+          "end": 22.739
         }
       ]
     },
     {
       "id": "caption-group-19",
-      "frame": 4,
-      "start": 18.683,
-      "end": 19.143,
-      "text": "CZ,",
+      "frame": 3,
+      "start": 22.839,
+      "end": 23.199,
+      "text": "И вот",
       "words": [
         {
           "id": "caption-word-19-0",
-          "text": "CZ,",
-          "start": 18.683,
-          "end": 19.143
+          "text": "И",
+          "start": 22.839,
+          "end": 22.979
+        },
+        {
+          "id": "caption-word-19-1",
+          "text": "вот",
+          "start": 22.959,
+          "end": 23.179
         }
       ]
     },
     {
       "id": "caption-group-20",
-      "frame": 4,
-      "start": 19.143,
-      "end": 19.643,
-      "text": "объявляет:",
+      "frame": 3,
+      "start": 23.199,
+      "end": 23.399,
+      "text": "он,",
       "words": [
         {
           "id": "caption-word-20-0",
-          "text": "объявляет:",
-          "start": 19.143,
-          "end": 19.643
+          "text": "он,",
+          "start": 23.199,
+          "end": 23.379
         }
       ]
     },
     {
       "id": "caption-group-21",
-      "frame": 4,
-      "start": 19.643,
-      "end": 20.423,
-      "text": "SAFU покроет",
+      "frame": 3,
+      "start": 23.399,
+      "end": 24.119,
+      "text": "чёрный день.",
       "words": [
         {
           "id": "caption-word-21-0",
-          "text": "SAFU",
-          "start": 19.643,
-          "end": 20.023
+          "text": "чёрный",
+          "start": 23.399,
+          "end": 23.779
         },
         {
           "id": "caption-word-21-1",
-          "text": "покроет",
-          "start": 20.023,
-          "end": 20.443
+          "text": "день.",
+          "start": 23.759,
+          "end": 24.059
         }
       ]
     },
     {
       "id": "caption-group-22",
-      "frame": 4,
-      "start": 20.423,
-      "end": 21.063,
-      "text": "всю потерю.",
+      "frame": 3,
+      "start": 24.119,
+      "end": 24.779,
+      "text": "Дождались!",
       "words": [
         {
           "id": "caption-word-22-0",
-          "text": "всю",
-          "start": 20.423,
-          "end": 20.643
-        },
-        {
-          "id": "caption-word-22-1",
-          "text": "потерю.",
-          "start": 20.623,
-          "end": 21.003
+          "text": "Дождались!",
+          "start": 24.119,
+          "end": 24.659
         }
       ]
     },
     {
       "id": "caption-group-23",
       "frame": 4,
-      "start": 21.063,
-      "end": 22.423,
-      "text": "Ни один пользователь",
+      "start": 25.333,
+      "end": 26.553,
+      "text": "Выходит глава биржи,",
       "words": [
         {
           "id": "caption-word-23-0",
-          "text": "Ни",
-          "start": 21.063,
-          "end": 21.243
+          "text": "Выходит",
+          "start": 25.333,
+          "end": 25.793
         },
         {
           "id": "caption-word-23-1",
-          "text": "один",
-          "start": 21.263,
-          "end": 21.563
+          "text": "глава",
+          "start": 25.773,
+          "end": 26.153
         },
         {
           "id": "caption-word-23-2",
-          "text": "пользователь",
-          "start": 21.623,
-          "end": 22.323
+          "text": "биржи,",
+          "start": 26.173,
+          "end": 26.553
         }
       ]
     },
     {
       "id": "caption-group-24",
       "frame": 4,
-      "start": 22.423,
-      "end": 23.143,
-      "text": "не потеряет",
+      "start": 26.553,
+      "end": 27.213,
+      "text": "CZ,",
       "words": [
         {
           "id": "caption-word-24-0",
-          "text": "не",
-          "start": 22.423,
-          "end": 22.603
-        },
-        {
-          "id": "caption-word-24-1",
-          "text": "потеряет",
-          "start": 22.583,
-          "end": 23.123
+          "text": "CZ,",
+          "start": 26.553,
+          "end": 27.213
         }
       ]
     },
     {
       "id": "caption-group-25",
       "frame": 4,
-      "start": 23.143,
-      "end": 23.883,
-      "text": "ни монеты.",
+      "start": 27.213,
+      "end": 27.813,
+      "text": "и говорит:",
       "words": [
         {
           "id": "caption-word-25-0",
-          "text": "ни",
-          "start": 23.143,
-          "end": 23.323
+          "text": "и",
+          "start": 27.213,
+          "end": 27.353
         },
         {
           "id": "caption-word-25-1",
-          "text": "монеты.",
-          "start": 23.303,
-          "end": 23.763
+          "text": "говорит:",
+          "start": 27.333,
+          "end": 27.753
         }
       ]
     },
     {
       "id": "caption-group-26",
-      "frame": 5,
-      "start": 24.342,
-      "end": 26.322,
-      "text": "Выводы остаются замороженными",
+      "frame": 4,
+      "start": 27.813,
+      "end": 28.353,
+      "text": "спокойно!",
       "words": [
         {
           "id": "caption-word-26-0",
-          "text": "Выводы",
-          "start": 24.342,
-          "end": 24.762
-        },
-        {
-          "id": "caption-word-26-1",
-          "text": "остаются",
-          "start": 24.742,
-          "end": 25.322
-        },
-        {
-          "id": "caption-word-26-2",
-          "text": "замороженными",
-          "start": 25.302,
-          "end": 26.202
+          "text": "спокойно!",
+          "start": 27.813,
+          "end": 28.353
         }
       ]
     },
     {
       "id": "caption-group-27",
-      "frame": 5,
-      "start": 26.342,
-      "end": 27.302,
-      "text": "около недели,",
+      "frame": 4,
+      "start": 28.353,
+      "end": 29.953,
+      "text": "SAFU платит за всё!",
       "words": [
         {
           "id": "caption-word-27-0",
-          "text": "около",
-          "start": 26.342,
-          "end": 26.722
+          "text": "SAFU",
+          "start": 28.353,
+          "end": 29.093
         },
         {
           "id": "caption-word-27-1",
-          "text": "недели,",
-          "start": 26.742,
-          "end": 27.202
+          "text": "платит",
+          "start": 29.093,
+          "end": 29.473
+        },
+        {
+          "id": "caption-word-27-2",
+          "text": "за",
+          "start": 29.453,
+          "end": 29.633
+        },
+        {
+          "id": "caption-word-27-3",
+          "text": "всё!",
+          "start": 29.573,
+          "end": 29.833
         }
       ]
     },
     {
       "id": "caption-group-28",
-      "frame": 5,
-      "start": 27.302,
-      "end": 28.542,
-      "text": "пока систему закрывают",
+      "frame": 4,
+      "start": 30.253,
+      "end": 30.733,
+      "text": "Никто не",
       "words": [
         {
           "id": "caption-word-28-0",
-          "text": "пока",
-          "start": 27.302,
-          "end": 27.602
+          "text": "Никто",
+          "start": 30.253,
+          "end": 30.593
         },
         {
           "id": "caption-word-28-1",
-          "text": "систему",
-          "start": 27.622,
-          "end": 28.082
-        },
-        {
-          "id": "caption-word-28-2",
-          "text": "закрывают",
-          "start": 28.062,
-          "end": 28.562
+          "text": "не",
+          "start": 30.573,
+          "end": 30.793
         }
       ]
     },
     {
       "id": "caption-group-29",
-      "frame": 5,
-      "start": 28.542,
-      "end": 29.202,
-      "text": "на замок.",
+      "frame": 4,
+      "start": 30.733,
+      "end": 31.993,
+      "text": "потеряет ни монетки!",
       "words": [
         {
           "id": "caption-word-29-0",
-          "text": "на",
-          "start": 28.542,
-          "end": 28.722
+          "text": "потеряет",
+          "start": 30.733,
+          "end": 31.233
         },
         {
           "id": "caption-word-29-1",
-          "text": "замок.",
-          "start": 28.702,
-          "end": 29.082
+          "text": "ни",
+          "start": 31.213,
+          "end": 31.393
+        },
+        {
+          "id": "caption-word-29-2",
+          "text": "монетки!",
+          "start": 31.413,
+          "end": 31.873
         }
       ]
     },
     {
       "id": "caption-group-30",
-      "frame": 6,
-      "start": 29.565,
-      "end": 31.645,
-      "text": "Все API-ключи ограничивают только",
+      "frame": 5,
+      "start": 32.673,
+      "end": 33.193,
+      "text": "Правда,",
       "words": [
         {
           "id": "caption-word-30-0",
-          "text": "Все",
-          "start": 29.565,
-          "end": 29.785
-        },
-        {
-          "id": "caption-word-30-1",
-          "text": "API-ключи",
-          "start": 29.785,
-          "end": 30.605
-        },
-        {
-          "id": "caption-word-30-2",
-          "text": "ограничивают",
-          "start": 30.605,
-          "end": 31.265
-        },
-        {
-          "id": "caption-word-30-3",
-          "text": "только",
-          "start": 31.325,
-          "end": 31.665
+          "text": "Правда,",
+          "start": 32.673,
+          "end": 33.093
         }
       ]
     },
     {
       "id": "caption-group-31",
-      "frame": 6,
-      "start": 31.645,
-      "end": 32.245,
-      "text": "торговлей.",
+      "frame": 5,
+      "start": 33.193,
+      "end": 34.873,
+      "text": "вывести деньги нельзя ещё",
       "words": [
         {
           "id": "caption-word-31-0",
-          "text": "торговлей.",
-          "start": 31.645,
-          "end": 32.145
+          "text": "вывести",
+          "start": 33.193,
+          "end": 33.693
+        },
+        {
+          "id": "caption-word-31-1",
+          "text": "деньги",
+          "start": 33.673,
+          "end": 34.093
+        },
+        {
+          "id": "caption-word-31-2",
+          "text": "нельзя",
+          "start": 34.193,
+          "end": 34.573
+        },
+        {
+          "id": "caption-word-31-3",
+          "text": "ещё",
+          "start": 34.593,
+          "end": 34.813
         }
       ]
     },
     {
       "id": "caption-group-32",
-      "frame": 6,
-      "start": 32.245,
-      "end": 32.785,
-      "text": "Больше",
+      "frame": 5,
+      "start": 34.873,
+      "end": 35.773,
+      "text": "около недели.",
       "words": [
         {
           "id": "caption-word-32-0",
-          "text": "Больше",
-          "start": 32.245,
-          "end": 32.665
+          "text": "около",
+          "start": 34.873,
+          "end": 35.213
+        },
+        {
+          "id": "caption-word-32-1",
+          "text": "недели.",
+          "start": 35.233,
+          "end": 35.653
         }
       ]
     },
     {
       "id": "caption-group-33",
-      "frame": 6,
-      "start": 33.005,
-      "end": 34.625,
-      "text": "никаких выводов роботами.",
+      "frame": 5,
+      "start": 35.873,
+      "end": 36.913,
+      "text": "Систему закрыли на",
       "words": [
         {
           "id": "caption-word-33-0",
-          "text": "никаких",
-          "start": 33.005,
-          "end": 33.465
+          "text": "Систему",
+          "start": 35.873,
+          "end": 36.333
         },
         {
           "id": "caption-word-33-1",
-          "text": "выводов",
-          "start": 33.525,
-          "end": 33.945
+          "text": "закрыли",
+          "start": 36.353,
+          "end": 36.773
         },
         {
           "id": "caption-word-33-2",
-          "text": "роботами.",
-          "start": 33.965,
-          "end": 34.505
+          "text": "на",
+          "start": 36.753,
+          "end": 36.933
         }
       ]
     },
     {
       "id": "caption-group-34",
-      "frame": 7,
-      "start": 35.057,
-      "end": 36.077,
-      "text": "Кризис позади?",
+      "frame": 5,
+      "start": 36.913,
+      "end": 37.413,
+      "text": "замок.",
       "words": [
         {
           "id": "caption-word-34-0",
-          "text": "Кризис",
-          "start": 35.057,
-          "end": 35.477
-        },
-        {
-          "id": "caption-word-34-1",
-          "text": "позади?",
-          "start": 35.497,
-          "end": 35.957
+          "text": "замок.",
+          "start": 36.913,
+          "end": 37.293
         }
       ]
     },
     {
       "id": "caption-group-35",
-      "frame": 7,
-      "start": 36.137,
-      "end": 36.857,
-      "text": "Не совсем.",
+      "frame": 5,
+      "start": 37.473,
+      "end": 37.913,
+      "text": "Ключи,",
       "words": [
         {
           "id": "caption-word-35-0",
-          "text": "Не",
-          "start": 36.137,
-          "end": 36.317
-        },
-        {
-          "id": "caption-word-35-1",
-          "text": "совсем.",
-          "start": 36.337,
-          "end": 36.757
+          "text": "Ключи,",
+          "start": 37.473,
+          "end": 37.853
         }
       ]
     },
     {
       "id": "caption-group-36",
-      "frame": 7,
-      "start": 36.857,
-      "end": 37.417,
-      "text": "Потому что",
+      "frame": 5,
+      "start": 37.913,
+      "end": 38.313,
+      "text": "видимо,",
       "words": [
         {
           "id": "caption-word-36-0",
-          "text": "Потому",
-          "start": 36.857,
-          "end": 37.237
-        },
-        {
-          "id": "caption-word-36-1",
-          "text": "что",
-          "start": 37.217,
-          "end": 37.437
+          "text": "видимо,",
+          "start": 37.913,
+          "end": 38.293
         }
       ]
     },
     {
       "id": "caption-group-37",
-      "frame": 7,
-      "start": 37.417,
-      "end": 38.017,
-      "text": "у CZ",
+      "frame": 5,
+      "start": 38.313,
+      "end": 39.213,
+      "text": "тоже искали!",
       "words": [
         {
           "id": "caption-word-37-0",
-          "text": "у",
-          "start": 37.417,
-          "end": 37.557
+          "text": "тоже",
+          "start": 38.313,
+          "end": 38.613
         },
         {
           "id": "caption-word-37-1",
-          "text": "CZ",
-          "start": 37.557,
-          "end": 38.017
+          "text": "искали!",
+          "start": 38.633,
+          "end": 39.093
         }
       ]
     },
     {
       "id": "caption-group-38",
-      "frame": 7,
-      "start": 38.017,
-      "end": 38.497,
-      "text": "была ещё",
+      "frame": 6,
+      "start": 40.026,
+      "end": 42.106,
+      "text": "Всем API-ключам новое правило:",
       "words": [
         {
           "id": "caption-word-38-0",
-          "text": "была",
-          "start": 38.017,
-          "end": 38.277
+          "text": "Всем",
+          "start": 40.026,
+          "end": 40.334
         },
         {
           "id": "caption-word-38-1",
-          "text": "ещё",
-          "start": 38.257,
-          "end": 38.477
+          "text": "API-ключам",
+          "start": 40.334,
+          "end": 41.105
+        },
+        {
+          "id": "caption-word-38-2",
+          "text": "новое",
+          "start": 41.105,
+          "end": 41.49
+        },
+        {
+          "id": "caption-word-38-3",
+          "text": "правило:",
+          "start": 41.49,
+          "end": 42.106
         }
       ]
     },
     {
       "id": "caption-group-39",
-      "frame": 7,
-      "start": 38.497,
-      "end": 39.097,
-      "text": "одна идея.",
+      "frame": 6,
+      "start": 42.106,
+      "end": 42.986,
+      "text": "торговать можно,",
       "words": [
         {
           "id": "caption-word-39-0",
-          "text": "одна",
-          "start": 38.497,
-          "end": 38.797
+          "text": "торговать",
+          "start": 42.106,
+          "end": 42.646
         },
         {
           "id": "caption-word-39-1",
-          "text": "идея.",
-          "start": 38.777,
-          "end": 39.077
+          "text": "можно,",
+          "start": 42.626,
+          "end": 42.966
         }
       ]
     },
     {
       "id": "caption-group-40",
-      "frame": 7,
-      "start": 39.097,
-      "end": 39.837,
-      "text": "Опасная.",
+      "frame": 6,
+      "start": 42.986,
+      "end": 43.966,
+      "text": "выводить нельзя!",
       "words": [
         {
           "id": "caption-word-40-0",
-          "text": "Опасная.",
-          "start": 39.097,
-          "end": 39.717
+          "text": "выводить",
+          "start": 42.986,
+          "end": 43.486
+        },
+        {
+          "id": "caption-word-40-1",
+          "text": "нельзя!",
+          "start": 43.466,
+          "end": 43.846
         }
       ]
     },
     {
       "id": "caption-group-41",
-      "frame": 8,
-      "start": 40.413,
-      "end": 40.813,
-      "text": "А что,",
+      "frame": 6,
+      "start": 44.106,
+      "end": 45.346,
+      "text": "Роботы… руки прочь",
       "words": [
         {
           "id": "caption-word-41-0",
-          "text": "А",
-          "start": 40.413,
-          "end": 40.553
+          "text": "Роботы…",
+          "start": 44.106,
+          "end": 44.566
         },
         {
           "id": "caption-word-41-1",
-          "text": "что,",
-          "start": 40.573,
-          "end": 40.793
+          "text": "руки",
+          "start": 44.706,
+          "end": 45.006
+        },
+        {
+          "id": "caption-word-41-2",
+          "text": "прочь",
+          "start": 44.986,
+          "end": 45.326
         }
       ]
     },
     {
       "id": "caption-group-42",
-      "frame": 8,
-      "start": 40.813,
-      "end": 41.493,
-      "text": "если сделать",
+      "frame": 6,
+      "start": 45.346,
+      "end": 46.046,
+      "text": "от кассы!",
       "words": [
         {
           "id": "caption-word-42-0",
-          "text": "если",
-          "start": 40.813,
-          "end": 41.113
+          "text": "от",
+          "start": 45.346,
+          "end": 45.526
         },
         {
           "id": "caption-word-42-1",
-          "text": "сделать",
-          "start": 41.093,
-          "end": 41.513
+          "text": "кассы!",
+          "start": 45.506,
+          "end": 45.926
         }
       ]
     },
     {
       "id": "caption-group-43",
-      "frame": 8,
-      "start": 41.493,
-      "end": 41.693,
-      "text": "так,",
+      "frame": 7,
+      "start": 46.686,
+      "end": 47.306,
+      "text": "Ну всё,",
       "words": [
         {
           "id": "caption-word-43-0",
-          "text": "так,",
-          "start": 41.493,
-          "end": 41.713
+          "text": "Ну",
+          "start": 46.686,
+          "end": 46.866
+        },
+        {
+          "id": "caption-word-43-1",
+          "text": "всё,",
+          "start": 46.926,
+          "end": 47.186
         }
       ]
     },
     {
       "id": "caption-group-44",
-      "frame": 8,
-      "start": 41.693,
-      "end": 43.613,
-      "text": "чтобы ограбления вообще не",
+      "frame": 7,
+      "start": 47.366,
+      "end": 48.386,
+      "text": "кризис позади?",
       "words": [
         {
           "id": "caption-word-44-0",
-          "text": "чтобы",
-          "start": 41.693,
-          "end": 42.073
+          "text": "кризис",
+          "start": 47.366,
+          "end": 47.786
         },
         {
           "id": "caption-word-44-1",
-          "text": "ограбления",
-          "start": 42.093,
-          "end": 42.753
-        },
-        {
-          "id": "caption-word-44-2",
-          "text": "вообще",
-          "start": 42.733,
-          "end": 43.233
-        },
-        {
-          "id": "caption-word-44-3",
-          "text": "не",
-          "start": 43.413,
-          "end": 43.593
+          "text": "позади?",
+          "start": 47.806,
+          "end": 48.266
         }
       ]
     },
     {
       "id": "caption-group-45",
-      "frame": 8,
-      "start": 43.613,
-      "end": 44.033,
-      "text": "было?",
+      "frame": 7,
+      "start": 48.606,
+      "end": 48.906,
+      "text": "Ага,",
       "words": [
         {
           "id": "caption-word-45-0",
-          "text": "было?",
-          "start": 43.613,
-          "end": 43.913
+          "text": "Ага,",
+          "start": 48.606,
+          "end": 48.906
         }
       ]
     },
     {
       "id": "caption-group-46",
-      "frame": 8,
-      "start": 44.213,
-      "end": 45.353,
-      "text": "Часть четвёртая.",
+      "frame": 7,
+      "start": 48.906,
+      "end": 49.726,
+      "text": "щас!",
       "words": [
         {
           "id": "caption-word-46-0",
-          "text": "Часть",
-          "start": 44.213,
-          "end": 44.553
+          "text": "щас!",
+          "start": 48.906,
+          "end": 49.726
+        }
+      ]
+    },
+    {
+      "id": "caption-group-47",
+      "frame": 7,
+      "start": 49.726,
+      "end": 50.806,
+      "text": "У CZ появилась",
+      "words": [
+        {
+          "id": "caption-word-47-0",
+          "text": "У",
+          "start": 49.726,
+          "end": 49.866
         },
         {
-          "id": "caption-word-46-1",
-          "text": "четвёртая.",
-          "start": 44.573,
-          "end": 45.233
+          "id": "caption-word-47-1",
+          "text": "CZ",
+          "start": 49.866,
+          "end": 50.326
+        },
+        {
+          "id": "caption-word-47-2",
+          "text": "появилась",
+          "start": 50.326,
+          "end": 50.826
+        }
+      ]
+    },
+    {
+      "id": "caption-group-48",
+      "frame": 7,
+      "start": 50.806,
+      "end": 51.826,
+      "text": "ещё одна идея.",
+      "words": [
+        {
+          "id": "caption-word-48-0",
+          "text": "ещё",
+          "start": 50.806,
+          "end": 51.026
+        },
+        {
+          "id": "caption-word-48-1",
+          "text": "одна",
+          "start": 51.046,
+          "end": 51.306
+        },
+        {
+          "id": "caption-word-48-2",
+          "text": "идея.",
+          "start": 51.326,
+          "end": 51.706
+        }
+      ]
+    },
+    {
+      "id": "caption-group-49",
+      "frame": 7,
+      "start": 51.926,
+      "end": 52.466,
+      "text": "И она…",
+      "words": [
+        {
+          "id": "caption-word-49-0",
+          "text": "И",
+          "start": 51.926,
+          "end": 52.066
+        },
+        {
+          "id": "caption-word-49-1",
+          "text": "она…",
+          "start": 52.086,
+          "end": 52.346
+        }
+      ]
+    },
+    {
+      "id": "caption-group-50",
+      "frame": 7,
+      "start": 52.486,
+      "end": 53.506,
+      "text": "была опасная!",
+      "words": [
+        {
+          "id": "caption-word-50-0",
+          "text": "была",
+          "start": 52.486,
+          "end": 52.786
+        },
+        {
+          "id": "caption-word-50-1",
+          "text": "опасная!",
+          "start": 52.806,
+          "end": 53.386
+        }
+      ]
+    },
+    {
+      "id": "caption-group-51",
+      "frame": 8,
+      "start": 54.223,
+      "end": 54.703,
+      "text": "А что,",
+      "words": [
+        {
+          "id": "caption-word-51-0",
+          "text": "А",
+          "start": 54.223,
+          "end": 54.363
+        },
+        {
+          "id": "caption-word-51-1",
+          "text": "что,",
+          "start": 54.383,
+          "end": 54.603
+        }
+      ]
+    },
+    {
+      "id": "caption-group-52",
+      "frame": 8,
+      "start": 54.703,
+      "end": 55.423,
+      "text": "если сделать",
+      "words": [
+        {
+          "id": "caption-word-52-0",
+          "text": "если",
+          "start": 54.703,
+          "end": 55.003
+        },
+        {
+          "id": "caption-word-52-1",
+          "text": "сделать",
+          "start": 54.983,
+          "end": 55.443
+        }
+      ]
+    },
+    {
+      "id": "caption-group-53",
+      "frame": 8,
+      "start": 55.423,
+      "end": 55.623,
+      "text": "так,",
+      "words": [
+        {
+          "id": "caption-word-53-0",
+          "text": "так,",
+          "start": 55.423,
+          "end": 55.643
+        }
+      ]
+    },
+    {
+      "id": "caption-group-54",
+      "frame": 8,
+      "start": 55.623,
+      "end": 56.903,
+      "text": "будто ограбления вообще",
+      "words": [
+        {
+          "id": "caption-word-54-0",
+          "text": "будто",
+          "start": 55.623,
+          "end": 55.963
+        },
+        {
+          "id": "caption-word-54-1",
+          "text": "ограбления",
+          "start": 55.943,
+          "end": 56.563
+        },
+        {
+          "id": "caption-word-54-2",
+          "text": "вообще",
+          "start": 56.503,
+          "end": 56.923
+        }
+      ]
+    },
+    {
+      "id": "caption-group-55",
+      "frame": 8,
+      "start": 56.903,
+      "end": 57.503,
+      "text": "никогда не",
+      "words": [
+        {
+          "id": "caption-word-55-0",
+          "text": "никогда",
+          "start": 56.903,
+          "end": 57.323
+        },
+        {
+          "id": "caption-word-55-1",
+          "text": "не",
+          "start": 57.383,
+          "end": 57.563
+        }
+      ]
+    },
+    {
+      "id": "caption-group-56",
+      "frame": 8,
+      "start": 57.503,
+      "end": 57.863,
+      "text": "было?",
+      "words": [
+        {
+          "id": "caption-word-56-0",
+          "text": "было?",
+          "start": 57.503,
+          "end": 57.803
+        }
+      ]
+    },
+    {
+      "id": "caption-group-57",
+      "frame": 8,
+      "start": 57.863,
+      "end": 58.703,
+      "text": "Отмотать назад,",
+      "words": [
+        {
+          "id": "caption-word-57-0",
+          "text": "Отмотать",
+          "start": 57.863,
+          "end": 58.443
+        },
+        {
+          "id": "caption-word-57-1",
+          "text": "назад,",
+          "start": 58.383,
+          "end": 58.723
+        }
+      ]
+    },
+    {
+      "id": "caption-group-58",
+      "frame": 8,
+      "start": 58.703,
+      "end": 59.643,
+      "text": "как кассету!",
+      "words": [
+        {
+          "id": "caption-word-58-0",
+          "text": "как",
+          "start": 58.703,
+          "end": 58.923
+        },
+        {
+          "id": "caption-word-58-1",
+          "text": "кассету!",
+          "start": 58.943,
+          "end": 59.523
+        }
+      ]
+    },
+    {
+      "id": "caption-group-59",
+      "frame": 8,
+      "start": 59.903,
+      "end": 61.083,
+      "text": "Часть четвёртая!",
+      "words": [
+        {
+          "id": "caption-word-59-0",
+          "text": "Часть",
+          "start": 59.903,
+          "end": 60.283
+        },
+        {
+          "id": "caption-word-59-1",
+          "text": "четвёртая!",
+          "start": 60.303,
+          "end": 60.963
         }
       ]
     }

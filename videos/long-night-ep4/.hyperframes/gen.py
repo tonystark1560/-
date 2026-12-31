@@ -1,14 +1,7 @@
-"""The Dimmers · Part 4 — builds compositions/frames from longnight_eps.EPS[4]."""
+"""The Dimmers · Part 4 — builds compositions/frames from the painted shot system (videos/_tools/dimmers.py)."""
 import os, sys
 sys.path.insert(0, "/home/user/-/videos/_tools")
-from hf import Project
-from longnight import Ep
-from longnight_eps import EPS
+from dimmers import build
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-counters, frames = EPS[4]
-P = Project(ROOT)
-ep = Ep(P, counters)
-for i, f in enumerate(frames, 1):
-    ep.build(i, f)
-print("ok", len(frames))
+print("ok", build(ROOT, 4, "en"))
