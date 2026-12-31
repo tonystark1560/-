@@ -90,7 +90,7 @@ music: none
 ## Frame 10 — Beat10
 
 - scene: see .hyperframes/gen.py
-- duration: 6.124s
+- duration: 6.913s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Впервые за много дней Рут смеётся. А Коул чувствует запах. Бензин. Топливопровод течёт."

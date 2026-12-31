@@ -752,85 +752,85 @@
   {
    "frame": 10,
    "path": "assets/voice/10.wav",
-   "duration_s": 5.674,
+   "duration_s": 6.463,
    "words": [
     {
      "id": "w0",
      "text": "Впервые",
-     "start": 0,
-     "end": 0.46
+     "start": 0.08,
+     "end": 0.58
     },
     {
      "id": "w1",
      "text": "за",
-     "start": 0.44,
-     "end": 0.62
+     "start": 0.6,
+     "end": 0.78
     },
     {
      "id": "w2",
      "text": "много",
-     "start": 0.6,
-     "end": 0.9
+     "start": 0.8,
+     "end": 1.14
     },
     {
      "id": "w3",
      "text": "дней",
-     "start": 0.88,
-     "end": 1.14
+     "start": 1.16,
+     "end": 1.46
     },
     {
      "id": "w4",
      "text": "Рут",
-     "start": 1.2,
-     "end": 1.5
+     "start": 1.52,
+     "end": 1.86
     },
     {
      "id": "w5",
      "text": "смеётся.",
-     "start": 1.52,
-     "end": 2.06
+     "start": 1.88,
+     "end": 2.5
     },
     {
      "id": "w6",
      "text": "А",
-     "start": 2.2,
-     "end": 2.34
+     "start": 2.76,
+     "end": 2.9
     },
     {
      "id": "w7",
      "text": "Коул",
-     "start": 2.34,
-     "end": 2.72
+     "start": 2.96,
+     "end": 3.38
     },
     {
      "id": "w8",
      "text": "чувствует",
-     "start": 2.72,
-     "end": 3.26
+     "start": 3.4,
+     "end": 3.94
     },
     {
      "id": "w9",
      "text": "запах.",
-     "start": 3.28,
-     "end": 3.62
+     "start": 3.96,
+     "end": 4.34
     },
     {
      "id": "w10",
      "text": "Бензин.",
-     "start": 3.72,
-     "end": 4.18
+     "start": 4.48,
+     "end": 4.94
     },
     {
      "id": "w11",
      "text": "Топливопровод",
-     "start": 4.28,
-     "end": 5.14
+     "start": 5.0,
+     "end": 5.86
     },
     {
      "id": "w12",
      "text": "течёт.",
-     "start": 5.2,
-     "end": 5.54
+     "start": 5.96,
+     "end": 6.34
     }
    ]
   },

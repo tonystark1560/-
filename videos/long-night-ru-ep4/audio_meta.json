@@ -5,826 +5,826 @@
   {
    "frame": 1,
    "path": "assets/voice/01.wav",
-   "duration_s": 4.115,
+   "duration_s": 5.513,
    "words": [
     {
      "id": "w0",
      "text": "Шесть",
-     "start": 0,
-     "end": 0.32
+     "start": 0.12,
+     "end": 0.46
     },
     {
      "id": "w1",
      "text": "часов",
-     "start": 0.32,
-     "end": 0.65
+     "start": 0.48,
+     "end": 0.86
     },
     {
      "id": "w2",
      "text": "света.",
-     "start": 0.65,
-     "end": 1.05
+     "start": 0.88,
+     "end": 1.26
     },
     {
      "id": "w3",
      "text": "Потом",
-     "start": 1.47,
-     "end": 1.52
+     "start": 1.4,
+     "end": 1.7
     },
     {
      "id": "w4",
      "text": "победит",
-     "start": 1.5,
-     "end": 1.99
+     "start": 1.72,
+     "end": 2.22
     },
     {
      "id": "w5",
      "text": "темнота.",
-     "start": 2.08,
-     "end": 2.53
+     "start": 2.24,
+     "end": 2.7
     },
     {
      "id": "w6",
      "text": "Коулу",
-     "start": 2.53,
-     "end": 2.821
+     "start": 3.0,
+     "end": 3.46
     },
     {
      "id": "w7",
      "text": "нужен",
-     "start": 2.821,
-     "end": 3.112
+     "start": 3.48,
+     "end": 3.82
     },
     {
      "id": "w8",
      "text": "план",
-     "start": 3.112,
-     "end": 3.345
+     "start": 3.8,
+     "end": 4.1
     },
     {
      "id": "w9",
      "text": "получше.",
-     "start": 3.345,
-     "end": 3.81
+     "start": 4.12,
+     "end": 4.66
     }
    ]
   },
   {
    "frame": 2,
    "path": "assets/voice/02.wav",
-   "duration_s": 6.753,
+   "duration_s": 8.151,
    "words": [
     {
      "id": "w0",
      "text": "Сквозь",
-     "start": 0.04,
-     "end": 0.09
+     "start": 0,
+     "end": 0.38
     },
     {
      "id": "w1",
      "text": "треск",
-     "start": 0.06,
-     "end": 0.38
+     "start": 0.36,
+     "end": 0.74
     },
     {
      "id": "w2",
      "text": "в",
-     "start": 0.38,
-     "end": 0.455
+     "start": 0.72,
+     "end": 0.86
     },
     {
      "id": "w3",
      "text": "рации",
-     "start": 0.455,
-     "end": 0.83
+     "start": 0.84,
+     "end": 1.3
     },
     {
      "id": "w4",
      "text": "прорывается",
-     "start": 0.83,
-     "end": 1.57
+     "start": 1.28,
+     "end": 1.98
     },
     {
      "id": "w5",
      "text": "голос.",
-     "start": 1.57,
-     "end": 2.2
+     "start": 2.0,
+     "end": 2.38
     },
     {
      "id": "w6",
      "text": "Аэродром",
-     "start": 2.24,
-     "end": 2.65
+     "start": 2.8,
+     "end": 3.42
     },
     {
      "id": "w7",
      "text": "Кеттл-Крик.",
-     "start": 2.65,
-     "end": 3.57
+     "start": 3.42,
+     "end": 4.52
     },
     {
      "id": "w8",
      "text": "У",
-     "start": 3.57,
-     "end": 3.62
+     "start": 4.52,
+     "end": 4.66
     },
     {
      "id": "w9",
      "text": "нас",
-     "start": 3.62,
-     "end": 3.85
+     "start": 4.64,
+     "end": 4.86
     },
     {
      "id": "w10",
      "text": "прожекторы",
-     "start": 3.85,
-     "end": 4.57
+     "start": 4.88,
+     "end": 5.54
     },
     {
      "id": "w11",
      "text": "и",
-     "start": 4.57,
-     "end": 4.62
+     "start": 5.52,
+     "end": 5.66
     },
     {
      "id": "w12",
      "text": "топливо.",
-     "start": 4.61,
-     "end": 5.32
+     "start": 5.64,
+     "end": 6.1
     },
     {
      "id": "w13",
      "text": "Кто",
-     "start": 5.32,
-     "end": 5.5
+     "start": 6.36,
+     "end": 6.58
     },
     {
      "id": "w14",
      "text": "слышит",
-     "start": 5.59,
-     "end": 6.24
+     "start": 6.6,
+     "end": 7.02
     },
     {
      "id": "w15",
      "text": "—",
-     "start": 6.24,
-     "end": 6.3
+     "start": 7.02,
+     "end": 7.08
     },
     {
      "id": "w16",
      "text": "идите",
-     "start": 6.3,
-     "end": 6.4
+     "start": 7.08,
+     "end": 7.46
     },
     {
      "id": "w17",
      "text": "на",
-     "start": 6.4,
-     "end": 6.45
+     "start": 7.44,
+     "end": 7.62
     },
     {
      "id": "w18",
      "text": "юг.",
-     "start": 6.45,
-     "end": 6.62
+     "start": 7.64,
+     "end": 7.9
     }
    ]
   },
   {
    "frame": 3,
    "path": "assets/voice/03.wav",
-   "duration_s": 4.092,
+   "duration_s": 4.799,
    "words": [
     {
      "id": "w0",
      "text": "Шестьдесят",
-     "start": 0,
-     "end": 0.621
+     "start": 0.2,
+     "end": 0.78
     },
     {
      "id": "w1",
      "text": "пять",
-     "start": 0.621,
-     "end": 0.87
+     "start": 0.8,
+     "end": 1.06
     },
     {
      "id": "w2",
      "text": "километров.",
-     "start": 0.87,
-     "end": 2.11
+     "start": 1.08,
+     "end": 1.7
     },
     {
      "id": "w3",
      "text": "В",
-     "start": 2.11,
-     "end": 2.168
+     "start": 1.8,
+     "end": 1.94
     },
     {
      "id": "w4",
      "text": "темноте.",
-     "start": 2.168,
-     "end": 2.63
+     "start": 1.96,
+     "end": 2.42
     },
     {
      "id": "w5",
      "text": "На",
-     "start": 2.63,
-     "end": 2.68
+     "start": 2.92,
+     "end": 3.1
     },
     {
      "id": "w6",
      "text": "снегоходе",
-     "start": 2.68,
-     "end": 3.19
+     "start": 3.12,
+     "end": 3.7
     },
     {
      "id": "w7",
      "text": "с",
-     "start": 3.19,
-     "end": 3.25
+     "start": 3.72,
+     "end": 3.86
     },
     {
      "id": "w8",
      "text": "одной",
-     "start": 3.25,
-     "end": 3.56
+     "start": 3.84,
+     "end": 4.14
     },
     {
      "id": "w9",
      "text": "фарой.",
-     "start": 3.56,
-     "end": 3.85
+     "start": 4.16,
+     "end": 4.54
     }
    ]
   },
   {
    "frame": 4,
    "path": "assets/voice/04.wav",
-   "duration_s": 6.054,
+   "duration_s": 7.146,
    "words": [
     {
      "id": "w0",
      "text": "Рут",
-     "start": 0.02,
-     "end": 0.26
+     "start": 0.08,
+     "end": 0.42
     },
     {
      "id": "w1",
      "text": "собирает",
-     "start": 0.26,
-     "end": 0.79
+     "start": 0.4,
+     "end": 0.86
     },
     {
      "id": "w2",
      "text": "последние",
-     "start": 0.79,
-     "end": 1.39
+     "start": 0.88,
+     "end": 1.42
     },
     {
      "id": "w3",
      "text": "свечи.",
-     "start": 1.39,
-     "end": 1.96
+     "start": 1.4,
+     "end": 1.78
     },
     {
      "id": "w4",
      "text": "Коул",
-     "start": 1.96,
-     "end": 2.21
+     "start": 2.04,
+     "end": 2.42
     },
     {
      "id": "w5",
      "text": "берёт",
-     "start": 2.21,
-     "end": 2.48
+     "start": 2.4,
+     "end": 2.74
     },
     {
      "id": "w6",
      "text": "последние",
-     "start": 2.63,
-     "end": 3.1
+     "start": 2.68,
+     "end": 3.22
     },
     {
      "id": "w7",
      "text": "три",
-     "start": 3.1,
-     "end": 3.27
+     "start": 3.16,
+     "end": 3.42
     },
     {
      "id": "w8",
      "text": "фальшфейера.",
-     "start": 3.27,
-     "end": 4.262
+     "start": 3.42,
+     "end": 4.364
     },
     {
      "id": "w9",
      "text": "Бэр",
-     "start": 4.262,
-     "end": 4.51
+     "start": 4.364,
+     "end": 4.6
     },
     {
      "id": "w10",
      "text": "едет",
-     "start": 4.51,
-     "end": 4.7
+     "start": 4.6,
+     "end": 4.86
     },
     {
      "id": "w11",
      "text": "в",
-     "start": 4.7,
-     "end": 4.85
+     "start": 4.84,
+     "end": 4.98
     },
     {
      "id": "w12",
      "text": "санях,",
-     "start": 4.85,
-     "end": 5.12
+     "start": 4.96,
+     "end": 5.34
     },
     {
      "id": "w13",
      "text": "уши",
-     "start": 5.12,
-     "end": 5.37
+     "start": 5.4,
+     "end": 5.66
     },
     {
      "id": "w14",
      "text": "торчком.",
-     "start": 5.37,
-     "end": 5.88
+     "start": 5.64,
+     "end": 6.22
     }
    ]
   },
   {
    "frame": 5,
    "path": "assets/voice/05.wav",
-   "duration_s": 4.6,
+   "duration_s": 4.97,
    "words": [
     {
      "id": "w0",
      "text": "Правило",
-     "start": 0.02,
-     "end": 0.115
+     "start": 0.08,
+     "end": 0.54
     },
     {
      "id": "w1",
      "text": "четвёртое:",
-     "start": 0.115,
-     "end": 0.25
+     "start": 0.52,
+     "end": 1.14
     },
     {
      "id": "w2",
      "text": "никогда",
-     "start": 0.25,
-     "end": 0.77
+     "start": 1.24,
+     "end": 1.66
     },
     {
      "id": "w3",
      "text": "не",
-     "start": 0.87,
-     "end": 0.97
+     "start": 1.64,
+     "end": 1.82
     },
     {
      "id": "w4",
      "text": "иди",
-     "start": 0.97,
-     "end": 1.31
+     "start": 1.8,
+     "end": 2.06
     },
     {
      "id": "w5",
      "text": "в",
-     "start": 1.31,
-     "end": 1.39
+     "start": 2.04,
+     "end": 2.18
     },
     {
      "id": "w6",
      "text": "темноту.",
-     "start": 1.39,
-     "end": 2.07
+     "start": 2.16,
+     "end": 2.58
     },
     {
      "id": "w7",
      "text": "Если",
-     "start": 2.45,
-     "end": 2.64
+     "start": 2.6,
+     "end": 2.9
     },
     {
      "id": "w8",
      "text": "только",
-     "start": 2.66,
-     "end": 2.91
+     "start": 2.84,
+     "end": 3.22
     },
     {
      "id": "w9",
      "text": "темнота",
-     "start": 2.96,
-     "end": 3.26
+     "start": 3.2,
+     "end": 3.62
     },
     {
      "id": "w10",
      "text": "и",
-     "start": 3.36,
-     "end": 3.56
+     "start": 3.64,
+     "end": 3.78
     },
     {
      "id": "w11",
      "text": "так",
-     "start": 3.56,
-     "end": 3.63
+     "start": 3.76,
+     "end": 3.98
     },
     {
      "id": "w12",
      "text": "не",
-     "start": 3.7,
-     "end": 3.8
+     "start": 4.0,
+     "end": 4.18
     },
     {
      "id": "w13",
      "text": "идёт",
-     "start": 3.8,
-     "end": 4.04
+     "start": 4.16,
+     "end": 4.46
     },
     {
      "id": "w14",
      "text": "за",
-     "start": 4.04,
-     "end": 4.09
+     "start": 4.44,
+     "end": 4.62
     },
     {
      "id": "w15",
      "text": "тобой.",
-     "start": 4.17,
-     "end": 4.48
+     "start": 4.56,
+     "end": 4.9
     }
    ]
   },
   {
    "frame": 6,
    "path": "assets/voice/06.wav",
-   "duration_s": 4.266,
+   "duration_s": 4.842,
    "words": [
     {
      "id": "w0",
      "text": "Шестнадцатый",
-     "start": 0,
-     "end": 0.84
+     "start": 0.16,
+     "end": 0.86
     },
     {
      "id": "w1",
      "text": "километр.",
      "start": 0.84,
-     "end": 1.47
+     "end": 1.42
     },
     {
      "id": "w2",
      "text": "Деревья",
-     "start": 1.47,
-     "end": 1.85
+     "start": 1.84,
+     "end": 2.3
     },
     {
      "id": "w3",
      "text": "подступают",
-     "start": 1.85,
-     "end": 2.424
+     "start": 2.32,
+     "end": 2.9
     },
     {
      "id": "w4",
      "text": "вплотную.",
-     "start": 2.424,
-     "end": 2.94
+     "start": 2.88,
+     "end": 3.46
     },
     {
      "id": "w5",
      "text": "Фара",
-     "start": 2.94,
-     "end": 3.12
+     "start": 3.56,
+     "end": 3.86
     },
     {
      "id": "w6",
      "text": "начинает",
-     "start": 3.17,
-     "end": 3.61
+     "start": 3.88,
+     "end": 4.34
     },
     {
      "id": "w7",
      "text": "мигать.",
-     "start": 3.61,
-     "end": 4.03
+     "start": 4.36,
+     "end": 4.78
     }
    ]
   },
   {
    "frame": 7,
    "path": "assets/voice/07.wav",
-   "duration_s": 6.947,
+   "duration_s": 7.338,
    "words": [
     {
      "id": "w0",
      "text": "Двадцать",
-     "start": 0,
-     "end": 0.523
+     "start": 0.2,
+     "end": 0.74
     },
     {
      "id": "w1",
      "text": "девятый",
-     "start": 0.523,
-     "end": 0.981
+     "start": 0.72,
+     "end": 1.18
     },
     {
      "id": "w2",
      "text": "километр.",
-     "start": 0.981,
-     "end": 1.57
+     "start": 1.2,
+     "end": 1.78
     },
     {
      "id": "w3",
      "text": "Рядом",
-     "start": 1.57,
-     "end": 1.86
+     "start": 1.96,
+     "end": 2.26
     },
     {
      "id": "w4",
      "text": "с",
-     "start": 1.93,
-     "end": 1.98
+     "start": 2.24,
+     "end": 2.38
     },
     {
      "id": "w5",
      "text": "ними",
-     "start": 1.94,
-     "end": 2.1
+     "start": 2.4,
+     "end": 2.66
     },
     {
      "id": "w6",
      "text": "кто-то",
-     "start": 2.23,
-     "end": 2.6
+     "start": 2.64,
+     "end": 3.02
     },
     {
      "id": "w7",
      "text": "бежит.",
-     "start": 2.6,
-     "end": 3.14
+     "start": 3.04,
+     "end": 3.42
     },
     {
      "id": "w8",
      "text": "Его",
-     "start": 3.14,
-     "end": 3.29
+     "start": 3.52,
+     "end": 3.78
     },
     {
      "id": "w9",
      "text": "не",
-     "start": 3.29,
-     "end": 3.4
+     "start": 3.8,
+     "end": 3.98
     },
     {
      "id": "w10",
      "text": "видно.",
-     "start": 3.4,
-     "end": 3.83
+     "start": 3.96,
+     "end": 4.34
     },
     {
      "id": "w11",
      "text": "Но",
-     "start": 3.83,
-     "end": 4.002
+     "start": 4.44,
+     "end": 4.62
     },
     {
      "id": "w12",
      "text": "снег",
-     "start": 4.002,
-     "end": 4.345
+     "start": 4.6,
+     "end": 4.94
     },
     {
      "id": "w13",
      "text": "у",
-     "start": 4.345,
-     "end": 4.431
+     "start": 4.92,
+     "end": 5.06
     },
     {
      "id": "w14",
      "text": "тропы",
-     "start": 4.431,
-     "end": 4.86
+     "start": 5.04,
+     "end": 5.42
     },
     {
      "id": "w15",
      "text": "проминается.",
-     "start": 4.86,
-     "end": 5.44
+     "start": 5.4,
+     "end": 6.1
     },
     {
      "id": "w16",
      "text": "Шаг.",
-     "start": 5.44,
-     "end": 5.69
+     "start": 6.16,
+     "end": 6.42
     },
     {
      "id": "w17",
      "text": "Шаг.",
-     "start": 5.69,
-     "end": 5.94
+     "start": 6.48,
+     "end": 6.74
     },
     {
      "id": "w18",
      "text": "Шаг.",
-     "start": 5.94,
-     "end": 6.19
+     "start": 6.84,
+     "end": 7.1
     }
    ]
   },
   {
    "frame": 8,
    "path": "assets/voice/08.wav",
-   "duration_s": 2.487,
+   "duration_s": 3.327,
    "words": [
     {
      "id": "w0",
      "text": "Тридцать",
-     "start": 0.05,
-     "end": 0.47
+     "start": 0.08,
+     "end": 0.66
     },
     {
      "id": "w1",
      "text": "четвёртый",
-     "start": 0.47,
-     "end": 1.057
+     "start": 0.68,
+     "end": 1.26
     },
     {
      "id": "w2",
      "text": "километр.",
-     "start": 1.057,
-     "end": 1.643
+     "start": 1.28,
+     "end": 1.86
     },
     {
      "id": "w3",
      "text": "Фара",
-     "start": 1.643,
-     "end": 1.904
+     "start": 2.08,
+     "end": 2.46
     },
     {
      "id": "w4",
      "text": "гаснет.",
-     "start": 1.904,
-     "end": 2.36
+     "start": 2.68,
+     "end": 3.18
     }
    ]
   },
   {
    "frame": 9,
    "path": "assets/voice/09.wav",
-   "duration_s": 5.755,
+   "duration_s": 7.017,
    "words": [
     {
      "id": "w0",
      "text": "Полная",
-     "start": 0.03,
-     "end": 0.49
+     "start": 0.12,
+     "end": 0.58
     },
     {
      "id": "w1",
      "text": "темнота.",
-     "start": 0.49,
-     "end": 1.22
+     "start": 0.6,
+     "end": 1.06
     },
     {
      "id": "w2",
      "text": "Коул",
-     "start": 1.22,
-     "end": 1.478
+     "start": 1.56,
+     "end": 2.02
     },
     {
      "id": "w3",
      "text": "нащупывает",
-     "start": 1.478,
-     "end": 2.122
+     "start": 2.04,
+     "end": 2.7
     },
     {
      "id": "w4",
      "text": "фальшфейер.",
-     "start": 2.122,
-     "end": 2.83
+     "start": 2.7,
+     "end": 3.64
     },
     {
      "id": "w5",
      "text": "Перчатки",
-     "start": 2.83,
-     "end": 3.24
+     "start": 3.64,
+     "end": 4.18
     },
     {
      "id": "w6",
      "text": "слишком",
-     "start": 3.24,
-     "end": 3.64
+     "start": 4.2,
+     "end": 4.66
     },
     {
      "id": "w7",
      "text": "толстые.",
-     "start": 3.67,
-     "end": 4.64
+     "start": 4.64,
+     "end": 5.14
     },
     {
      "id": "w8",
      "text": "Рут",
-     "start": 4.64,
-     "end": 4.88
+     "start": 5.36,
+     "end": 5.7
     },
     {
      "id": "w9",
      "text": "кричит",
-     "start": 4.88,
-     "end": 5.21
+     "start": 5.72,
+     "end": 6.14
     },
     {
      "id": "w10",
      "text": "его",
-     "start": 5.24,
-     "end": 5.4
+     "start": 6.16,
+     "end": 6.38
     },
     {
      "id": "w11",
      "text": "имя.",
-     "start": 5.4,
-     "end": 5.64
+     "start": 6.4,
+     "end": 6.66
     }
    ]
   },
   {
    "frame": 10,
    "path": "assets/voice/10.wav",
-   "duration_s": 4.489,
+   "duration_s": 5.141,
    "words": [
     {
      "id": "w0",
      "text": "А",
-     "start": 0.03,
-     "end": 0.08
+     "start": 0.04,
+     "end": 0.18
     },
     {
      "id": "w1",
      "text": "потом",
-     "start": 0.14,
-     "end": 0.53
+     "start": 0.16,
+     "end": 0.5
     },
     {
      "id": "w2",
      "text": "сани",
-     "start": 0.53,
-     "end": 0.89
+     "start": 0.52,
+     "end": 0.9
     },
     {
      "id": "w3",
      "text": "пустеют.",
-     "start": 0.89,
-     "end": 1.56
+     "start": 0.92,
+     "end": 1.5
     },
     {
      "id": "w4",
      "text": "Бэр",
-     "start": 1.56,
-     "end": 1.817
+     "start": 1.5,
+     "end": 1.835
     },
     {
      "id": "w5",
      "text": "спрыгнул.",
-     "start": 1.817,
-     "end": 2.59
+     "start": 1.835,
+     "end": 2.84
     },
     {
      "id": "w6",
      "text": "Его",
-     "start": 2.59,
-     "end": 2.89
+     "start": 2.84,
+     "end": 3.1
     },
     {
      "id": "w7",
      "text": "нет.",
-     "start": 2.89,
-     "end": 3.56
+     "start": 3.12,
+     "end": 3.42
     },
     {
      "id": "w8",
      "text": "Он",
-     "start": 3.59,
-     "end": 3.64
+     "start": 3.76,
+     "end": 3.94
     },
     {
      "id": "w9",
      "text": "ушёл",
-     "start": 3.7,
-     "end": 3.89
+     "start": 3.96,
+     "end": 4.26
     },
     {
      "id": "w10",
      "text": "в",
-     "start": 3.89,
-     "end": 3.94
+     "start": 4.28,
+     "end": 4.42
     },
     {
      "id": "w11",
      "text": "темноту.",
-     "start": 3.94,
-     "end": 4.38
+     "start": 4.4,
+     "end": 4.86
     }
    ]
   }

@@ -3,717 +3,1111 @@
  "bgm_pending": false,
  "voices": [
   {
+   "frame": 1,
+   "path": "assets/voice/01.wav",
+   "duration_s": 3.839,
+   "words": [
+    {
+     "id": "w0",
+     "text": "When",
+     "start": 0,
+     "end": 0.26
+    },
+    {
+     "id": "w1",
+     "text": "the",
+     "start": 0.2,
+     "end": 0.34
+    },
+    {
+     "id": "w2",
+     "text": "candle",
+     "start": 0.28,
+     "end": 0.58
+    },
+    {
+     "id": "w3",
+     "text": "dies,",
+     "start": 0.6,
+     "end": 1.06
+    },
+    {
+     "id": "w4",
+     "text": "the",
+     "start": 1.0,
+     "end": 1.14
+    },
+    {
+     "id": "w5",
+     "text": "room",
+     "start": 1.16,
+     "end": 1.38
+    },
+    {
+     "id": "w6",
+     "text": "gets",
+     "start": 1.4,
+     "end": 1.62
+    },
+    {
+     "id": "w7",
+     "text": "colder.",
+     "start": 1.64,
+     "end": 2.1
+    },
+    {
+     "id": "w8",
+     "text": "And",
+     "start": 2.04,
+     "end": 2.18
+    },
+    {
+     "id": "w9",
+     "text": "the",
+     "start": 2.2,
+     "end": 2.34
+    },
+    {
+     "id": "w10",
+     "text": "corner",
+     "start": 2.28,
+     "end": 2.58
+    },
+    {
+     "id": "w11",
+     "text": "of",
+     "start": 2.52,
+     "end": 2.66
+    },
+    {
+     "id": "w12",
+     "text": "the",
+     "start": 2.6,
+     "end": 2.74
+    },
+    {
+     "id": "w13",
+     "text": "cabin",
+     "start": 2.68,
+     "end": 3.06
+    },
+    {
+     "id": "w14",
+     "text": "gets",
+     "start": 3.08,
+     "end": 3.3
+    },
+    {
+     "id": "w15",
+     "text": "closer.",
+     "start": 3.24,
+     "end": 3.7
+    }
+   ]
+  },
+  {
+   "frame": 2,
+   "path": "assets/voice/02.wav",
+   "duration_s": 3.967,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Cole",
+     "start": 0,
+     "end": 0.34
+    },
+    {
+     "id": "w1",
+     "text": "doesn't",
+     "start": 0.36,
+     "end": 0.66
+    },
+    {
+     "id": "w2",
+     "text": "think.",
+     "start": 0.6,
+     "end": 0.9
+    },
+    {
+     "id": "w3",
+     "text": "He",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "id": "w4",
+     "text": "rips",
+     "start": 1.08,
+     "end": 1.38
+    },
+    {
+     "id": "w5",
+     "text": "down",
+     "start": 1.32,
+     "end": 1.46
+    },
+    {
+     "id": "w6",
+     "text": "the",
+     "start": 1.48,
+     "end": 1.62
+    },
+    {
+     "id": "w7",
+     "text": "curtains,",
+     "start": 1.56,
+     "end": 2.1
+    },
+    {
+     "id": "w8",
+     "text": "soaks",
+     "start": 2.04,
+     "end": 2.42
+    },
+    {
+     "id": "w9",
+     "text": "them",
+     "start": 2.36,
+     "end": 2.5
+    },
+    {
+     "id": "w10",
+     "text": "in",
+     "start": 2.44,
+     "end": 2.58
+    },
+    {
+     "id": "w11",
+     "text": "lamp",
+     "start": 2.6,
+     "end": 2.82
+    },
+    {
+     "id": "w12",
+     "text": "oil,",
+     "start": 2.84,
+     "end": 3.22
+    },
+    {
+     "id": "w13",
+     "text": "and",
+     "start": 3.16,
+     "end": 3.3
+    },
+    {
+     "id": "w14",
+     "text": "lights",
+     "start": 3.24,
+     "end": 3.62
+    },
+    {
+     "id": "w15",
+     "text": "them.",
+     "start": 3.56,
+     "end": 3.86
+    }
+   ]
+  },
+  {
+   "frame": 3,
+   "path": "assets/voice/03.wav",
+   "duration_s": 5.141,
+   "words": [
+    {
+     "id": "w0",
+     "text": "The",
+     "start": 0.12,
+     "end": 0.26
+    },
+    {
+     "id": "w1",
+     "text": "flames",
+     "start": 0.28,
+     "end": 0.66
+    },
+    {
+     "id": "w2",
+     "text": "roar.",
+     "start": 0.68,
+     "end": 1.22
+    },
+    {
+     "id": "w3",
+     "text": "The",
+     "start": 1.24,
+     "end": 1.38
+    },
+    {
+     "id": "w4",
+     "text": "dark",
+     "start": 1.4,
+     "end": 1.7
+    },
+    {
+     "id": "w5",
+     "text": "in",
+     "start": 1.8,
+     "end": 1.94
+    },
+    {
+     "id": "w6",
+     "text": "the",
+     "start": 1.88,
+     "end": 2.02
+    },
+    {
+     "id": "w7",
+     "text": "corner",
+     "start": 1.96,
+     "end": 2.34
+    },
+    {
+     "id": "w8",
+     "text": "shrieks,",
+     "start": 2.28,
+     "end": 2.82
+    },
+    {
+     "id": "w9",
+     "text": "a",
+     "start": 2.84,
+     "end": 2.98
+    },
+    {
+     "id": "w10",
+     "text": "sound",
+     "start": 3.0,
+     "end": 3.22
+    },
+    {
+     "id": "w11",
+     "text": "like",
+     "start": 3.24,
+     "end": 3.38
+    },
+    {
+     "id": "w12",
+     "text": "ice",
+     "start": 3.48,
+     "end": 3.7
+    },
+    {
+     "id": "w13",
+     "text": "cracking",
+     "start": 3.8,
+     "end": 4.26
+    },
+    {
+     "id": "w14",
+     "text": "across",
+     "start": 4.28,
+     "end": 4.58
+    },
+    {
+     "id": "w15",
+     "text": "a",
+     "start": 4.52,
+     "end": 4.66
+    },
+    {
+     "id": "w16",
+     "text": "lake.",
+     "start": 4.6,
+     "end": 4.98
+    }
+   ]
+  },
+  {
+   "frame": 4,
+   "path": "assets/voice/04.wav",
+   "duration_s": 4.159,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Rule",
+     "start": 0,
+     "end": 0.34
+    },
+    {
+     "id": "w1",
+     "text": "three:",
+     "start": 0.36,
+     "end": 0.74
+    },
+    {
+     "id": "w2",
+     "text": "they",
+     "start": 0.68,
+     "end": 0.82
+    },
+    {
+     "id": "w3",
+     "text": "hate",
+     "start": 0.92,
+     "end": 1.14
+    },
+    {
+     "id": "w4",
+     "text": "fire",
+     "start": 1.16,
+     "end": 1.46
+    },
+    {
+     "id": "w5",
+     "text": "more",
+     "start": 1.48,
+     "end": 1.62
+    },
+    {
+     "id": "w6",
+     "text": "than",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "id": "w7",
+     "text": "anything.",
+     "start": 1.8,
+     "end": 2.34
+    },
+    {
+     "id": "w8",
+     "text": "Real",
+     "start": 2.44,
+     "end": 2.66
+    },
+    {
+     "id": "w9",
+     "text": "flame.",
+     "start": 2.76,
+     "end": 3.22
+    },
+    {
+     "id": "w10",
+     "text": "Not",
+     "start": 3.24,
+     "end": 3.38
+    },
+    {
+     "id": "w11",
+     "text": "batteries.",
+     "start": 3.4,
+     "end": 4.02
+    }
+   ]
+  },
+  {
    "frame": 5,
    "path": "assets/voice/05.wav",
-   "duration_s": 4.928,
+   "duration_s": 4.629,
    "words": [
     {
      "id": "w0",
      "text": "Ruth",
-     "start": 0.04,
-     "end": 0.18
+     "start": 0,
+     "end": 0.34
     },
     {
      "id": "w1",
      "text": "grabs",
-     "start": 0.34,
-     "end": 0.53
+     "start": 0.28,
+     "end": 0.58
     },
     {
      "id": "w2",
      "text": "her",
-     "start": 0.53,
-     "end": 0.67
+     "start": 0.6,
+     "end": 0.74
     },
     {
      "id": "w3",
-     "text": "coat,",
-     "start": 0.75,
-     "end": 0.96
+     "text": "coat.",
+     "start": 0.68,
+     "end": 0.98
     },
     {
      "id": "w4",
-     "text": "your",
-     "start": 1.1,
-     "end": 1.32
+     "text": "Your",
+     "start": 1.08,
+     "end": 1.3
     },
     {
      "id": "w5",
      "text": "cabin",
-     "start": 1.32,
-     "end": 1.58
+     "start": 1.24,
+     "end": 1.54
     },
     {
      "id": "w6",
      "text": "has",
-     "start": 1.62,
-     "end": 1.79
+     "start": 1.56,
+     "end": 1.7
     },
     {
      "id": "w7",
      "text": "a",
-     "start": 1.8,
-     "end": 1.86
+     "start": 1.64,
+     "end": 1.78
     },
     {
      "id": "w8",
-     "text": "generator.",
-     "start": 1.86,
-     "end": 2.44
+     "text": "generator?",
+     "start": 1.72,
+     "end": 2.34
     },
     {
      "id": "w9",
      "text": "Cole",
-     "start": 2.48,
-     "end": 2.8
+     "start": 2.36,
+     "end": 2.74
     },
     {
      "id": "w10",
-     "text": "nods,",
-     "start": 2.8,
-     "end": 3.33
+     "text": "nods.",
+     "start": 2.76,
+     "end": 3.22
     },
     {
      "id": "w11",
-     "text": "then",
-     "start": 3.33,
-     "end": 3.67
+     "text": "Then",
+     "start": 3.32,
+     "end": 3.54
     },
     {
      "id": "w12",
      "text": "we",
-     "start": 3.7,
-     "end": 3.87
+     "start": 3.56,
+     "end": 3.7
     },
     {
      "id": "w13",
-     "text": "go",
-     "start": 3.87,
+     "text": "go.",
+     "start": 3.64,
      "end": 4.02
     },
     {
      "id": "w14",
-     "text": "now.",
-     "start": 4.06,
-     "end": 4.59
+     "text": "Now.",
+     "start": 4.04,
+     "end": 4.34
     }
    ]
   },
   {
    "frame": 6,
    "path": "assets/voice/06.wav",
-   "duration_s": 5.824,
+   "duration_s": 5.674,
    "words": [
     {
      "id": "w0",
      "text": "Three",
-     "start": 0.08,
-     "end": 0.36
+     "start": 0.12,
+     "end": 0.26
     },
     {
      "id": "w1",
-     "text": "miles,",
+     "text": "miles.",
      "start": 0.36,
-     "end": 0.86
+     "end": 0.9
     },
     {
      "id": "w2",
-     "text": "one",
-     "start": 0.86,
-     "end": 1.07
+     "text": "One",
+     "start": 1.0,
+     "end": 1.22
     },
     {
      "id": "w3",
-     "text": "torch,",
-     "start": 1.07,
-     "end": 1.57
+     "text": "torch.",
+     "start": 1.24,
+     "end": 1.78
     },
     {
      "id": "w4",
-     "text": "four",
-     "start": 1.57,
-     "end": 1.86
+     "text": "Four",
+     "start": 1.8,
+     "end": 1.94
     },
     {
      "id": "w5",
-     "text": "flares,",
-     "start": 1.86,
-     "end": 2.41
+     "text": "flares.",
+     "start": 2.12,
+     "end": 2.66
     },
     {
      "id": "w6",
-     "text": "and",
-     "start": 2.41,
-     "end": 2.55
+     "text": "And",
+     "start": 2.68,
+     "end": 2.82
     },
     {
      "id": "w7",
      "text": "a",
-     "start": 2.55,
-     "end": 2.59
+     "start": 2.84,
+     "end": 2.98
     },
     {
      "id": "w8",
      "text": "husky",
-     "start": 2.59,
-     "end": 2.84
+     "start": 2.92,
+     "end": 3.38
     },
     {
      "id": "w9",
      "text": "running",
-     "start": 2.84,
-     "end": 3.11
+     "start": 3.4,
+     "end": 3.62
     },
     {
      "id": "w10",
      "text": "ahead,",
-     "start": 3.11,
-     "end": 3.65
+     "start": 3.64,
+     "end": 4.02
     },
     {
      "id": "w11",
      "text": "barking",
-     "start": 3.65,
-     "end": 3.96
+     "start": 3.96,
+     "end": 4.34
     },
     {
      "id": "w12",
      "text": "at",
-     "start": 3.96,
-     "end": 4.05
+     "start": 4.36,
+     "end": 4.5
     },
     {
      "id": "w13",
      "text": "every",
-     "start": 4.05,
-     "end": 4.27
+     "start": 4.44,
+     "end": 4.58
     },
     {
      "id": "w14",
      "text": "shadow",
-     "start": 4.27,
-     "end": 4.56
+     "start": 4.6,
+     "end": 4.9
     },
     {
      "id": "w15",
      "text": "that",
-     "start": 4.64,
-     "end": 4.91
+     "start": 4.92,
+     "end": 5.06
     },
     {
      "id": "w16",
      "text": "moves.",
-     "start": 4.91,
-     "end": 5.36
+     "start": 5.08,
+     "end": 5.54
     }
    ]
   },
   {
    "frame": 7,
    "path": "assets/voice/07.wav",
-   "duration_s": 7.296,
+   "duration_s": 6.143,
    "words": [
     {
      "id": "w0",
      "text": "Halfway",
-     "start": 0.08,
-     "end": 0.41
+     "start": 0,
+     "end": 0.34
     },
     {
      "id": "w1",
      "text": "home,",
-     "start": 0.41,
-     "end": 0.76
+     "start": 0.36,
+     "end": 0.66
     },
     {
      "id": "w2",
      "text": "Bear",
-     "start": 0.76,
-     "end": 0.96
+     "start": 0.6,
+     "end": 0.82
     },
     {
      "id": "w3",
      "text": "stops",
-     "start": 1.03,
-     "end": 1.23
+     "start": 0.92,
+     "end": 1.22
     },
     {
      "id": "w4",
-     "text": "dead,",
-     "start": 1.34,
-     "end": 1.63
+     "text": "dead.",
+     "start": 1.24,
+     "end": 1.54
     },
     {
      "id": "w5",
      "text": "Cole",
-     "start": 1.79,
-     "end": 1.99
+     "start": 1.56,
+     "end": 1.86
     },
     {
      "id": "w6",
      "text": "lifts",
-     "start": 1.99,
-     "end": 2.19
+     "start": 1.86,
+     "end": 2.12
     },
     {
      "id": "w7",
      "text": "the",
-     "start": 2.43,
-     "end": 2.56
+     "start": 2.12,
+     "end": 2.26
     },
     {
      "id": "w8",
-     "text": "torch,",
-     "start": 2.59,
-     "end": 3.08
+     "text": "torch.",
+     "start": 2.2,
+     "end": 2.66
     },
     {
      "id": "w9",
-     "text": "the",
-     "start": 3.11,
-     "end": 3.24
+     "text": "The",
+     "start": 2.68,
+     "end": 2.82
     },
     {
      "id": "w10",
      "text": "trail",
-     "start": 3.27,
-     "end": 3.56
+     "start": 2.84,
+     "end": 3.06
     },
     {
      "id": "w11",
      "text": "ahead",
-     "start": 3.56,
-     "end": 3.78
+     "start": 3.08,
+     "end": 3.38
     },
     {
      "id": "w12",
      "text": "is",
-     "start": 3.91,
-     "end": 3.98
+     "start": 3.32,
+     "end": 3.46
     },
     {
      "id": "w13",
      "text": "pitch",
-     "start": 3.98,
-     "end": 4.28
+     "start": 3.48,
+     "end": 3.78
     },
     {
      "id": "w14",
-     "text": "black,",
-     "start": 4.28,
-     "end": 4.66
+     "text": "black.",
+     "start": 3.8,
+     "end": 4.18
     },
     {
      "id": "w15",
-     "text": "the",
-     "start": 4.74,
-     "end": 4.82
+     "text": "The",
+     "start": 4.2,
+     "end": 4.34
     },
     {
      "id": "w16",
      "text": "shadows",
-     "start": 4.9,
-     "end": 5.23
+     "start": 4.28,
+     "end": 4.66
     },
     {
      "id": "w17",
      "text": "are",
-     "start": 5.23,
-     "end": 5.4
+     "start": 4.6,
+     "end": 4.74
     },
     {
      "id": "w18",
      "text": "lying",
-     "start": 5.4,
-     "end": 5.62
+     "start": 4.76,
+     "end": 5.06
     },
     {
      "id": "w19",
      "text": "across",
-     "start": 5.69,
-     "end": 6.02
+     "start": 5.0,
+     "end": 5.3
     },
     {
      "id": "w20",
      "text": "it",
-     "start": 6.02,
-     "end": 6.13
+     "start": 5.24,
+     "end": 5.38
     },
     {
      "id": "w21",
      "text": "like",
-     "start": 6.13,
-     "end": 6.29
+     "start": 5.4,
+     "end": 5.54
     },
     {
      "id": "w22",
      "text": "a",
-     "start": 6.29,
-     "end": 6.5
+     "start": 5.56,
+     "end": 5.7
     },
     {
      "id": "w23",
      "text": "wall.",
-     "start": 6.5,
-     "end": 6.72
+     "start": 5.64,
+     "end": 5.94
     }
    ]
   },
   {
    "frame": 8,
    "path": "assets/voice/08.wav",
-   "duration_s": 4.8,
+   "duration_s": 3.754,
    "words": [
     {
      "id": "w0",
-     "text": "Coal",
-     "start": 0.09,
-     "end": 0.26
+     "text": "Cole",
+     "start": 0,
+     "end": 0.34
     },
     {
      "id": "w1",
      "text": "fires",
-     "start": 0.26,
-     "end": 0.58
+     "start": 0.36,
+     "end": 0.66
     },
     {
      "id": "w2",
      "text": "a",
-     "start": 0.58,
-     "end": 0.64
+     "start": 0.6,
+     "end": 0.74
     },
     {
      "id": "w3",
      "text": "flare",
-     "start": 0.64,
-     "end": 0.96
+     "start": 0.68,
+     "end": 0.98
     },
     {
      "id": "w4",
      "text": "straight",
-     "start": 0.96,
-     "end": 1.44
+     "start": 1.0,
+     "end": 1.3
     },
     {
      "id": "w5",
      "text": "into",
-     "start": 1.48,
-     "end": 1.68
+     "start": 1.24,
+     "end": 1.38
     },
     {
      "id": "w6",
-     "text": "it,",
-     "start": 1.9,
-     "end": 2.02
+     "text": "it.",
+     "start": 1.4,
+     "end": 1.62
     },
     {
      "id": "w7",
-     "text": "the",
-     "start": 2.02,
-     "end": 2.2
+     "text": "The",
+     "start": 1.64,
+     "end": 1.78
     },
     {
      "id": "w8",
      "text": "wall",
-     "start": 2.2,
-     "end": 2.34
+     "start": 1.8,
+     "end": 2.02
     },
     {
      "id": "w9",
      "text": "splits",
-     "start": 2.44,
-     "end": 2.8
+     "start": 2.04,
+     "end": 2.42
     },
     {
      "id": "w10",
-     "text": "open,",
-     "start": 2.89,
-     "end": 3.13
+     "text": "open.",
+     "start": 2.36,
+     "end": 2.66
     },
     {
      "id": "w11",
-     "text": "they",
-     "start": 3.24,
-     "end": 3.38
+     "text": "They",
+     "start": 2.68,
+     "end": 2.82
     },
     {
      "id": "w12",
      "text": "run",
-     "start": 3.38,
-     "end": 3.51
+     "start": 2.84,
+     "end": 2.98
     },
     {
      "id": "w13",
      "text": "through",
-     "start": 3.51,
-     "end": 3.82
+     "start": 3.0,
+     "end": 3.14
     },
     {
      "id": "w14",
      "text": "the",
-     "start": 3.83,
-     "end": 3.96
+     "start": 3.16,
+     "end": 3.3
     },
     {
      "id": "w15",
      "text": "gap.",
-     "start": 3.96,
-     "end": 4.23
+     "start": 3.24,
+     "end": 3.62
     }
    ]
   },
   {
    "frame": 9,
    "path": "assets/voice/09.wav",
-   "duration_s": 5.461,
+   "duration_s": 4.757,
    "words": [
     {
      "id": "w0",
      "text": "Back",
-     "start": 0.04,
-     "end": 0.21
+     "start": 0,
+     "end": 0.18
     },
     {
      "id": "w1",
      "text": "at",
-     "start": 0.21,
-     "end": 0.31
+     "start": 0.2,
+     "end": 0.34
     },
     {
      "id": "w2",
      "text": "the",
-     "start": 0.31,
-     "end": 0.46
+     "start": 0.28,
+     "end": 0.42
     },
     {
      "id": "w3",
      "text": "cabin,",
-     "start": 0.46,
+     "start": 0.36,
      "end": 0.74
     },
     {
      "id": "w4",
-     "text": "coal",
-     "start": 0.86,
-     "end": 1.07
+     "text": "Cole",
+     "start": 0.68,
+     "end": 1.06
     },
     {
      "id": "w5",
      "text": "yanks",
-     "start": 1.07,
-     "end": 1.29
+     "start": 1.06,
+     "end": 1.32
     },
     {
      "id": "w6",
      "text": "the",
-     "start": 1.33,
-     "end": 1.51
+     "start": 1.32,
+     "end": 1.46
     },
     {
      "id": "w7",
      "text": "generator",
-     "start": 1.51,
-     "end": 2.02
+     "start": 1.4,
+     "end": 1.86
     },
     {
      "id": "w8",
      "text": "cord.",
-     "start": 2.02,
-     "end": 2.28
+     "start": 1.8,
+     "end": 2.26
     },
     {
      "id": "w9",
      "text": "It",
-     "start": 2.32,
-     "end": 2.41
+     "start": 2.28,
+     "end": 2.42
     },
     {
      "id": "w10",
-     "text": "coughs,",
-     "start": 2.41,
-     "end": 2.94
+     "text": "coughs.",
+     "start": 2.44,
+     "end": 2.9
     },
     {
      "id": "w11",
-     "text": "then",
-     "start": 2.94,
-     "end": 3.21
+     "text": "Then",
+     "start": 2.92,
+     "end": 3.06
     },
     {
      "id": "w12",
-     "text": "roars,",
-     "start": 3.21,
-     "end": 3.65
+     "text": "roars.",
+     "start": 3.08,
+     "end": 3.54
     },
     {
      "id": "w13",
-     "text": "floodlights",
-     "start": 3.72,
-     "end": 4.42
+     "text": "Floodlights",
+     "start": 3.64,
+     "end": 4.18
     },
     {
      "id": "w14",
      "text": "snap",
-     "start": 4.42,
-     "end": 4.6
+     "start": 4.12,
+     "end": 4.42
     },
     {
      "id": "w15",
      "text": "on.",
-     "start": 4.7,
-     "end": 5.1
+     "start": 4.36,
+     "end": 4.66
     }
    ]
   },
   {
    "frame": 10,
    "path": "assets/voice/10.wav",
-   "duration_s": 5.675,
+   "duration_s": 5.226,
    "words": [
     {
      "id": "w0",
      "text": "For",
-     "start": 0.09,
-     "end": 0.14
+     "start": 0,
+     "end": 0.1
     },
     {
      "id": "w1",
      "text": "the",
-     "start": 0.14,
-     "end": 0.19
+     "start": 0.2,
+     "end": 0.34
     },
     {
      "id": "w2",
      "text": "first",
      "start": 0.28,
-     "end": 0.51
+     "end": 0.42
     },
     {
      "id": "w3",
      "text": "time",
-     "start": 0.51,
-     "end": 0.7
+     "start": 0.44,
+     "end": 0.58
     },
     {
      "id": "w4",
      "text": "in",
-     "start": 0.7,
-     "end": 0.79
+     "start": 0.6,
+     "end": 0.74
     },
     {
      "id": "w5",
      "text": "days,",
-     "start": 0.79,
-     "end": 1
+     "start": 0.76,
+     "end": 1.14
     },
     {
      "id": "w6",
      "text": "Ruth",
-     "start": 1.1,
-     "end": 1.36
+     "start": 1.16,
+     "end": 1.54
     },
     {
      "id": "w7",
-     "text": "laughs,",
-     "start": 1.36,
-     "end": 1.8
+     "text": "laughs.",
+     "start": 1.48,
+     "end": 2.02
     },
     {
      "id": "w8",
-     "text": "then",
-     "start": 1.83,
-     "end": 1.97
+     "text": "Then",
+     "start": 2.04,
+     "end": 2.26
     },
     {
      "id": "w9",
      "text": "Cole",
-     "start": 2.02,
-     "end": 2.28
+     "start": 2.28,
+     "end": 2.58
     },
     {
      "id": "w10",
      "text": "smells",
-     "start": 2.28,
-     "end": 2.81
+     "start": 2.6,
+     "end": 2.98
     },
     {
      "id": "w11",
-     "text": "it,",
-     "start": 2.81,
-     "end": 3.06
+     "text": "it.",
+     "start": 2.92,
+     "end": 3.14
     },
     {
      "id": "w12",
-     "text": "gasoline,",
-     "start": 3.13,
-     "end": 3.74
+     "text": "Gasoline.",
+     "start": 3.16,
+     "end": 3.86
     },
     {
      "id": "w13",
-     "text": "the",
-     "start": 3.84,
-     "end": 3.87
+     "text": "The",
+     "start": 3.88,
+     "end": 4.02
     },
     {
      "id": "w14",
      "text": "fuel",
-     "start": 4,
-     "end": 4.2
+     "start": 3.96,
+     "end": 4.26
     },
     {
      "id": "w15",
      "text": "line",
-     "start": 4.2,
-     "end": 4.43
+     "start": 4.28,
+     "end": 4.5
     },
     {
      "id": "w16",
      "text": "is",
-     "start": 4.43,
-     "end": 4.72
+     "start": 4.52,
+     "end": 4.66
     },
     {
      "id": "w17",
      "text": "leaking.",
-     "start": 4.72,
-     "end": 5
+     "start": 4.6,
+     "end": 5.06
     }
    ]
   },
   {
    "frame": 11,
    "path": "assets/voice/11.wav",
-   "duration_s": 2.24,
+   "duration_s": 1.791,
    "words": [
     {
      "id": "w0",
      "text": "The",
-     "start": 0.09,
-     "end": 0.28
+     "start": 0,
+     "end": 0.1
     },
     {
      "id": "w1",
      "text": "gauge",
-     "start": 0.28,
-     "end": 0.75
+     "start": 0.12,
+     "end": 0.5
     },
     {
      "id": "w2",
      "text": "reads",
-     "start": 0.75,
-     "end": 1.21
+     "start": 0.52,
+     "end": 0.74
     },
     {
      "id": "w3",
      "text": "six",
-     "start": 1.22,
-     "end": 1.5
+     "start": 0.84,
+     "end": 1.06
     },
     {
      "id": "w4",
      "text": "hours.",
-     "start": 1.5,
-     "end": 2
+     "start": 1.08,
+     "end": 1.54
     }
    ]
   }
