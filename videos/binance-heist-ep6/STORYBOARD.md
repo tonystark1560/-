@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 6.338s
+- duration: 6.039s
 - transition_in: cut
 - status: animated
 - voiceover: "The hacker starts moving the loot to other blockchains, fast! Ethereum! Polygon! Avalanche! Go, go, go!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 6.551s
+- duration: 5.953s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And then Binance does something nobody saw coming. It asks its validators… to stop the blockchain! The whole thing! Off!"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 4.653s
+- duration: 6.743s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And BNB Chain just… halts! No blocks! No transactions! Frozen! Like somebody tripped over the power cord!"
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 6.530s
+- duration: 5.612s
 - transition_in: crossfade
 - status: animated
 - voiceover: "About four hundred and thirty million dollars, trapped in the hacker's wallet! You can look… but you can't touch!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 3.735s
+- duration: 4.119s
 - transition_in: crossfade
 - status: animated
 - voiceover: "But around a hundred million still escaped! So, enough for lunch!"
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 4.311s
+- duration: 5.783s
 - transition_in: crossfade
 - status: animated
 - voiceover: "About a week later, a hard fork patches the hole. The bridge is fixed, and now it checks proofs with both eyes open!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 5.079s
+- duration: 5.633s
 - transition_in: crossfade
 - status: animated
 - voiceover: "But people had a question. Hold on! If one company can switch off a blockchain… how decentralized is it, really?"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 4.418s
+- duration: 6.167s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Two heists! In the first one, they almost rewrote history. In the second, somebody printed half a billion dollars… out of nothing!"
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 8.877s
+- duration: 7.063s
 - transition_in: crossfade
 - status: animated
 - voiceover: "2019: the rollback got cancelled. 2022: the whole chain got switched off. Which one would you pick? Tell me in the comments, and follow: it only gets crazier!"
