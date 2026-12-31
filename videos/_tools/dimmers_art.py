@@ -20,7 +20,7 @@ SHOTS = {
     [("tiny log cabin in vast snowy mountains of Alaska, sun setting behind peaks, purple and orange sky", 0, "snow day")],
     [(f"{COLE} sitting by a glowing wood stove in a log cabin, {BEAR} lying at his feet", 0, "ember")],
     [("old radio with glowing green dial on a wooden table, oil lantern, dark log cabin interior", 0, "dust")],
-    [(f"growling {BEAR} with closed mouth, lowered head, ears pinned back, angry staring eyes, hackles up, black frosted window behind, dark log cabin, dim orange light", 0, "dust")],
+    [(f"{BEAR} seen from behind, sitting stiff in front of a black frosted window, staring out into the night, ears up, dark log cabin, faint firelight", 0, "dust")],
     [(f"back view of {COLE} with glowing lantern on a cabin porch, empty snow field, black forest", 0, "snow")],
     [("extreme close up of an old oil lantern in a gloved hand, flame bending sideways, black background", 0, "snow")],
     [(f"{DIM}, standing in a row at the edge of orange firelight on snow, black pine forest", 0, "snow")],
@@ -56,7 +56,7 @@ SHOTS = {
     [("log cabin in snow lit by bright white floodlights, generator, black forest behind", 0, "snow")],
     [(f"close up of {RUTH} laughing with relief, white light, snowy yard", 0, "snow"),
      ("old yellow generator in snow leaking gasoline, dark drops, close up", "gasoline", "snow")],
-    [("old brass pressure gauge with a blank dial, red needle at the far left, red glow, dark background, close up", 0, "dust")]],
+    [("old red metal fuel canister on snow, last drop of fuel falling from the spout, weak lantern light, close up", 0, "snow")]],
 4: [
     [("log cabin covered in deep snow, lit by white floodlights, snowy clearing, endless black snowy pine forest around, winter, high angle view", 0, "snow")],
     [(f"{COLE} leaning to an old radio with green dial, listening, lantern light, dark cabin", 0, "dust")],
@@ -85,7 +85,7 @@ SHOTS = {
 6: [
     [(f"{COLE} running over snow field toward one distant bright light, back view, dark sky", 0, "snow")],
     [("snowy airstrip hangar with floodlights, group of frightened people in winter coats", 0, "snow")],
-    [(f"airplane hangar with bright light inside on a snowy field, crowd of {DIM} around it in the dark", 0, "snow")],
+    [(f"{DIM}, hundreds of them, standing in the dark on a snowy field around one small barn with glowing windows, seen from above", 0, "snow")],
     [(f"close up of {COLE} thinking, red flare in hand, hangar light", 0, "dust")],
     [(f"{RUTH} pouring fuel on a snowmobile on snowy runway", 0, "snow"),
      (f"{COLE} holding a burning red flare over his head, snowy runway, red light", "lights", "ember")],

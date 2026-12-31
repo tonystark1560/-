@@ -105,6 +105,7 @@ def garbled(n, tw):
     """words of the line that were not heard as written; near misses of the recogniser are let through"""
     a = [w for w in map(norm, said[n].split()) if w]
     b = [w for w in map(norm, (" ".join(w["text"] for w in tw) if RU else spell(" ".join(w["text"] for w in tw))).split()) if w]
+    a, b = ([re.sub("^б[эе]р+$", "бэр", w) for w in x] for x in (a, b))  # the dog's name, spelled the recogniser's way
     if difflib.SequenceMatcher(None, "".join(a), "".join(b), autojunk=False).ratio() > .995:
         return []
     bad = []
