@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 7.233s
+- duration: 8.300s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Всем ключам для ботов новое правило: торговать можно, выводить нельзя! Роботы… руки прочь от кассы!"

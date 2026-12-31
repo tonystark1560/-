@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Beat01
 
 - scene: see .hyperframes/gen.py
-- duration: 4.388s
+- duration: 5.740s
 - transition_in: cut
 - status: animated
 - voiceover: "Если фонарь мигает, когда нет ветра… шагни в свет. И не смотри в темноту."
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Beat02
 
 - scene: see .hyperframes/gen.py
-- duration: 7.424s
+- duration: 8.577s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Хребет Брукса, Аляска. Восемнадцатое ноября. Солнце садится в тринадцать сорок две. И не встанет шестьдесят четыре дня."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Beat03
 
 - scene: see .hyperframes/gen.py
-- duration: 5.642s
+- duration: 7.383s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Коул пережил здесь одиннадцать полярных ночей. Только он, печка и Бэр, хаски, который не боится ничего."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Beat04
 
 - scene: see .hyperframes/gen.py
-- duration: 8.864s
+- duration: 10.327s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Сегодня трещит рация. Кеттл-Крик, в шестидесяти пяти километрах к югу, сообщает: отключение света. Потом ещё один город. Потом рация замолкает."
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Beat05
 
 - scene: see .hyperframes/gen.py
-- duration: 7.482s
+- duration: 7.980s
 - transition_in: crossfade
 - status: animated
 - voiceover: "В двадцать один четырнадцать Бэр перестаёт есть. Он смотрит в окно. И рычит. Коул никогда не слышал от него такого звука."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Beat06
 
 - scene: see .hyperframes/gen.py
-- duration: 5.381s
+- duration: 7.078s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Коул выходит с фонарём на крыльцо. Снег пустой. Ветра нет. Ничего не двигается."
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Beat07
 
 - scene: see .hyperframes/gen.py
-- duration: 5.880s
+- duration: 6.807s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И тут фонарь мигает. Раз. Другой. Пламя тянется в темноту, будто что-то снаружи его вдыхает."
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Beat08
 
 - scene: see .hyperframes/gen.py
-- duration: 5.273s
+- duration: 6.359s
 - transition_in: crossfade
 - status: animated
 - voiceover: "На самом краю света тени неправильные. Слишком густые. И они наклоняются ближе."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Beat09
 
 - scene: see .hyperframes/gen.py
-- duration: 4.972s
+- duration: 5.783s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Бэр лает один раз. Коул стреляет фальшфейером в снег. Двор заливает красным."
@@ -90,7 +90,7 @@ music: none
 ## Frame 10 — Beat10
 
 - scene: see .hyperframes/gen.py
-- duration: 4.078s
+- duration: 6.060s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Тени отдёргиваются. Резко. Как рука от горячей печки."
@@ -99,7 +99,7 @@ music: none
 ## Frame 11 — Beat11
 
 - scene: see .hyperframes/gen.py
-- duration: 7.703s
+- duration: 9.345s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Утром, в темноте, Коул находит следы. Длинные. Узкие. Они обходят хижину по кругу и обрываются ровно там, где кончался свет."
@@ -108,7 +108,7 @@ music: none
 ## Frame 12 — Beat12
 
 - scene: see .hyperframes/gen.py
-- duration: 4.377s
+- duration: 5.321s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Правило первое: они не могут войти в свет. Часть вторая: считай спички."
