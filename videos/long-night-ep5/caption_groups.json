@@ -1,1820 +1,1847 @@
 {
-  "total_duration_s": 58.241,
+  "total_duration_s": 57.615,
   "width": 1080,
   "height": 1920,
   "groups": [
     {
       "id": "caption-group-0",
       "frame": 1,
-      "start": 0.07,
-      "end": 0.41,
+      "start": 0,
+      "end": 0.36,
       "text": "You never",
       "words": [
         {
           "id": "caption-word-0-0",
           "text": "You",
-          "start": 0.07,
-          "end": 0.15
+          "start": 0,
+          "end": 0.1
         },
         {
           "id": "caption-word-0-1",
           "text": "never",
-          "start": 0.15,
-          "end": 0.41
+          "start": 0.2,
+          "end": 0.34
         }
       ]
     },
     {
       "id": "caption-group-1",
       "frame": 1,
-      "start": 0.41,
-      "end": 0.87,
+      "start": 0.36,
+      "end": 0.68,
       "text": "chase your",
       "words": [
         {
           "id": "caption-word-1-0",
           "text": "chase",
-          "start": 0.41,
-          "end": 0.66
+          "start": 0.36,
+          "end": 0.58
         },
         {
           "id": "caption-word-1-1",
           "text": "your",
-          "start": 0.71,
-          "end": 0.87
+          "start": 0.6,
+          "end": 0.74
         }
       ]
     },
     {
       "id": "caption-group-2",
       "frame": 1,
-      "start": 0.87,
-      "end": 1.22,
+      "start": 0.68,
+      "end": 1.08,
       "text": "dog into",
       "words": [
         {
           "id": "caption-word-2-0",
           "text": "dog",
-          "start": 0.87,
-          "end": 1.02
+          "start": 0.68,
+          "end": 0.9
         },
         {
           "id": "caption-word-2-1",
           "text": "into",
-          "start": 1.02,
-          "end": 1.17
+          "start": 0.92,
+          "end": 1.06
         }
       ]
     },
     {
       "id": "caption-group-3",
       "frame": 1,
-      "start": 1.22,
-      "end": 1.74,
+      "start": 1.08,
+      "end": 1.56,
       "text": "the dark.",
       "words": [
         {
           "id": "caption-word-3-0",
           "text": "the",
-          "start": 1.22,
-          "end": 1.35
+          "start": 1.08,
+          "end": 1.22
         },
         {
           "id": "caption-word-3-1",
           "text": "dark.",
-          "start": 1.39,
-          "end": 1.62
+          "start": 1.16,
+          "end": 1.54
         }
       ]
     },
     {
       "id": "caption-group-4",
       "frame": 1,
-      "start": 1.85,
-      "end": 2.95,
-      "text": "Everyone knows that.",
+      "start": 1.56,
+      "end": 2.12,
+      "text": "Everyone knows",
       "words": [
         {
           "id": "caption-word-4-0",
           "text": "Everyone",
-          "start": 1.85,
-          "end": 2.21
+          "start": 1.56,
+          "end": 1.94
         },
         {
           "id": "caption-word-4-1",
           "text": "knows",
-          "start": 2.21,
-          "end": 2.45
-        },
-        {
-          "id": "caption-word-4-2",
-          "text": "that.",
-          "start": 2.49,
-          "end": 2.88
+          "start": 1.88,
+          "end": 2.1
         }
       ]
     },
     {
       "id": "caption-group-5",
       "frame": 1,
-      "start": 2.95,
-      "end": 3.44,
-      "text": "Cole does",
+      "start": 2.12,
+      "end": 2.52,
+      "text": "that.",
       "words": [
         {
           "id": "caption-word-5-0",
-          "text": "Cole",
-          "start": 2.95,
-          "end": 3.16
-        },
-        {
-          "id": "caption-word-5-1",
-          "text": "does",
-          "start": 3.16,
-          "end": 3.44
+          "text": "that.",
+          "start": 2.12,
+          "end": 2.42
         }
       ]
     },
     {
       "id": "caption-group-6",
       "frame": 1,
-      "start": 3.44,
-      "end": 4.33,
-      "text": "it anyway.",
+      "start": 2.52,
+      "end": 3.08,
+      "text": "Cole does",
       "words": [
         {
           "id": "caption-word-6-0",
-          "text": "it",
-          "start": 3.44,
-          "end": 3.55
+          "text": "Cole",
+          "start": 2.52,
+          "end": 2.9
         },
         {
           "id": "caption-word-6-1",
-          "text": "anyway.",
-          "start": 3.59,
-          "end": 4.21
+          "text": "does",
+          "start": 2.92,
+          "end": 3.06
         }
       ]
     },
     {
       "id": "caption-group-7",
-      "frame": 2,
-      "start": 5.159,
-      "end": 5.519,
-      "text": "He lights",
+      "frame": 1,
+      "start": 3.08,
+      "end": 3.74,
+      "text": "it anyway.",
       "words": [
         {
           "id": "caption-word-7-0",
-          "text": "He",
-          "start": 5.159,
-          "end": 5.189
+          "text": "it",
+          "start": 3.08,
+          "end": 3.22
         },
         {
           "id": "caption-word-7-1",
-          "text": "lights",
-          "start": 5.189,
-          "end": 5.519
+          "text": "anyway.",
+          "start": 3.24,
+          "end": 3.62
         }
       ]
     },
     {
       "id": "caption-group-8",
       "frame": 2,
-      "start": 5.519,
-      "end": 5.949,
-      "text": "a flare,",
+      "start": 4.183,
+      "end": 4.623,
+      "text": "He lights",
       "words": [
         {
           "id": "caption-word-8-0",
-          "text": "a",
-          "start": 5.519,
-          "end": 5.529
+          "text": "He",
+          "start": 4.183,
+          "end": 4.283
         },
         {
           "id": "caption-word-8-1",
-          "text": "flare,",
-          "start": 5.649,
-          "end": 5.949
+          "text": "lights",
+          "start": 4.303,
+          "end": 4.603
         }
       ]
     },
     {
       "id": "caption-group-9",
       "frame": 2,
-      "start": 5.949,
-      "end": 6.599,
-      "text": "red light,",
+      "start": 4.623,
+      "end": 5.183,
+      "text": "a flare.",
       "words": [
         {
           "id": "caption-word-9-0",
-          "text": "red",
-          "start": 5.949,
-          "end": 6.099
+          "text": "a",
+          "start": 4.623,
+          "end": 4.763
         },
         {
           "id": "caption-word-9-1",
-          "text": "light,",
-          "start": 6.109,
-          "end": 6.539
+          "text": "flare.",
+          "start": 4.703,
+          "end": 5.163
         }
       ]
     },
     {
       "id": "caption-group-10",
       "frame": 2,
-      "start": 6.599,
-      "end": 7.059,
-      "text": "20 yards",
+      "start": 5.183,
+      "end": 5.903,
+      "text": "Red light.",
       "words": [
         {
           "id": "caption-word-10-0",
-          "text": "20",
-          "start": 6.599,
-          "end": 6.829
+          "text": "Red",
+          "start": 5.183,
+          "end": 5.403
         },
         {
           "id": "caption-word-10-1",
-          "text": "yards",
-          "start": 6.829,
-          "end": 7.019
+          "text": "light.",
+          "start": 5.423,
+          "end": 5.803
         }
       ]
     },
     {
       "id": "caption-group-11",
       "frame": 2,
-      "start": 7.059,
-      "end": 7.959,
-      "text": "of safety.",
+      "start": 5.903,
+      "end": 6.383,
+      "text": "Twenty yards",
       "words": [
         {
           "id": "caption-word-11-0",
-          "text": "of",
-          "start": 7.059,
-          "end": 7.179
+          "text": "Twenty",
+          "start": 5.903,
+          "end": 6.203
         },
         {
           "id": "caption-word-11-1",
-          "text": "safety.",
-          "start": 7.179,
-          "end": 7.879
+          "text": "yards",
+          "start": 6.143,
+          "end": 6.443
         }
       ]
     },
     {
       "id": "caption-group-12",
       "frame": 2,
-      "start": 7.959,
-      "end": 8.489,
-      "text": "Beyond it,",
+      "start": 6.383,
+      "end": 7.103,
+      "text": "of safety.",
       "words": [
         {
           "id": "caption-word-12-0",
-          "text": "Beyond",
-          "start": 7.959,
-          "end": 8.189
+          "text": "of",
+          "start": 6.383,
+          "end": 6.523
         },
         {
           "id": "caption-word-12-1",
-          "text": "it,",
-          "start": 8.249,
-          "end": 8.489
+          "text": "safety.",
+          "start": 6.543,
+          "end": 7.083
         }
       ]
     },
     {
       "id": "caption-group-13",
       "frame": 2,
-      "start": 8.489,
-      "end": 9.239,
-      "text": "nothing.",
+      "start": 7.103,
+      "end": 7.903,
+      "text": "Beyond it,",
       "words": [
         {
           "id": "caption-word-13-0",
-          "text": "nothing.",
-          "start": 8.489,
-          "end": 9.119
+          "text": "Beyond",
+          "start": 7.103,
+          "end": 7.563
+        },
+        {
+          "id": "caption-word-13-1",
+          "text": "it,",
+          "start": 7.503,
+          "end": 7.803
         }
       ]
     },
     {
       "id": "caption-group-14",
-      "frame": 3,
-      "start": 10.025,
-      "end": 10.375,
-      "text": "Then he",
+      "frame": 2,
+      "start": 7.903,
+      "end": 8.483,
+      "text": "nothing.",
       "words": [
         {
           "id": "caption-word-14-0",
-          "text": "Then",
-          "start": 10.025,
-          "end": 10.235
-        },
-        {
-          "id": "caption-word-14-1",
-          "text": "he",
-          "start": 10.235,
-          "end": 10.375
+          "text": "nothing.",
+          "start": 7.903,
+          "end": 8.363
         }
       ]
     },
     {
       "id": "caption-group-15",
       "frame": 3,
-      "start": 10.375,
-      "end": 10.875,
-      "text": "hears it",
+      "start": 8.984,
+      "end": 9.344,
+      "text": "Then he",
       "words": [
         {
           "id": "caption-word-15-0",
-          "text": "hears",
-          "start": 10.375,
-          "end": 10.725
+          "text": "Then",
+          "start": 8.984,
+          "end": 9.244
         },
         {
           "id": "caption-word-15-1",
-          "text": "it",
-          "start": 10.725,
-          "end": 10.875
+          "text": "he",
+          "start": 9.184,
+          "end": 9.324
         }
       ]
     },
     {
       "id": "caption-group-16",
       "frame": 3,
-      "start": 10.875,
-      "end": 11.145,
-      "text": "a bark",
+      "start": 9.344,
+      "end": 9.824,
+      "text": "hears it.",
       "words": [
         {
           "id": "caption-word-16-0",
-          "text": "a",
-          "start": 10.875,
-          "end": 10.945
+          "text": "hears",
+          "start": 9.344,
+          "end": 9.644
         },
         {
           "id": "caption-word-16-1",
-          "text": "bark",
-          "start": 10.945,
-          "end": 11.025
+          "text": "it.",
+          "start": 9.584,
+          "end": 9.724
         }
       ]
     },
     {
       "id": "caption-group-17",
       "frame": 3,
-      "start": 11.255,
-      "end": 11.735,
-      "text": "far away",
+      "start": 9.824,
+      "end": 10.404,
+      "text": "A bark.",
       "words": [
         {
           "id": "caption-word-17-0",
-          "text": "far",
-          "start": 11.255,
-          "end": 11.445
+          "text": "A",
+          "start": 9.824,
+          "end": 9.964
         },
         {
           "id": "caption-word-17-1",
-          "text": "away",
-          "start": 11.445,
-          "end": 11.735
+          "text": "bark.",
+          "start": 9.984,
+          "end": 10.284
         }
       ]
     },
     {
       "id": "caption-group-18",
       "frame": 3,
-      "start": 11.735,
-      "end": 12.085,
-      "text": "to the",
+      "start": 10.544,
+      "end": 11.124,
+      "text": "Far away.",
       "words": [
         {
           "id": "caption-word-18-0",
-          "text": "to",
-          "start": 11.735,
-          "end": 11.795
+          "text": "Far",
+          "start": 10.544,
+          "end": 10.764
         },
         {
           "id": "caption-word-18-1",
-          "text": "the",
-          "start": 11.895,
-          "end": 12.085
+          "text": "away.",
+          "start": 10.784,
+          "end": 11.004
         }
       ]
     },
     {
       "id": "caption-group-19",
       "frame": 3,
-      "start": 12.085,
-      "end": 12.585,
-      "text": "left off",
+      "start": 11.184,
+      "end": 11.424,
+      "text": "To the",
       "words": [
         {
           "id": "caption-word-19-0",
-          "text": "left",
-          "start": 12.085,
-          "end": 12.245
+          "text": "To",
+          "start": 11.184,
+          "end": 11.324
         },
         {
           "id": "caption-word-19-1",
-          "text": "off",
-          "start": 12.405,
-          "end": 12.585
+          "text": "the",
+          "start": 11.344,
+          "end": 11.484
         }
       ]
     },
     {
       "id": "caption-group-20",
       "frame": 3,
-      "start": 12.585,
-      "end": 13.345,
-      "text": "the trail.",
+      "start": 11.424,
+      "end": 11.764,
+      "text": "left.",
       "words": [
         {
           "id": "caption-word-20-0",
-          "text": "the",
-          "start": 12.585,
-          "end": 12.755
-        },
-        {
-          "id": "caption-word-20-1",
-          "text": "trail.",
-          "start": 12.795,
-          "end": 13.225
+          "text": "left.",
+          "start": 11.424,
+          "end": 11.644
         }
       ]
     },
     {
       "id": "caption-group-21",
-      "frame": 4,
-      "start": 14.318,
-      "end": 14.798,
-      "text": "Ruth grabs",
+      "frame": 3,
+      "start": 11.824,
+      "end": 12.644,
+      "text": "Off the trail.",
       "words": [
         {
           "id": "caption-word-21-0",
-          "text": "Ruth",
-          "start": 14.318,
-          "end": 14.458
+          "text": "Off",
+          "start": 11.824,
+          "end": 11.964
         },
         {
           "id": "caption-word-21-1",
-          "text": "grabs",
-          "start": 14.618,
-          "end": 14.798
+          "text": "the",
+          "start": 12.064,
+          "end": 12.204
+        },
+        {
+          "id": "caption-word-21-2",
+          "text": "trail.",
+          "start": 12.144,
+          "end": 12.524
         }
       ]
     },
     {
       "id": "caption-group-22",
       "frame": 4,
-      "start": 14.798,
-      "end": 15.248,
-      "text": "his arm,",
+      "start": 13.167,
+      "end": 13.767,
+      "text": "Ruth grabs",
       "words": [
         {
           "id": "caption-word-22-0",
-          "text": "his",
-          "start": 14.798,
-          "end": 14.968
+          "text": "Ruth",
+          "start": 13.167,
+          "end": 13.507
         },
         {
           "id": "caption-word-22-1",
-          "text": "arm,",
-          "start": 14.968,
-          "end": 15.248
+          "text": "grabs",
+          "start": 13.527,
+          "end": 13.827
         }
       ]
     },
     {
       "id": "caption-group-23",
       "frame": 4,
-      "start": 15.248,
-      "end": 15.758,
-      "text": "that's not",
+      "start": 13.767,
+      "end": 14.427,
+      "text": "his arm.",
       "words": [
         {
           "id": "caption-word-23-0",
-          "text": "that's",
-          "start": 15.248,
-          "end": 15.588
+          "text": "his",
+          "start": 13.767,
+          "end": 13.907
         },
         {
           "id": "caption-word-23-1",
-          "text": "not",
-          "start": 15.588,
-          "end": 15.758
+          "text": "arm.",
+          "start": 13.927,
+          "end": 14.307
         }
       ]
     },
     {
       "id": "caption-group-24",
       "frame": 4,
-      "start": 15.758,
-      "end": 16.238,
-      "text": "the way,",
+      "start": 14.567,
+      "end": 15.047,
+      "text": "That's not",
       "words": [
         {
           "id": "caption-word-24-0",
-          "text": "the",
-          "start": 15.758,
-          "end": 15.928
+          "text": "That's",
+          "start": 14.567,
+          "end": 14.947
         },
         {
           "id": "caption-word-24-1",
-          "text": "way,",
-          "start": 15.928,
-          "end": 16.238
+          "text": "not",
+          "start": 14.887,
+          "end": 15.027
         }
       ]
     },
     {
       "id": "caption-group-25",
       "frame": 4,
-      "start": 16.238,
-      "end": 16.608,
-      "text": "but Bear",
+      "start": 15.047,
+      "end": 15.687,
+      "text": "the way.",
       "words": [
         {
           "id": "caption-word-25-0",
-          "text": "but",
-          "start": 16.238,
-          "end": 16.398
+          "text": "the",
+          "start": 15.047,
+          "end": 15.187
         },
         {
           "id": "caption-word-25-1",
-          "text": "Bear",
-          "start": 16.398,
-          "end": 16.608
+          "text": "way.",
+          "start": 15.287,
+          "end": 15.587
         }
       ]
     },
     {
       "id": "caption-group-26",
       "frame": 4,
-      "start": 16.608,
-      "end": 17.278,
-      "text": "barks again,",
+      "start": 15.687,
+      "end": 16.727,
+      "text": "But Bear barks",
       "words": [
         {
           "id": "caption-word-26-0",
-          "text": "barks",
-          "start": 16.608,
-          "end": 16.868
+          "text": "But",
+          "start": 15.687,
+          "end": 15.827
         },
         {
           "id": "caption-word-26-1",
-          "text": "again,",
-          "start": 16.868,
-          "end": 17.278
+          "text": "Bear",
+          "start": 15.927,
+          "end": 16.147
+        },
+        {
+          "id": "caption-word-26-2",
+          "text": "barks",
+          "start": 16.247,
+          "end": 16.707
         }
       ]
     },
     {
       "id": "caption-group-27",
       "frame": 4,
-      "start": 17.278,
-      "end": 17.918,
-      "text": "and again,",
+      "start": 16.727,
+      "end": 17.227,
+      "text": "again.",
       "words": [
         {
           "id": "caption-word-27-0",
-          "text": "and",
-          "start": 17.278,
-          "end": 17.468
-        },
-        {
-          "id": "caption-word-27-1",
-          "text": "again,",
-          "start": 17.468,
-          "end": 17.838
+          "text": "again.",
+          "start": 16.727,
+          "end": 17.107
         }
       ]
     },
     {
       "id": "caption-group-28",
       "frame": 4,
-      "start": 17.918,
-      "end": 18.438,
-      "text": "steady,",
+      "start": 17.287,
+      "end": 18.007,
+      "text": "And again.",
       "words": [
         {
           "id": "caption-word-28-0",
-          "text": "steady,",
-          "start": 17.918,
-          "end": 18.438
+          "text": "And",
+          "start": 17.287,
+          "end": 17.427
+        },
+        {
+          "id": "caption-word-28-1",
+          "text": "again.",
+          "start": 17.527,
+          "end": 17.907
         }
       ]
     },
     {
       "id": "caption-group-29",
       "frame": 4,
-      "start": 18.438,
-      "end": 18.798,
-      "text": "calling.",
+      "start": 18.007,
+      "end": 18.747,
+      "text": "Steady.",
       "words": [
         {
           "id": "caption-word-29-0",
-          "text": "calling.",
-          "start": 18.438,
-          "end": 18.678
+          "text": "Steady.",
+          "start": 18.007,
+          "end": 18.627
         }
       ]
     },
     {
       "id": "caption-group-30",
-      "frame": 5,
-      "start": 19.791,
-      "end": 20.301,
-      "text": "They follow,",
+      "frame": 4,
+      "start": 18.807,
+      "end": 19.467,
+      "text": "Calling.",
       "words": [
         {
           "id": "caption-word-30-0",
-          "text": "They",
-          "start": 19.791,
-          "end": 19.861
-        },
-        {
-          "id": "caption-word-30-1",
-          "text": "follow,",
-          "start": 19.971,
-          "end": 20.301
+          "text": "Calling.",
+          "start": 18.807,
+          "end": 19.347
         }
       ]
     },
     {
       "id": "caption-group-31",
       "frame": 5,
-      "start": 20.301,
-      "end": 20.631,
-      "text": "the snow",
+      "start": 20.158,
+      "end": 20.878,
+      "text": "They follow.",
       "words": [
         {
           "id": "caption-word-31-0",
-          "text": "the",
-          "start": 20.301,
-          "end": 20.431
+          "text": "They",
+          "start": 20.158,
+          "end": 20.298
         },
         {
           "id": "caption-word-31-1",
-          "text": "snow",
-          "start": 20.461,
-          "end": 20.631
+          "text": "follow.",
+          "start": 20.318,
+          "end": 20.778
         }
       ]
     },
     {
       "id": "caption-group-32",
       "frame": 5,
-      "start": 20.631,
-      "end": 21.111,
-      "text": "under their",
+      "start": 20.878,
+      "end": 21.278,
+      "text": "The snow",
       "words": [
         {
           "id": "caption-word-32-0",
-          "text": "under",
-          "start": 20.631,
-          "end": 20.861
+          "text": "The",
+          "start": 20.878,
+          "end": 21.018
         },
         {
           "id": "caption-word-32-1",
-          "text": "their",
-          "start": 20.861,
-          "end": 21.051
+          "text": "snow",
+          "start": 20.958,
+          "end": 21.258
         }
       ]
     },
     {
       "id": "caption-group-33",
       "frame": 5,
-      "start": 21.111,
-      "end": 21.731,
-      "text": "boots turns",
+      "start": 21.278,
+      "end": 21.678,
+      "text": "under their",
       "words": [
         {
           "id": "caption-word-33-0",
-          "text": "boots",
-          "start": 21.111,
-          "end": 21.291
+          "text": "under",
+          "start": 21.278,
+          "end": 21.418
         },
         {
           "id": "caption-word-33-1",
-          "text": "turns",
-          "start": 21.391,
-          "end": 21.621
+          "text": "their",
+          "start": 21.518,
+          "end": 21.658
         }
       ]
     },
     {
       "id": "caption-group-34",
       "frame": 5,
-      "start": 21.731,
-      "end": 22.881,
-      "text": "hard and smooth,",
+      "start": 21.678,
+      "end": 22.238,
+      "text": "boots turns",
       "words": [
         {
           "id": "caption-word-34-0",
-          "text": "hard",
-          "start": 21.731,
-          "end": 22.021
+          "text": "boots",
+          "start": 21.678,
+          "end": 21.978
         },
         {
           "id": "caption-word-34-1",
-          "text": "and",
-          "start": 22.021,
-          "end": 22.261
-        },
-        {
-          "id": "caption-word-34-2",
-          "text": "smooth,",
-          "start": 22.261,
-          "end": 22.881
+          "text": "turns",
+          "start": 21.998,
+          "end": 22.298
         }
       ]
     },
     {
       "id": "caption-group-35",
       "frame": 5,
-      "start": 22.881,
-      "end": 23.391,
-      "text": "a frozen",
+      "start": 22.238,
+      "end": 23.358,
+      "text": "hard and smooth.",
       "words": [
         {
           "id": "caption-word-35-0",
-          "text": "a",
-          "start": 22.881,
-          "end": 22.991
+          "text": "hard",
+          "start": 22.238,
+          "end": 22.538
         },
         {
           "id": "caption-word-35-1",
-          "text": "frozen",
-          "start": 22.991,
-          "end": 23.391
+          "text": "and",
+          "start": 22.558,
+          "end": 22.698
+        },
+        {
+          "id": "caption-word-35-2",
+          "text": "smooth.",
+          "start": 22.798,
+          "end": 23.338
         }
       ]
     },
     {
       "id": "caption-group-36",
       "frame": 5,
-      "start": 23.391,
-      "end": 23.911,
-      "text": "river and",
+      "start": 23.358,
+      "end": 24.398,
+      "text": "A frozen river.",
       "words": [
         {
           "id": "caption-word-36-0",
-          "text": "river",
-          "start": 23.391,
-          "end": 23.711
+          "text": "A",
+          "start": 23.358,
+          "end": 23.498
         },
         {
           "id": "caption-word-36-1",
-          "text": "and",
-          "start": 23.821,
-          "end": 23.911
+          "text": "frozen",
+          "start": 23.518,
+          "end": 23.898
+        },
+        {
+          "id": "caption-word-36-2",
+          "text": "river.",
+          "start": 23.918,
+          "end": 24.378
         }
       ]
     },
     {
       "id": "caption-group-37",
       "frame": 5,
-      "start": 23.911,
-      "end": 24.681,
-      "text": "it's shining.",
+      "start": 24.398,
+      "end": 25.538,
+      "text": "And it's shining.",
       "words": [
         {
           "id": "caption-word-37-0",
-          "text": "it's",
-          "start": 23.911,
-          "end": 24.101
+          "text": "And",
+          "start": 24.398,
+          "end": 24.538
         },
         {
           "id": "caption-word-37-1",
+          "text": "it's",
+          "start": 24.558,
+          "end": 25.018
+        },
+        {
+          "id": "caption-word-37-2",
           "text": "shining.",
-          "start": 24.101,
-          "end": 24.561
+          "start": 24.878,
+          "end": 25.418
         }
       ]
     },
     {
       "id": "caption-group-38",
       "frame": 6,
-      "start": 25.66,
-      "end": 26.05,
+      "start": 26.234,
+      "end": 26.474,
       "text": "The moon",
       "words": [
         {
           "id": "caption-word-38-0",
           "text": "The",
-          "start": 25.66,
-          "end": 25.8
+          "start": 26.234,
+          "end": 26.374
         },
         {
           "id": "caption-word-38-1",
           "text": "moon",
-          "start": 25.8,
-          "end": 26.05
+          "start": 26.314,
+          "end": 26.534
         }
       ]
     },
     {
       "id": "caption-group-39",
       "frame": 6,
-      "start": 26.05,
-      "end": 26.51,
-      "text": "is out,",
+      "start": 26.474,
+      "end": 26.954,
+      "text": "is out.",
       "words": [
         {
           "id": "caption-word-39-0",
           "text": "is",
-          "start": 26.05,
-          "end": 26.17
+          "start": 26.474,
+          "end": 26.614
         },
         {
           "id": "caption-word-39-1",
-          "text": "out,",
-          "start": 26.17,
-          "end": 26.45
+          "text": "out.",
+          "start": 26.634,
+          "end": 26.934
         }
       ]
     },
     {
       "id": "caption-group-40",
       "frame": 6,
-      "start": 26.51,
-      "end": 26.99,
-      "text": "its light",
+      "start": 26.954,
+      "end": 27.354,
+      "text": "Its light",
       "words": [
         {
           "id": "caption-word-40-0",
-          "text": "its",
-          "start": 26.51,
-          "end": 26.67
+          "text": "Its",
+          "start": 26.954,
+          "end": 27.174
         },
         {
           "id": "caption-word-40-1",
           "text": "light",
-          "start": 26.67,
-          "end": 26.99
+          "start": 27.114,
+          "end": 27.334
         }
       ]
     },
     {
       "id": "caption-group-41",
       "frame": 6,
-      "start": 26.99,
-      "end": 27.62,
+      "start": 27.354,
+      "end": 27.994,
       "text": "bounces off",
       "words": [
         {
           "id": "caption-word-41-0",
           "text": "bounces",
-          "start": 26.99,
-          "end": 27.43
+          "start": 27.354,
+          "end": 27.814
         },
         {
           "id": "caption-word-41-1",
           "text": "off",
-          "start": 27.43,
-          "end": 27.62
+          "start": 27.834,
+          "end": 27.974
         }
       ]
     },
     {
       "id": "caption-group-42",
       "frame": 6,
-      "start": 27.62,
-      "end": 28.16,
+      "start": 27.994,
+      "end": 28.474,
       "text": "the ice.",
       "words": [
         {
           "id": "caption-word-42-0",
           "text": "the",
-          "start": 27.62,
-          "end": 27.8
+          "start": 27.994,
+          "end": 28.134
         },
         {
           "id": "caption-word-42-1",
           "text": "ice.",
-          "start": 27.8,
-          "end": 28.11
+          "start": 28.074,
+          "end": 28.454
         }
       ]
     },
     {
       "id": "caption-group-43",
       "frame": 6,
-      "start": 28.16,
-      "end": 28.64,
-      "text": "Rule 5,",
+      "start": 28.474,
+      "end": 29.194,
+      "text": "Rule five:",
       "words": [
         {
           "id": "caption-word-43-0",
           "text": "Rule",
-          "start": 28.16,
-          "end": 28.35
+          "start": 28.474,
+          "end": 28.774
         },
         {
           "id": "caption-word-43-1",
-          "text": "5,",
-          "start": 28.35,
-          "end": 28.64
+          "text": "five:",
+          "start": 28.774,
+          "end": 29.194
         }
       ]
     },
     {
       "id": "caption-group-44",
       "frame": 6,
-      "start": 28.64,
-      "end": 29.17,
+      "start": 29.194,
+      "end": 29.594,
       "text": "they won't",
       "words": [
         {
           "id": "caption-word-44-0",
           "text": "they",
-          "start": 28.64,
-          "end": 28.86
+          "start": 29.194,
+          "end": 29.334
         },
         {
           "id": "caption-word-44-1",
           "text": "won't",
-          "start": 29.01,
-          "end": 29.17
+          "start": 29.354,
+          "end": 29.654
         }
       ]
     },
     {
       "id": "caption-group-45",
       "frame": 6,
-      "start": 29.17,
-      "end": 30.32,
+      "start": 29.594,
+      "end": 30.634,
       "text": "cross moonlit ice.",
       "words": [
         {
           "id": "caption-word-45-0",
           "text": "cross",
-          "start": 29.17,
-          "end": 29.47
+          "start": 29.594,
+          "end": 29.814
         },
         {
           "id": "caption-word-45-1",
           "text": "moonlit",
-          "start": 29.47,
-          "end": 29.79
+          "start": 29.834,
+          "end": 30.294
         },
         {
           "id": "caption-word-45-2",
           "text": "ice.",
-          "start": 29.91,
-          "end": 30.2
+          "start": 30.234,
+          "end": 30.614
         }
       ]
     },
     {
       "id": "caption-group-46",
       "frame": 6,
-      "start": 30.32,
-      "end": 30.89,
-      "text": "Bear new.",
+      "start": 30.634,
+      "end": 31.374,
+      "text": "Bear knew.",
       "words": [
         {
           "id": "caption-word-46-0",
           "text": "Bear",
-          "start": 30.32,
-          "end": 30.47
+          "start": 30.634,
+          "end": 30.854
         },
         {
           "id": "caption-word-46-1",
-          "text": "new.",
-          "start": 30.47,
-          "end": 30.77
+          "text": "knew.",
+          "start": 30.854,
+          "end": 31.254
         }
       ]
     },
     {
       "id": "caption-group-47",
       "frame": 7,
-      "start": 31.826,
-      "end": 32.066,
+      "start": 31.835,
+      "end": 32.315,
       "text": "Bear is",
       "words": [
         {
           "id": "caption-word-47-0",
           "text": "Bear",
-          "start": 31.826,
-          "end": 31.956
+          "start": 31.835,
+          "end": 32.055
         },
         {
           "id": "caption-word-47-1",
           "text": "is",
-          "start": 31.956,
-          "end": 32.046
+          "start": 32.155,
+          "end": 32.295
         }
       ]
     },
     {
       "id": "caption-group-48",
       "frame": 7,
-      "start": 32.066,
-      "end": 32.496,
+      "start": 32.315,
+      "end": 32.635,
       "text": "waiting in",
       "words": [
         {
           "id": "caption-word-48-0",
           "text": "waiting",
-          "start": 32.066,
-          "end": 32.396
+          "start": 32.315,
+          "end": 32.615
         },
         {
           "id": "caption-word-48-1",
           "text": "in",
-          "start": 32.396,
-          "end": 32.496
+          "start": 32.555,
+          "end": 32.695
         }
       ]
     },
     {
       "id": "caption-group-49",
       "frame": 7,
-      "start": 32.496,
-      "end": 32.996,
+      "start": 32.635,
+      "end": 32.955,
       "text": "the middle",
       "words": [
         {
           "id": "caption-word-49-0",
           "text": "the",
-          "start": 32.496,
-          "end": 32.646
+          "start": 32.635,
+          "end": 32.775
         },
         {
           "id": "caption-word-49-1",
           "text": "middle",
-          "start": 32.646,
-          "end": 32.906
+          "start": 32.715,
+          "end": 33.095
         }
       ]
     },
     {
       "id": "caption-group-50",
       "frame": 7,
-      "start": 32.996,
-      "end": 33.186,
+      "start": 32.955,
+      "end": 33.115,
       "text": "of the",
       "words": [
         {
           "id": "caption-word-50-0",
           "text": "of",
-          "start": 32.996,
-          "end": 33.036
+          "start": 32.955,
+          "end": 33.095
         },
         {
           "id": "caption-word-50-1",
           "text": "the",
-          "start": 33.036,
-          "end": 33.186
+          "start": 33.035,
+          "end": 33.175
         }
       ]
     },
     {
       "id": "caption-group-51",
       "frame": 7,
-      "start": 33.186,
-      "end": 33.586,
+      "start": 33.115,
+      "end": 33.595,
       "text": "river,",
       "words": [
         {
           "id": "caption-word-51-0",
           "text": "river,",
-          "start": 33.186,
-          "end": 33.556
+          "start": 33.115,
+          "end": 33.495
         }
       ]
     },
     {
       "id": "caption-group-52",
       "frame": 7,
-      "start": 33.586,
-      "end": 34.656,
+      "start": 33.595,
+      "end": 34.475,
       "text": "tail wagging.",
       "words": [
         {
           "id": "caption-word-52-0",
           "text": "tail",
-          "start": 33.586,
-          "end": 33.886
+          "start": 33.595,
+          "end": 33.815
         },
         {
           "id": "caption-word-52-1",
           "text": "wagging.",
-          "start": 33.896,
-          "end": 34.596
+          "start": 33.915,
+          "end": 34.455
         }
       ]
     },
     {
       "id": "caption-group-53",
       "frame": 7,
-      "start": 34.656,
-      "end": 35.026,
+      "start": 34.475,
+      "end": 35.035,
       "text": "Cole has",
       "words": [
         {
           "id": "caption-word-53-0",
           "text": "Cole",
-          "start": 34.656,
-          "end": 34.846
+          "start": 34.475,
+          "end": 34.855
         },
         {
           "id": "caption-word-53-1",
           "text": "has",
-          "start": 34.846,
-          "end": 35.026
+          "start": 34.955,
+          "end": 35.095
         }
       ]
     },
     {
       "id": "caption-group-54",
       "frame": 7,
-      "start": 35.026,
-      "end": 35.586,
+      "start": 35.035,
+      "end": 35.435,
       "text": "never been",
       "words": [
         {
           "id": "caption-word-54-0",
           "text": "never",
-          "start": 35.026,
-          "end": 35.336
+          "start": 35.035,
+          "end": 35.175
         },
         {
           "id": "caption-word-54-1",
           "text": "been",
-          "start": 35.336,
-          "end": 35.586
+          "start": 35.275,
+          "end": 35.415
         }
       ]
     },
     {
       "id": "caption-group-55",
       "frame": 7,
-      "start": 35.586,
-      "end": 36.016,
+      "start": 35.435,
+      "end": 35.915,
       "text": "so happy",
       "words": [
         {
           "id": "caption-word-55-0",
           "text": "so",
-          "start": 35.586,
-          "end": 35.706
+          "start": 35.435,
+          "end": 35.575
         },
         {
           "id": "caption-word-55-1",
           "text": "happy",
-          "start": 35.706,
-          "end": 36.016
+          "start": 35.595,
+          "end": 35.895
         }
       ]
     },
     {
       "id": "caption-group-56",
       "frame": 7,
-      "start": 36.016,
-      "end": 36.246,
+      "start": 35.915,
+      "end": 36.155,
       "text": "to see",
       "words": [
         {
           "id": "caption-word-56-0",
           "text": "to",
-          "start": 36.016,
-          "end": 36.136
+          "start": 35.915,
+          "end": 36.055
         },
         {
           "id": "caption-word-56-1",
           "text": "see",
-          "start": 36.136,
-          "end": 36.246
+          "start": 35.995,
+          "end": 36.135
         }
       ]
     },
     {
       "id": "caption-group-57",
       "frame": 7,
-      "start": 36.246,
-      "end": 36.916,
+      "start": 36.155,
+      "end": 36.735,
       "text": "a dog.",
       "words": [
         {
           "id": "caption-word-57-0",
           "text": "a",
-          "start": 36.246,
-          "end": 36.416
+          "start": 36.155,
+          "end": 36.295
         },
         {
           "id": "caption-word-57-1",
           "text": "dog.",
-          "start": 36.416,
-          "end": 36.796
+          "start": 36.235,
+          "end": 36.615
         }
       ]
     },
     {
       "id": "caption-group-58",
       "frame": 8,
-      "start": 37.824,
-      "end": 38.324,
-      "text": "They walked",
+      "start": 37.279,
+      "end": 37.639,
+      "text": "They walk",
       "words": [
         {
           "id": "caption-word-58-0",
           "text": "They",
-          "start": 37.824,
-          "end": 37.994
+          "start": 37.279,
+          "end": 37.379
         },
         {
           "id": "caption-word-58-1",
-          "text": "walked",
-          "start": 37.994,
-          "end": 38.324
+          "text": "walk",
+          "start": 37.399,
+          "end": 37.619
         }
       ]
     },
     {
       "id": "caption-group-59",
       "frame": 8,
-      "start": 38.324,
-      "end": 38.804,
+      "start": 37.639,
+      "end": 38.039,
       "text": "the river",
       "words": [
         {
           "id": "caption-word-59-0",
           "text": "the",
-          "start": 38.324,
-          "end": 38.484
+          "start": 37.639,
+          "end": 37.779
         },
         {
           "id": "caption-word-59-1",
           "text": "river",
-          "start": 38.484,
-          "end": 38.684
+          "start": 37.719,
+          "end": 38.019
         }
       ]
     },
     {
       "id": "caption-group-60",
       "frame": 8,
-      "start": 38.834,
-      "end": 39.184,
+      "start": 38.039,
+      "end": 38.439,
       "text": "south for",
       "words": [
         {
           "id": "caption-word-60-0",
           "text": "south",
-          "start": 38.834,
-          "end": 39.024
+          "start": 38.039,
+          "end": 38.339
         },
         {
           "id": "caption-word-60-1",
           "text": "for",
-          "start": 39.024,
-          "end": 39.184
+          "start": 38.279,
+          "end": 38.419
         }
       ]
     },
     {
       "id": "caption-group-61",
       "frame": 8,
-      "start": 39.184,
-      "end": 39.614,
-      "text": "hours,",
+      "start": 38.439,
+      "end": 38.999,
+      "text": "hours.",
       "words": [
         {
           "id": "caption-word-61-0",
-          "text": "hours,",
-          "start": 39.184,
-          "end": 39.614
+          "text": "hours.",
+          "start": 38.439,
+          "end": 38.899
         }
       ]
     },
     {
       "id": "caption-group-62",
       "frame": 8,
-      "start": 39.614,
-      "end": 39.934,
-      "text": "on both",
+      "start": 38.999,
+      "end": 39.479,
+      "text": "On both",
       "words": [
         {
           "id": "caption-word-62-0",
-          "text": "on",
-          "start": 39.614,
-          "end": 39.734
+          "text": "On",
+          "start": 38.999,
+          "end": 39.219
         },
         {
           "id": "caption-word-62-1",
           "text": "both",
-          "start": 39.734,
-          "end": 39.814
+          "start": 39.239,
+          "end": 39.459
         }
       ]
     },
     {
       "id": "caption-group-63",
       "frame": 8,
-      "start": 39.964,
-      "end": 40.444,
-      "text": "banks the",
+      "start": 39.479,
+      "end": 39.959,
+      "text": "banks,",
       "words": [
         {
           "id": "caption-word-63-0",
-          "text": "banks",
-          "start": 39.964,
-          "end": 40.244
-        },
-        {
-          "id": "caption-word-63-1",
-          "text": "the",
-          "start": 40.314,
-          "end": 40.444
+          "text": "banks,",
+          "start": 39.479,
+          "end": 39.859
         }
       ]
     },
     {
       "id": "caption-group-64",
       "frame": 8,
-      "start": 40.444,
-      "end": 41.014,
-      "text": "dark moves",
+      "start": 39.959,
+      "end": 40.439,
+      "text": "the dark",
       "words": [
         {
           "id": "caption-word-64-0",
-          "text": "dark",
-          "start": 40.444,
-          "end": 40.654
+          "text": "the",
+          "start": 39.959,
+          "end": 40.099
         },
         {
           "id": "caption-word-64-1",
-          "text": "moves",
-          "start": 40.654,
-          "end": 41.014
+          "text": "dark",
+          "start": 40.039,
+          "end": 40.339
         }
       ]
     },
     {
       "id": "caption-group-65",
       "frame": 8,
-      "start": 41.014,
-      "end": 41.674,
-      "text": "with them,",
+      "start": 40.439,
+      "end": 40.919,
+      "text": "moves with",
       "words": [
         {
           "id": "caption-word-65-0",
-          "text": "with",
-          "start": 41.014,
-          "end": 41.304
+          "text": "moves",
+          "start": 40.439,
+          "end": 40.739
         },
         {
           "id": "caption-word-65-1",
-          "text": "them,",
-          "start": 41.304,
-          "end": 41.654
+          "text": "with",
+          "start": 40.759,
+          "end": 40.899
         }
       ]
     },
     {
       "id": "caption-group-66",
       "frame": 8,
-      "start": 41.674,
-      "end": 42.424,
-      "text": "watching,",
+      "start": 40.919,
+      "end": 41.339,
+      "text": "them.",
       "words": [
         {
           "id": "caption-word-66-0",
-          "text": "watching,",
-          "start": 41.674,
-          "end": 42.374
+          "text": "them.",
+          "start": 40.919,
+          "end": 41.219
         }
       ]
     },
     {
       "id": "caption-group-67",
       "frame": 8,
-      "start": 42.424,
-      "end": 42.834,
-      "text": "waiting.",
+      "start": 41.399,
+      "end": 42.199,
+      "text": "Watching.",
       "words": [
         {
           "id": "caption-word-67-0",
-          "text": "waiting.",
-          "start": 42.424,
-          "end": 42.714
+          "text": "Watching.",
+          "start": 41.399,
+          "end": 42.099
         }
       ]
     },
     {
       "id": "caption-group-68",
-      "frame": 9,
-      "start": 43.798,
-      "end": 44.218,
-      "text": "Then the",
+      "frame": 8,
+      "start": 42.199,
+      "end": 42.859,
+      "text": "Waiting.",
       "words": [
         {
           "id": "caption-word-68-0",
-          "text": "Then",
-          "start": 43.798,
-          "end": 44.008
-        },
-        {
-          "id": "caption-word-68-1",
-          "text": "the",
-          "start": 44.088,
-          "end": 44.218
+          "text": "Waiting.",
+          "start": 42.199,
+          "end": 42.739
         }
       ]
     },
     {
       "id": "caption-group-69",
       "frame": 9,
-      "start": 44.218,
-      "end": 44.428,
-      "text": "sky",
+      "start": 43.486,
+      "end": 43.966,
+      "text": "Then the",
       "words": [
         {
           "id": "caption-word-69-0",
-          "text": "sky",
-          "start": 44.218,
-          "end": 44.308
+          "text": "Then",
+          "start": 43.486,
+          "end": 43.706
+        },
+        {
+          "id": "caption-word-69-1",
+          "text": "the",
+          "start": 43.806,
+          "end": 43.946
         }
       ]
     },
     {
       "id": "caption-group-70",
       "frame": 9,
-      "start": 44.518,
-      "end": 45.638,
-      "text": "explodes in green,",
+      "start": 43.966,
+      "end": 45.086,
+      "text": "sky explodes in",
       "words": [
         {
           "id": "caption-word-70-0",
-          "text": "explodes",
-          "start": 44.518,
-          "end": 44.948
+          "text": "sky",
+          "start": 43.966,
+          "end": 44.266
         },
         {
           "id": "caption-word-70-1",
-          "text": "in",
-          "start": 44.998,
-          "end": 45.128
+          "text": "explodes",
+          "start": 44.286,
+          "end": 44.906
         },
         {
           "id": "caption-word-70-2",
-          "text": "green,",
-          "start": 45.128,
-          "end": 45.638
+          "text": "in",
+          "start": 44.926,
+          "end": 45.066
         }
       ]
     },
     {
       "id": "caption-group-71",
       "frame": 9,
-      "start": 45.638,
-      "end": 46.238,
-      "text": "Aurora,",
+      "start": 45.086,
+      "end": 45.586,
+      "text": "green.",
       "words": [
         {
           "id": "caption-word-71-0",
-          "text": "Aurora,",
-          "start": 45.638,
-          "end": 46.228
+          "text": "green.",
+          "start": 45.086,
+          "end": 45.466
         }
       ]
     },
     {
       "id": "caption-group-72",
       "frame": 9,
-      "start": 46.238,
-      "end": 46.678,
-      "text": "the whole",
+      "start": 45.646,
+      "end": 46.306,
+      "text": "Aurora.",
       "words": [
         {
           "id": "caption-word-72-0",
-          "text": "the",
-          "start": 46.238,
-          "end": 46.398
-        },
-        {
-          "id": "caption-word-72-1",
-          "text": "whole",
-          "start": 46.398,
-          "end": 46.678
+          "text": "Aurora.",
+          "start": 45.646,
+          "end": 46.186
         }
       ]
     },
     {
       "id": "caption-group-73",
       "frame": 9,
-      "start": 46.678,
-      "end": 47.638,
-      "text": "sky is glowing.",
+      "start": 46.366,
+      "end": 46.766,
+      "text": "The whole",
       "words": [
         {
           "id": "caption-word-73-0",
-          "text": "sky",
-          "start": 46.678,
-          "end": 46.838
+          "text": "The",
+          "start": 46.366,
+          "end": 46.506
         },
         {
           "id": "caption-word-73-1",
-          "text": "is",
-          "start": 46.838,
-          "end": 46.948
-        },
-        {
-          "id": "caption-word-73-2",
-          "text": "glowing.",
-          "start": 46.948,
-          "end": 47.518
+          "text": "whole",
+          "start": 46.526,
+          "end": 46.746
         }
       ]
     },
     {
       "id": "caption-group-74",
-      "frame": 10,
-      "start": 48.644,
-      "end": 49.024,
-      "text": "Under the",
+      "frame": 9,
+      "start": 46.766,
+      "end": 47.906,
+      "text": "sky is glowing.",
       "words": [
         {
           "id": "caption-word-74-0",
-          "text": "Under",
-          "start": 48.644,
-          "end": 48.864
+          "text": "sky",
+          "start": 46.766,
+          "end": 47.066
         },
         {
           "id": "caption-word-74-1",
-          "text": "the",
-          "start": 48.864,
-          "end": 49.024
+          "text": "is",
+          "start": 47.086,
+          "end": 47.226
+        },
+        {
+          "id": "caption-word-74-2",
+          "text": "glowing.",
+          "start": 47.246,
+          "end": 47.786
         }
       ]
     },
     {
       "id": "caption-group-75",
       "frame": 10,
-      "start": 49.024,
-      "end": 49.774,
-      "text": "northern lights",
+      "start": 48.479,
+      "end": 48.799,
+      "text": "Under the",
       "words": [
         {
           "id": "caption-word-75-0",
-          "text": "northern",
-          "start": 49.024,
-          "end": 49.394
+          "text": "Under",
+          "start": 48.479,
+          "end": 48.699
         },
         {
           "id": "caption-word-75-1",
-          "text": "lights",
-          "start": 49.564,
-          "end": 49.774
+          "text": "the",
+          "start": 48.719,
+          "end": 48.859
         }
       ]
     },
     {
       "id": "caption-group-76",
       "frame": 10,
-      "start": 49.774,
-      "end": 50.314,
-      "text": "the shadows",
+      "start": 48.799,
+      "end": 49.599,
+      "text": "northern lights,",
       "words": [
         {
           "id": "caption-word-76-0",
-          "text": "the",
-          "start": 49.774,
-          "end": 49.934
+          "text": "northern",
+          "start": 48.799,
+          "end": 49.259
         },
         {
           "id": "caption-word-76-1",
-          "text": "shadows",
-          "start": 49.934,
-          "end": 50.304
+          "text": "lights,",
+          "start": 49.199,
+          "end": 49.579
         }
       ]
     },
     {
       "id": "caption-group-77",
       "frame": 10,
-      "start": 50.314,
-      "end": 50.894,
-      "text": "fall back,",
+      "start": 49.599,
+      "end": 50.159,
+      "text": "the shadows",
       "words": [
         {
           "id": "caption-word-77-0",
-          "text": "fall",
-          "start": 50.314,
-          "end": 50.534
+          "text": "the",
+          "start": 49.599,
+          "end": 49.739
         },
         {
           "id": "caption-word-77-1",
-          "text": "back,",
-          "start": 50.534,
-          "end": 50.894
+          "text": "shadows",
+          "start": 49.759,
+          "end": 50.219
         }
       ]
     },
     {
       "id": "caption-group-78",
       "frame": 10,
-      "start": 50.894,
-      "end": 51.214,
-      "text": "for one",
+      "start": 50.159,
+      "end": 50.879,
+      "text": "fall back.",
       "words": [
         {
           "id": "caption-word-78-0",
-          "text": "for",
-          "start": 50.894,
-          "end": 51.054
+          "text": "fall",
+          "start": 50.159,
+          "end": 50.459
         },
         {
           "id": "caption-word-78-1",
-          "text": "one",
-          "start": 51.054,
-          "end": 51.214
+          "text": "back.",
+          "start": 50.479,
+          "end": 50.779
         }
       ]
     },
     {
       "id": "caption-group-79",
       "frame": 10,
-      "start": 51.214,
-      "end": 52.154,
-      "text": "hour they're safe.",
+      "start": 50.879,
+      "end": 51.359,
+      "text": "For one",
       "words": [
         {
           "id": "caption-word-79-0",
-          "text": "hour",
-          "start": 51.214,
-          "end": 51.424
+          "text": "For",
+          "start": 50.879,
+          "end": 51.019
         },
         {
           "id": "caption-word-79-1",
-          "text": "they're",
-          "start": 51.424,
-          "end": 51.794
-        },
-        {
-          "id": "caption-word-79-2",
-          "text": "safe.",
-          "start": 51.794,
-          "end": 52.034
+          "text": "one",
+          "start": 51.119,
+          "end": 51.259
         }
       ]
     },
     {
       "id": "caption-group-80",
-      "frame": 11,
-      "start": 53.243,
-      "end": 53.633,
-      "text": "Then Ruth",
+      "frame": 10,
+      "start": 51.359,
+      "end": 51.679,
+      "text": "hour,",
       "words": [
         {
           "id": "caption-word-80-0",
-          "text": "Then",
-          "start": 53.243,
-          "end": 53.393
-        },
-        {
-          "id": "caption-word-80-1",
-          "text": "Ruth",
-          "start": 53.393,
-          "end": 53.513
+          "text": "hour,",
+          "start": 51.359,
+          "end": 51.579
         }
       ]
     },
     {
       "id": "caption-group-81",
-      "frame": 11,
-      "start": 53.673,
-      "end": 54.323,
-      "text": "points ahead,",
+      "frame": 10,
+      "start": 51.679,
+      "end": 52.499,
+      "text": "they're safe.",
       "words": [
         {
           "id": "caption-word-81-0",
-          "text": "points",
-          "start": 53.673,
-          "end": 53.913
+          "text": "they're",
+          "start": 51.679,
+          "end": 52.059
         },
         {
           "id": "caption-word-81-1",
-          "text": "ahead,",
-          "start": 53.913,
-          "end": 54.213
+          "text": "safe.",
+          "start": 51.999,
+          "end": 52.379
         }
       ]
     },
     {
       "id": "caption-group-82",
       "frame": 11,
-      "start": 54.323,
-      "end": 54.873,
-      "text": "the lights",
+      "start": 53.027,
+      "end": 53.547,
+      "text": "Then Ruth",
       "words": [
         {
           "id": "caption-word-82-0",
-          "text": "the",
-          "start": 54.323,
-          "end": 54.483
+          "text": "Then",
+          "start": 53.027,
+          "end": 53.207
         },
         {
           "id": "caption-word-82-1",
-          "text": "lights",
-          "start": 54.483,
-          "end": 54.843
+          "text": "Ruth",
+          "start": 53.227,
+          "end": 53.607
         }
       ]
     },
     {
       "id": "caption-group-83",
       "frame": 11,
-      "start": 54.873,
-      "end": 55.903,
-      "text": "of Kettle Creek.",
+      "start": 53.547,
+      "end": 54.187,
+      "text": "points ahead.",
       "words": [
         {
           "id": "caption-word-83-0",
-          "text": "of",
-          "start": 54.873,
-          "end": 54.973
+          "text": "points",
+          "start": 53.547,
+          "end": 53.847
         },
         {
           "id": "caption-word-83-1",
-          "text": "Kettle",
-          "start": 54.973,
-          "end": 55.333
-        },
-        {
-          "id": "caption-word-83-2",
-          "text": "Creek.",
-          "start": 55.333,
-          "end": 55.843
+          "text": "ahead.",
+          "start": 53.787,
+          "end": 54.167
         }
       ]
     },
     {
       "id": "caption-group-84",
       "frame": 11,
-      "start": 55.903,
-      "end": 56.073,
-      "text": "One by",
+      "start": 54.187,
+      "end": 54.507,
+      "text": "The lights",
       "words": [
         {
           "id": "caption-word-84-0",
-          "text": "One",
-          "start": 55.903,
-          "end": 55.983
+          "text": "The",
+          "start": 54.187,
+          "end": 54.327
         },
         {
           "id": "caption-word-84-1",
-          "text": "by",
-          "start": 55.983,
-          "end": 56.073
+          "text": "lights",
+          "start": 54.267,
+          "end": 54.567
         }
       ]
     },
     {
       "id": "caption-group-85",
       "frame": 11,
-      "start": 56.073,
-      "end": 56.333,
-      "text": "one,",
+      "start": 54.507,
+      "end": 55.067,
+      "text": "of Kettle",
       "words": [
         {
           "id": "caption-word-85-0",
-          "text": "one,",
-          "start": 56.073,
-          "end": 56.303
+          "text": "of",
+          "start": 54.507,
+          "end": 54.647
+        },
+        {
+          "id": "caption-word-85-1",
+          "text": "Kettle",
+          "start": 54.667,
+          "end": 55.047
         }
       ]
     },
     {
       "id": "caption-group-86",
       "frame": 11,
-      "start": 56.333,
-      "end": 57.323,
-      "text": "they're going out.",
+      "start": 55.067,
+      "end": 55.467,
+      "text": "Creek.",
       "words": [
         {
           "id": "caption-word-86-0",
+          "text": "Creek.",
+          "start": 55.067,
+          "end": 55.447
+        }
+      ]
+    },
+    {
+      "id": "caption-group-87",
+      "frame": 11,
+      "start": 55.467,
+      "end": 55.867,
+      "text": "One by",
+      "words": [
+        {
+          "id": "caption-word-87-0",
+          "text": "One",
+          "start": 55.467,
+          "end": 55.607
+        },
+        {
+          "id": "caption-word-87-1",
+          "text": "by",
+          "start": 55.627,
+          "end": 55.767
+        }
+      ]
+    },
+    {
+      "id": "caption-group-88",
+      "frame": 11,
+      "start": 55.867,
+      "end": 56.167,
+      "text": "one,",
+      "words": [
+        {
+          "id": "caption-word-88-0",
+          "text": "one,",
+          "start": 55.867,
+          "end": 56.167
+        }
+      ]
+    },
+    {
+      "id": "caption-group-89",
+      "frame": 11,
+      "start": 56.167,
+      "end": 57.087,
+      "text": "they're going out.",
+      "words": [
+        {
+          "id": "caption-word-89-0",
           "text": "they're",
-          "start": 56.333,
-          "end": 56.633
+          "start": 56.167,
+          "end": 56.507
         },
         {
-          "id": "caption-word-86-1",
+          "id": "caption-word-89-1",
           "text": "going",
-          "start": 56.633,
-          "end": 56.863
+          "start": 56.507,
+          "end": 56.647
         },
         {
-          "id": "caption-word-86-2",
+          "id": "caption-word-89-2",
           "text": "out.",
-          "start": 56.873,
-          "end": 57.203
+          "start": 56.667,
+          "end": 56.967
         }
       ]
     }

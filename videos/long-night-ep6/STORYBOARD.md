@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Beat03
 
 - scene: see .hyperframes/gen.py
-- duration: 3.543s
+- duration: 3.159s
 - transition_in: crossfade
 - status: animated
 - voiceover: "The dark surrounds the hangar like water around a sinking boat."
