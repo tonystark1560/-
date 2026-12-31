@@ -93,7 +93,7 @@ CUES = {
         4: dict(one="аккаунт", api="api", twofactor="коды"), 5: dict(nothing="ничего", waited="ждали"), 6: dict(binance="binance", opportune="самого"),
         7: dict(many="куча", independent="прикидывается"), 8: dict(moved="погнали", **{"pass": "прошла"}), 9: dict(walked="вышли", part="часть")},
     3: {1: dict(lose="плачут", **{"not": "чудо"}), 2: dict(safu="safu", secure="защитный"), 3: dict(flowed="кап!", emergency="дождались"),
-        4: dict(covers="safu", no="никто"), 5: dict(frozen="нельзя", week="недели"), 6: dict(api="api", trading="торговать", robot="роботы"),
+        4: dict(covers="safu", no="никто"), 5: dict(frozen="нельзя", week="недели"), 6: dict(api="ключам", trading="торговать", robot="роботы"),
         7: dict(crisis="кризис", idea="идея"), 8: dict(what="что", never="никогда", part="часть")},
     4: {1: dict(rollback="откат", erase="опа"), 2: dict(chain="цепочка", locks="намертво"), 3: dict(miners="майнерам", rebuild="пересобрать", outrun="обогнать"),
         4: dict(developers="разработчиками", miners="майнерами"), 5: dict(exploded="взорвался", rewrite="переписать", breaks="ломает"),

@@ -21,17 +21,17 @@
 .dim{position:absolute;filter:blur(1.5px);transform-origin:50% 100%;}
 </style>
 <div id="root" data-composition-id="09-scene-9" data-width="1080" data-height="1920">
-<div class="clip" id="f09-bg" data-start="0" data-duration="8.093" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div class="clip" id="f09-stage" data-start="0" data-duration="8.093" data-track-index="1" style="position:absolute;inset:0"><div class="cam" id="f09-cam" style="position:absolute;inset:0;transform-origin:50% 18%"><div style="position:absolute;inset:0"><svg width="1080" height="1920"><rect width="1080" height="1920" fill="#04060B"/></svg></div></div><div class="hud-loc" id="f09-loc">Твой выбор</div><div class="tag gold" id="f09-tag0" style="top:230px">Подпишись на следующее</div><div class="card" id="f09-card" style="top:460px">Переписать историю<br>или <em>остановить блокчейн?</em></div></div>
+<div class="clip" id="f09-bg" data-start="0" data-duration="9.409" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div class="clip" id="f09-stage" data-start="0" data-duration="9.409" data-track-index="1" style="position:absolute;inset:0"><div class="cam" id="f09-cam" style="position:absolute;inset:0;transform-origin:50% 18%"><div style="position:absolute;inset:0"><svg width="1080" height="1920"><rect width="1080" height="1920" fill="#04060B"/></svg></div></div><div class="hud-loc" id="f09-loc">Твой выбор</div><div class="tag gold" id="f09-tag0" style="top:230px">Подпишись на следующее</div><div class="card" id="f09-card" style="top:460px">Переписать историю<br>или <em>остановить блокчейн?</em></div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.fromTo("#f09-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},5.52);
+tl.fromTo("#f09-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},7.08);
 tl.fromTo("#f09-card",{scale:.7,opacity:0},{scale:1,opacity:1,duration:.45,ease:"back.out(2)"},0.40);
-tl.fromTo("#f09-cam",{scale:1.0},{scale:1.050,duration:8.09,ease:"none"},0);
+tl.fromTo("#f09-cam",{scale:1.0},{scale:1.050,duration:9.41,ease:"none"},0);
 window.__timelines = window.__timelines || {};
 window.__timelines["09-scene-9"] = tl;
 })();
