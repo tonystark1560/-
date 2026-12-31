@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 4.930s
+- duration: 5.761s
 - transition_in: cut
 - status: animated
 - voiceover: "The idea was called a rollback! Take Bitcoin's history, erase a page, and… oops! What robbery?"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 4.738s
+- duration: 7.191s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Look. Bitcoin is a chain of blocks. Every new block locks the old one in place. It's like Jenga: pull one from the bottom… and boom!"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 5.933s
+- duration: 5.932s
 - transition_in: crossfade
 - status: animated
 - voiceover: "To erase the theft, miners would have to rebuild the chain, and then outrun the entire rest of the network! Easy, right?"
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 6.189s
+- duration: 6.060s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And CZ is discussing this live, with a straight face! He talked to developers! He talked to miners!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 6.594s
+- duration: 5.996s
 - transition_in: crossfade
 - status: animated
 - voiceover: "The crypto world exploded! Are you insane? Rewrite Bitcoin for one company? That breaks the whole reason it exists!"
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 6.701s
+- duration: 7.511s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Bitcoin makes one promise: what's written stays written! Banks ask nicely? No! Governments? No! The biggest exchange on Earth? Also no!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 2.839s
+- duration: 4.375s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Not even a day goes by, and CZ… folds. Fine, fine! No rollback!"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 4.461s
+- duration: 5.249s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And then he wrote that Bitcoin is the most immutable ledger on the planet! Buddy! What were you saying yesterday?"
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 6.594s
+- duration: 7.340s
 - transition_in: crossfade
 - status: animated
 - voiceover: "So, seven thousand Bitcoin, gone forever. But that was just the warm-up! The biggest Binance heist is still coming! Part five!"
