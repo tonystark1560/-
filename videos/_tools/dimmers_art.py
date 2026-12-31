@@ -106,7 +106,7 @@ NEG = "daylight, daytime, sun, photo, text, watermark, signature, logo, frame, b
 FINE = "dark ink graphic novel illustration, fine ink linework, thin rim light, deep black shadows, muted sepia palette, night"
 REDO = {
     "p1f02a": "tiny log cabin under huge snowy mountains, last pale light of sunset behind the peaks, long shadows",
-    "p1f09b": f"{COLE} aiming a flare gun up at the sky, red sparks and red smoke from the barrel, snowy yard, black forest",
+    "p1f09b": f"{COLE}, back view, one arm stretched straight up holding a flare gun, bright red flare rising high in the black sky, red smoke, snowy yard",
     "p2f02a": "wooden table with matchbox, candles, old oil lantern and batteries, warm lantern light, dark cabin",
     "p2f08a": f"drawn comic close up of one {RUTH}, whispering, scared, lit from below by a candle, black window behind",
     "p3f10a": f"drawn comic close up of one {RUTH}, laughing with relief, pale floodlight, snowy yard",
