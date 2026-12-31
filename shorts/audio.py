@@ -1,10 +1,10 @@
 # Озвучка + музыка + эффекты. python audio.py out/<id>.json  ->  out/<id>.wav и out/<id>.timing.json
 import json,sys,subprocess,wave,hashlib,numpy as np
 SR=44100; f=sys.argv[1]; st=json.load(open(f)); base=f[:-5]
-KEY=hashlib.md5(open('voice/narrator.wav','rb').read()).hexdigest(); SPEED=float(st.get('speed',1.17))
-def tts(s):   # реплика уже озвучена в tts.py; здесь обрезка тишины, темп, лёгкая обработка
+KEY=hashlib.md5(open('voice/narrator.wav','rb').read()).hexdigest()
+def tts(s):   # реплика уже озвучена в tts.py; только обрезка тишины. Темп НЕ менять: растяжение даёт двоение и металл
     p=f"{base}.lines/{hashlib.md5((KEY+s).encode()).hexdigest()[:12]}.wav"
-    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},silenceremove=start_periods=1:start_threshold=-45dB,silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-45dB,rubberband=tempo={SPEED}:formant=preserved,highpass=f=60,bass=g=2:f=130,treble=g=2:f=6000','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
+    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},silenceremove=start_periods=1:start_threshold=-45dB,silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-45dB,highpass=f=60','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
     x=np.frombuffer(r,np.float32).copy(); ix=np.where(np.abs(x)>.008)[0]; x=x[max(0,ix[0]-400):ix[-1]+2500]
     k=min(600,len(x)//4); x[-k:]*=np.linspace(1,0,k); return x/np.sqrt((x[np.abs(x)>.01]**2).mean())*.13
 lines=[tts(s['tts']) for s in st['shots']]
@@ -48,9 +48,9 @@ while bar*4*b<total:
         put(mus,noise(.04,6000,14000)*np.exp(-tt(.04)*90),o+i*b/2,.05 if i%2 else .025)
     bar+=1
 fade=np.clip((total-np.arange(N)/SR)/1.2,0,1)
-mix=out+(mus*.13+fx*.32)*fade
+mix=out+(mus*.085+fx*.28)*fade
 pcm=(np.clip(mix,-1,1)*32767).astype(np.int16)
 w=wave.open(base+'.raw.wav','wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes(pcm.tobytes());w.close()
-subprocess.run(['ffmpeg','-v','error','-y','-i',base+'.raw.wav','-af','acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-ac','2',base+'.wav'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',base+'.raw.wav','-af','acompressor=threshold=-14dB:ratio=1.6:attack=15:release=200,loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-ac','2',base+'.wav'],check=True)
 w=wave.open(base+'.voice.wav','wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes((np.clip(out,-1,1)*32767).astype(np.int16).tobytes());w.close()
 json.dump({'total':total,'shots':T},open(base+'.timing.json','w')); print(base,'%.1f с'%total)

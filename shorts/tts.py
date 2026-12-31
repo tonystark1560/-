@@ -4,7 +4,7 @@ import json,sys,os,hashlib,time,torch,numpy as np,soundfile as sf
 from qwen_tts import Qwen3TTSModel
 torch.set_num_threads(int(os.environ.get('THREADS','4')))
 REF=open('voice/narrator.txt').read().strip(); KEY=hashlib.md5(open('voice/narrator.wav','rb').read()).hexdigest()
-m=Qwen3TTSModel.from_pretrained('voices/qwen-ru',device_map='cpu',dtype=torch.bfloat16)
+m=Qwen3TTSModel.from_pretrained('voices/qwen-ru',device_map='cpu',dtype=torch.bfloat16 if 'amx_bf16' in open('/proc/cpuinfo').read() else torch.float32)
 pr=m.create_voice_clone_prompt(ref_audio='voice/narrator.wav',ref_text=REF); B=6
 def good(x,sr,s): d=len(x)/sr; n=len(s.replace('\u0301','')); return n/24<d<n/7+1.2
 for f in sys.argv[1:]:
