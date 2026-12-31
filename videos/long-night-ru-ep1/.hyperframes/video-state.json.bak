@@ -267,6 +267,10 @@
     "assets/shots/p1f11a.mp4": {
       "hash": "7b592d77a8dc6efdca740efba4d75b7202f79c28d2fe50a0311c2d7edee300cd",
       "content": "/root/.cache/hyperframes/history/98fa086a-dcf4-4c3d-b020-4c76adf542d6/blobs/7b/7b592d77a8dc6efdca740efba4d75b7202f79c28d2fe50a0311c2d7edee300cd"
+    },
+    "assets/shots/p1f12a.mp4": {
+      "hash": "30f4c28d6bc64a4528e2e52cda6a9c32b54c52f66a970e4bf004b7c75edc99f8",
+      "content": "/root/.cache/hyperframes/history/98fa086a-dcf4-4c3d-b020-4c76adf542d6/blobs/30/30f4c28d6bc64a4528e2e52cda6a9c32b54c52f66a970e4bf004b7c75edc99f8"
     }
   },
   "revisions": {},
@@ -526,9 +530,9 @@
   },
   "renders": {
     "latest": {
-      "id": "4b864bdf-3118-4490-98a4-2ac40585a123",
-      "completedAt": 1793230428414,
-      "output": "/home/user/-/videos/long-night-ru-ep1/renders/the-dimmers-part-1-ru.mp4",
+      "id": "d3e3269a-7683-49d6-a47e-d3a9230b410d",
+      "completedAt": 1798693575302,
+      "output": "/home/user/-/videos/long-night-ru-ep1/renders/raw.mp4",
       "status": "completed",
       "revision": null
     },

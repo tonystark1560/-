@@ -12,7 +12,7 @@ for n in "$@"; do
     [ "$(ls $d/assets/voice/*.wav 2>/dev/null | wc -l)" -ge $lines ] && grep -q VOICE_DONE $d/voice.log 2>/dev/null && break
     ${PY_CB:-/home/user/cb/bin/python} -W ignore _tools/voice_cb.py $d $L > $d/voice.log 2>&1
   done
-  bash _tools/build.sh $d > $d/build.log 2>&1
+  bash _tools/build.sh $d > $d/build.log 2>&1 || { echo "$L PART $n FAILED build" >> heist-pipeline.log; continue; }
   (cd $d && npx hyperframes render --skill=faceless-explainer --quality high --output renders/raw.mp4 > render.log 2>&1)
   # skipped when the render failed, so a stale file is never mixed twice
   if [ -f $d/renders/raw.mp4 ]; then python3 _tools/heist_sfx.py $L $n $d/renders/raw.mp4 $d/renders/$out >> $d/render.log 2>&1 && rm $d/renders/raw.mp4; fi

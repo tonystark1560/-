@@ -8,9 +8,9 @@ for n in "$@"; do
   exec 9> $d/.render.lock; flock 9  # one render of a part at a time
   [ $d/renders/$out -nt $d/voice.log ] && [ $d/renders/$out -nt _tools/dimmers.py ] && continue
   python3 _tools/dimmers.py clips $d $n $L && ${PY_IMG:-/home/user/img/bin/python} -W ignore _tools/art_motion.py $d/assets/shots/jobs.json > $d/shots.log 2>&1 || { echo "$L PART $n FAILED shots" >> dimmers-pipeline.log; continue; }
-  bash _tools/build.sh $d > $d/build.log 2>&1
+  bash _tools/build.sh $d > $d/build.log 2>&1 || { echo "$L PART $n FAILED build" >> dimmers-pipeline.log; continue; }
   rm -f $d/renders/raw.mp4
-  (cd $d && npx hyperframes render --skill=faceless-explainer --quality high --output renders/raw.mp4 > render.log 2>&1)
+  (cd $d && npx hyperframes render --skill=faceless-explainer --quality high --crf 19 --max-bitrate 5M --output renders/raw.mp4 > render.log 2>&1)
   if [ -f $d/renders/raw.mp4 ] && python3 _tools/dimmers_sfx.py $L $n $d $d/renders/raw.mp4 $d/renders/$out >> $d/render.log 2>&1; then rm $d/renders/raw.mp4; echo "$L PART $n DONE" >> dimmers-pipeline.log
   else echo "$L PART $n FAILED render" >> dimmers-pipeline.log; fi
 done

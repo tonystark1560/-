@@ -60,7 +60,7 @@ def shot(j):
     colour = dict(snow=(255, 246, 236), ember=(60, 150, 255), dust=(150, 190, 225), none=(0, 0, 0))[j["look"]]
     vy, vx = np.mgrid[-1:1:H * 1j, -1:1:W * 1j].astype(np.float32)
     vig = np.clip(1.08 - .42 * (vx ** 2 * .8 + vy ** 2 * .7), .35, 1)[..., None]
-    noise = [rng.normal(0, 3.2, (H // 2, W // 2)).astype(np.float32) for _ in range(6)]
+    noise = [rng.normal(0, 1.5, (H // 2, W // 2)).astype(np.float32) for _ in range(6)]
     noise = [cv2.resize(x, (W, H))[..., None] for x in noise]
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264",
                            "-preset", "veryfast", "-crf", "17", "-g", "15", "-pix_fmt", "yuv420p", "-movflags", "+faststart", j["out"]], stdin=subprocess.PIPE)

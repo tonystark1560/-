@@ -4,3 +4,7 @@ videos/long-night-*/assets/shots/
 voice.tmp
 .render.lock
 videos/dimmers-art/*.depth.png
+videos/*/renders/.*hf-transaction*
+videos/*/renders/work-*
+videos/*/renders/raw.mp4
+videos/*/voice.ok

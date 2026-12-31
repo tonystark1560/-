@@ -20,7 +20,7 @@ SHOTS = {
     [("tiny log cabin in vast snowy mountains of Alaska, sun setting behind peaks, purple and orange sky", 0, "snow day")],
     [(f"{COLE} sitting by a glowing wood stove in a log cabin, {BEAR} lying at his feet", 0, "ember")],
     [("old radio with glowing green dial on a wooden table, oil lantern, dark log cabin interior", 0, "dust")],
-    [(f"angry snarling {BEAR}, bared fangs, ears back, side view, staring at a black window at night, dark log cabin, dim orange light", 0, "dust")],
+    [(f"growling {BEAR} with closed mouth, lowered head, ears pinned back, angry staring eyes, hackles up, black frosted window behind, dark log cabin, dim orange light", 0, "dust")],
     [(f"back view of {COLE} with glowing lantern on a cabin porch, empty snow field, black forest", 0, "snow")],
     [("extreme close up of an old oil lantern in a gloved hand, flame bending sideways, black background", 0, "snow")],
     [(f"{DIM}, standing in a row at the edge of orange firelight on snow, black pine forest", 0, "snow")],

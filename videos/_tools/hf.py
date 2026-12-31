@@ -37,13 +37,15 @@ class Project:
         slug, d = self.frames[n]
         fid = f"{n:02d}-{slug}"
         p = f"f{n:02d}"
+        # a timed wrapper around a <video> confuses the frame extractor, so frames with footage get a plain one
+        stage = f'id="{p}-stage" ' if "<video" in html else f'class="clip" id="{p}-stage" data-start="0" data-duration="{d}" data-track-index="1" '
         doc = f"""<template>
 <style>{FONTS}
 #root{{position:absolute;inset:0;width:{self.w}px;height:{self.h}px;overflow:hidden;font-family:'Inter',sans-serif;}}
 {css}</style>
 <div id="root" data-composition-id="{fid}" data-width="{self.w}" data-height="{self.h}">
 <div class="clip" id="{p}-bg" data-start="0" data-duration="{d}" data-track-index="0" style="position:absolute;inset:0;overflow:hidden">{bg_html}</div>
-<div class="clip" id="{p}-stage" data-start="0" data-duration="{d}" data-track-index="1" style="position:absolute;inset:0">{html}</div>
+<div {stage}style="position:absolute;inset:0">{html}</div>
 </div>
 {GSAP}
 <script>

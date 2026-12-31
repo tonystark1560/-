@@ -124,7 +124,7 @@ def build(root, part, lang):
     for n, f in enumerate(frames, 1):
         p, d, js, hud, vids = f"f{n:02d}", P.dur(n), [], [], []
         for k, (name, t0, length, _, _) in enumerate(spans(P, part, n)):
-            vids.append(f'<video id="{p}-v{k}" class="shot" src="assets/shots/{name}.mp4" muted playsinline data-start="{t0:.2f}" data-duration="{length:.2f}" data-track-index="{2 + k}"></video>')
+            vids.append(f'<video id="{p}-v{k}" class="shot clip" src="assets/shots/{name}.mp4" muted playsinline data-start="{t0:.2f}" data-duration="{length:.2f}" data-track-index="{2 + k}"></video>')
             if k:
                 js += flicker(p, t0 - .06, 2, .5)
         hole = any(e[1] in ("shrink", "beam_dim", "lean", "retreat") for e in f.get("ev", []))
