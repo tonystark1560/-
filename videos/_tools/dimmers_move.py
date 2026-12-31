@@ -60,7 +60,7 @@ MOVE = {
 "p4f06a": ("act", f"{COLE.capitalize()} drives a snowmobile through a dark pine forest. He leans into a turn, looks over his shoulder, snow sprays from under the skis, trees rush past."),
 "p4f07a": ("act", "A skinny black shadow creature with glowing eyes and very long arms runs through a snowy pine forest at night towards the viewer, its legs and arms pump, snow flies from under its feet, its head sways."),
 "p4f07b": ("loop", "Deep footprints in fresh snow. Wind blows snow dust over the tracks, a shadow slides over the snow."),
-"p4f08a": ("loop", "Dark silhouettes on a stopped snowmobile in a black snowy forest. The headlight flickers and fades, the riders look around, snow falls."),
+"p4f08a": ("act", "Dark silhouettes on a stopped snowmobile in a black snowy forest. The headlight flickers and fades, the riders look around, snow falls."),
 "p4f09a": ("act", "Close up of gloved hands holding a burning red flare. The hands shake and turn it, red sparks and smoke burst out, snow falls."),
 "p4f09b": ("act", f"Close up of {RUTH} screaming in the dark. Her mouth opens wide, she shakes her head and leans back in terror, her hair moves, snow flies."),
 "p4f10a": ("loop", "An empty wooden sled on a snowy trail in red light. Red smoke drifts between black trees, snow blows over the tracks, the red light pulses."),
@@ -94,6 +94,8 @@ MOVE = {
 
 # clips that go wrong towards the end: the share of the frames worth keeping
 KEEP = {"p2f10a": .64}
+# clips that tell the story only backwards: here the headlight has to die, not to light up
+BACK = {"p4f08a"}
 
 
 def frames(kind, dur):
@@ -104,7 +106,7 @@ def frames(kind, dur):
 if __name__ == "__main__":
     out, durs, dst, only = sys.argv[1], json.load(open(sys.argv[2])), sys.argv[3], sys.argv[4:]
     art = os.path.abspath(os.path.join(os.path.dirname(__file__), "../dimmers-art"))
-    J = {k: dict(img=f"{art}/{k}.jpg", out=f"{out}/{k}.mp4", p=HEAD + a + TAIL, frames=frames(kind, durs[k]), w=416, h=736, seed=1, keep=KEEP.get(k, 1))
+    J = {k: dict(img=f"{art}/{k}.jpg", out=f"{out}/{k}.mp4", p=HEAD + a + TAIL, frames=frames(kind, durs[k]), w=416, h=736, seed=1, keep=KEEP.get(k, 1), back=k in BACK)
          for k, (kind, a) in MOVE.items() if not only or k in only}
     json.dump(J, open(dst, "w"), indent=1)
     print(len(J), "clips,", sum(j["frames"] for j in J.values()), "frames")
