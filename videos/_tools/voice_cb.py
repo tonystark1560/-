@@ -16,7 +16,6 @@ RU = LANG == "ru"
 REF = os.environ.get("REF", "/home/user/f5/ref24.wav" if RU else "") or None
 EXAG, CFG = float(os.environ.get("EXAG", ".55" if RU else ".75")), float(os.environ.get("CFG", ".45" if RU else ".35"))
 TAKES = int(os.environ.get("TAKES", 2))
-FLOOR = .96 if RU else .9  # the English recogniser writes some numbers as digits
 torch.set_num_threads(int(os.environ.get("THREADS", 2)))  # leaves cores for a render running alongside
 torch.set_grad_enabled(False)
 if RU:
@@ -97,14 +96,25 @@ def spell(t):
     ones = "zero one two three four five six seven eight nine ten".split()
     t = re.sub(r"\$(\d+) (million|billion)", r"\1 \2 dollars", t)
     t = re.sub(r"\b(\d+),000\b", r"\1 thousand", t).replace("40", "forty").replace("560", "fivehundredandsixty")
+    for a, b in {"%": " percent", "7th": "seventh", "6th": "sixth", "2018": "twenty eighteen", "2019": "twenty nineteen", "2022": "twenty twenty two"}.items():
+        t = t.replace(a, b)
     return re.sub(r"\b(\d|10)\b", lambda m: ones[int(m[1])], t)
 
 
-def score(n, tw):
-    """0..1 against the spoken text; the line ending counts for half, that is where takes break"""
-    a, b = norm(said[n]), norm(" ".join(w["text"] for w in tw) if RU else spell(" ".join(w["text"] for w in tw)))
-    sim = lambda x, y: difflib.SequenceMatcher(None, x, y, autojunk=False).ratio()
-    return (sim(a, b) + sim(a[-14:], b[-14:])) / 2
+def garbled(n, tw):
+    """words of the line that were not heard as written; near misses of the recogniser are let through"""
+    a = [w for w in map(norm, said[n].split()) if w]
+    b = [w for w in map(norm, (" ".join(w["text"] for w in tw) if RU else spell(" ".join(w["text"] for w in tw))).split()) if w]
+    if difflib.SequenceMatcher(None, "".join(a), "".join(b), autojunk=False).ratio() > .995:
+        return []
+    bad = []
+    for op, i, j, k, m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        x, y = "".join(a[i:j]), "".join(b[k:m])
+        if op == "equal" or {x, y} == {"щас", "сейчас"} or (op == "insert" and len(y) < 3) or (op == "delete" and len(x) < 2):
+            continue
+        if x != y and difflib.SequenceMatcher(None, x, y, autojunk=False).ratio() < (.93 if RU else .6):
+            bad += a[i:j] or b[k:m]
+    return bad
 
 
 def liveliness(n):
@@ -118,22 +128,21 @@ def liveliness(n):
 redo, heard = os.environ.get("REDO"), {}
 for n, _ in lines:
     if redo is None or str(n) in redo.split(","):
-        # keep the liveliest of the takes that say every word
+        # clean words first, then the liveliest take
         best, seed0 = None, int(os.environ.get("SEED", 0))
-        for seed in range(seed0, seed0 + TAKES + 2):
+        for seed in range(seed0, seed0 + TAKES + 4):
             synth(n, seed)
             tw = listen(n)
-            sc, lv = score(n, tw), liveliness(n)
-            rank = (sc >= FLOOR, min(lv, 6.5) if sc >= FLOOR else sc)
+            rank = (-len(garbled(n, tw)), min(liveliness(n), 6.5))
             if best is None or rank > best[0]:
                 best = (rank, tw, open(vpath(n), "rb").read())
-            if best[0][0] and (best[0][1] >= 4.3 or seed >= seed0 + TAKES - 1):
+            if best[0][0] == 0 and (best[0][1] >= 4.3 or seed >= seed0 + TAKES - 1):
                 break
         heard[n] = best[1]
         open(vpath(n), "wb").write(best[2])
     else:
         heard[n] = listen(n)
-    print(n, "score", round(score(n, heard[n]), 2), "live", round(liveliness(n), 1), " ".join(w["text"] for w in heard[n]), flush=True)
+    print(n, "bad", garbled(n, heard[n]), "live", round(liveliness(n), 1), " ".join(w["text"] for w in heard[n]), flush=True)
 
 voices = []
 for n, text in lines:

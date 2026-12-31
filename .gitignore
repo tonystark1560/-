@@ -2,3 +2,4 @@ __pycache__/
 videos/long-night-*/assets/shots/
 *.hold
 voice.tmp
+.render.lock

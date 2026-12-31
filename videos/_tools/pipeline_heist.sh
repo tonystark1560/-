@@ -5,6 +5,7 @@ L=$1; shift
 while [ -z "$NOHOLD" ] && [ -f heist-pipeline.hold ]; do sleep 5; done  # voices still being recorded
 for n in "$@"; do
   if [ $L = en ]; then d=binance-heist-ep$n; out=binance-heist-part-$n.mp4; else d=binance-heist-ru-ep$n; out=binance-heist-part-$n-ru.mp4; fi
+  exec 9> $d/.render.lock; flock 9  # one render of a part at a time
   [ $d/renders/$out -nt $d/voice.log ] && continue  # already rendered with the current narration
   lines=$(grep -c "^## Line" $d/SCRIPT.md)
   for try in 1 2 3; do

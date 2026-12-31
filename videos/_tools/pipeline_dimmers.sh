@@ -5,6 +5,7 @@ cd /home/user/-/videos
 L=$1; shift
 for n in "$@"; do
   if [ $L = en ]; then d=long-night-ep$n; out=the-dimmers-part-$n.mp4; else d=long-night-ru-ep$n; out=the-dimmers-part-$n-ru.mp4; fi
+  exec 9> $d/.render.lock; flock 9  # one render of a part at a time
   [ $d/renders/$out -nt $d/voice.log ] && [ $d/renders/$out -nt _tools/dimmers.py ] && continue
   python3 _tools/dimmers.py clips $d $n $L && ${PY_IMG:-/home/user/img/bin/python} -W ignore _tools/art_motion.py $d/assets/shots/jobs.json > $d/shots.log 2>&1 || { echo "$L PART $n FAILED shots" >> dimmers-pipeline.log; continue; }
   bash _tools/build.sh $d > $d/build.log 2>&1
