@@ -2,12 +2,12 @@
 word timings from GigaAM ctc aligned onto the script words.
 
 usage: voice_ru.py <project_dir>   (run setup_f5.sh once, stress_ru.py after every script change)
-env: RU_REF (reference wav, under 12 s), RU_REF_TEXT (its text with + stresses), RU_SPEED, NFE
+env: RU_REF (reference wav, under 12 s), RU_REF_TEXT (its text with + stresses), RU_SPEED, NFE, CFG, TAKES
      REDO="1,5" keeps the existing wavs except those lines, SEED for the redone ones
 """
 import difflib, json, os, re, subprocess, sys, wave
 
-import librosa, numpy as np, onnx_asr, soundfile as sf, torch
+import librosa, numpy as np, onnx_asr, parselmouth, soundfile as sf, torch
 from f5_tts.infer.utils_infer import infer_process, load_model, load_vocoder
 from f5_tts.model import DiT
 
@@ -16,6 +16,7 @@ S = "/home/user/-/.claude/skills/faceless-explainer/scripts"
 F5 = "/home/user/f5"
 REF, REF_TEXT = os.environ["RU_REF"], os.environ["RU_REF_TEXT"].strip() + " "
 SPEED, NFE = float(os.environ.get("RU_SPEED", "1.15")), int(os.environ.get("NFE", 7))
+CFG, TAKES = float(os.environ.get("CFG", "2.5")), int(os.environ.get("TAKES", 4))
 SR = 24000
 torch.set_num_threads(4)
 torch.set_grad_enabled(False)
@@ -34,12 +35,15 @@ tts.transformer.forward = fast
 asr = onnx_asr.load_model("gigaam-v3-ctc").with_timestamps()
 os.chdir(prj)
 lines = [(int(n), t) for n, t in re.findall(r"## Line (\d+) .*?\n\n    (.+)", open("SCRIPT.md").read())]
-stress = {int(n): t for n, t in json.load(open("stress.json")).items()}
+stress, speed = {}, {}
+for n, t in json.load(open("stress.json")).items():
+    m = re.match(r"@([\d.]+) (.*)", t)
+    speed[int(n)], stress[int(n)] = (float(m[1]), m[2]) if m else (SPEED, t)
 norm = lambda w: re.sub(r"[^а-яёa-z0-9]", "", w.lower()).replace("ё", "е")
 vpath = lambda n: f"assets/voice/{n:02d}.wav"
 
 
-def tighten(x, sr, cap=.35):
+def tighten(x, sr, cap=.5):
     """shorten pauses inside a line to at most cap seconds"""
     iv = librosa.effects.split(x, top_db=32, frame_length=int(.032 * sr), hop_length=int(.008 * sr))
     keep, pos = [], 0
@@ -52,7 +56,7 @@ def tighten(x, sr, cap=.35):
 
 def synth(n, seed=0):
     torch.manual_seed(n * 100 + seed)
-    x, sr, _ = infer_process(REF, REF_TEXT, stress[n], tts, vocoder, nfe_step=NFE, speed=SPEED, device="cpu")
+    x, sr, _ = infer_process(REF, REF_TEXT, stress[n], tts, vocoder, nfe_step=NFE, cfg_strength=CFG, speed=speed[n], device="cpu")
     x = tighten(librosa.effects.trim(np.asarray(x, dtype=float), top_db=38)[0], sr)
     loud = np.sqrt((x[np.abs(x) > .01] ** 2).mean())
     x = np.concatenate([np.zeros(int(.05 * sr)), np.tanh(x * .16 / loud), np.zeros(int(.12 * sr))])
@@ -82,23 +86,33 @@ def score(n, tw):
     return (sim(a, b) + sim(a[-14:], b[-14:])) / 2
 
 
+def liveliness(n):
+    """pitch spread of the line in semitones; a flat read is under 4"""
+    x, sr = sf.read(vpath(n))
+    f = parselmouth.Sound(x, sr).to_pitch_ac(time_step=.01, pitch_floor=60, pitch_ceiling=350).selected_array["frequency"]
+    st = 12 * np.log2(f[f > 0] / np.median(f[f > 0]))
+    return float(st[np.abs(st) < 14].std())
+
+
 redo, heard = os.environ.get("REDO"), {}
 for n, _ in lines:
     if redo is None or str(n) in redo.split(","):
-        best = None
-        for seed in range(int(os.environ.get("SEED", 0)), int(os.environ.get("SEED", 0)) + 5):
+        # keep the liveliest of the takes that say every word
+        best, seed0 = None, int(os.environ.get("SEED", 0))
+        for seed in range(seed0, seed0 + TAKES + 2):
             synth(n, seed)
             tw = listen(n)
-            sc = score(n, tw)
-            if best is None or sc > best[0]:
-                best = (sc, tw, open(vpath(n), "rb").read())
-            if sc >= .96:
+            sc, lv = score(n, tw), liveliness(n)
+            rank = (sc >= .96, min(lv, 6) if sc >= .96 else sc)
+            if best is None or rank > best[0]:
+                best = (rank, tw, open(vpath(n), "rb").read())
+            if best[0][0] and (best[0][1] >= 4.8 or seed >= seed0 + TAKES - 1):
                 break
         heard[n] = best[1]
         open(vpath(n), "wb").write(best[2])
     else:
         heard[n] = listen(n)
-    print(n, "score", round(score(n, heard[n]), 2), " ".join(w["text"] for w in heard[n]), flush=True)
+    print(n, "score", round(score(n, heard[n]), 2), "live", round(liveliness(n), 1), " ".join(w["text"] for w in heard[n]), flush=True)
 voices = []
 for n, text in lines:
     path, tw = vpath(n), heard[n]

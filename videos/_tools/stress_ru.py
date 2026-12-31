@@ -1,6 +1,7 @@
 """Stress marks for Russian narration: SCRIPT.md -> stress.json ({line: text with + before the stressed vowel}).
 
-usage: stress_ru.py <project_dir>...   voice_ru.py speaks stress.json, so fix a wrong stress there by hand or in FIX here
+usage: stress_ru.py <project_dir>...   an existing stress.json is kept
+voice_ru.py speaks stress.json. Direct it there by hand: "..." for a pause, "!" "?!" for a push, "@1.05 " in front for a slower line
 """
 import json, os, re, sys
 
@@ -12,6 +13,8 @@ plain = lambda s: s.replace("+", "")
 acc = RUAccent()
 acc.load(omograph_model_size="turbo3.1", use_dictionary=True, tiny_mode=False)
 for prj in sys.argv[1:]:
+    if os.path.exists(f"{prj}/stress.json"):
+        continue
     names, out = json.load(open(f"{prj}/tts_map.json")), {}
     for n, t in re.findall(r"## Line (\d+) .*?\n\n    (.+)", open(f"{prj}/SCRIPT.md").read()):
         for a, b in names.items():
