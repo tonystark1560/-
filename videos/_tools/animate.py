@@ -1,6 +1,6 @@
 """Painted still -> moving shot: FastWan 2.2 TI2V 5B (Apache-2.0, 3 steps) on the CPU, then a line-art upscaler.
 
-usage: animate.py <jobs.json>      {name: {"img":, "out": x.mp4, "p": prompt, "frames": 33, "w": 448, "h": 800, "seed": 1}}
+usage: animate.py <jobs.json>      {name: {"img":, "out": x.mp4, "p": prompt, "frames": 33, "w": 448, "h": 800, "seed": 1, "keep": 1.0}}
 Stages keep one big model in memory at a time: prompts (UMT5) -> clips (Wan) -> pixels (VAE + Real-ESRGAN animevideo). Finished files are skipped.
 """
 import gc, json, os, subprocess, sys, time
@@ -164,6 +164,7 @@ def pixels():
         lat = torch.load(tmp(j, ".lat.pt")).float() * std + mean
         vid = ((vae.decode(lat.to(DT), return_dict=False)[0].float() + 1) / 2).clamp(0, 1)[0].permute(1, 0, 2, 3) if full else tiny(lat)
         vid = recolour(vid, (picture(j)[0, :, 0] + 1) / 2)[4:]  # the first 4 frames hold the jump from the still
+        vid = vid[:round(len(vid) * j.get("keep", 1))]
         log(k, "decoded", tuple(vid.shape), f"{time.time() - t0:.0f}s")
         ow, oh = j.get("ow", 1080), j.get("oh", 1920)
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{j['w'] * 4}x{j['h'] * 4}", "-r", "24", "-i", "-",

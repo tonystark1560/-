@@ -92,6 +92,10 @@ MOVE = {
 }
 
 
+# clips that go wrong towards the end: the share of the frames worth keeping
+KEEP = {"p2f10a": .64}
+
+
 def frames(kind, dur):
     """clip length: about 8 drawn frames a second of the shot, 4 frames are lost at the head; the model wants 4k + 1"""
     return 33 if kind == "loop" else min(81, max(33, 4 * round((dur * 8 + 4) / 4) + 1))
@@ -100,7 +104,7 @@ def frames(kind, dur):
 if __name__ == "__main__":
     out, durs, dst, only = sys.argv[1], json.load(open(sys.argv[2])), sys.argv[3], sys.argv[4:]
     art = os.path.abspath(os.path.join(os.path.dirname(__file__), "../dimmers-art"))
-    J = {k: dict(img=f"{art}/{k}.jpg", out=f"{out}/{k}.mp4", p=HEAD + a + TAIL, frames=frames(kind, durs[k]), w=416, h=736, seed=1)
+    J = {k: dict(img=f"{art}/{k}.jpg", out=f"{out}/{k}.mp4", p=HEAD + a + TAIL, frames=frames(kind, durs[k]), w=416, h=736, seed=1, keep=KEEP.get(k, 1))
          for k, (kind, a) in MOVE.items() if not only or k in only}
     json.dump(J, open(dst, "w"), indent=1)
     print(len(J), "clips,", sum(j["frames"] for j in J.values()), "frames")
