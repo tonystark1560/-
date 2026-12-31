@@ -308,103 +308,103 @@
   {
    "frame": 4,
    "path": "assets/voice/04.wav",
-   "duration_s": 6.399,
+   "duration_s": 6.527,
    "words": [
     {
      "id": "w0",
      "text": "И",
-     "start": 0.12,
-     "end": 0.307
+     "start": 0,
+     "end": 0.14
     },
     {
      "id": "w1",
      "text": "CZ",
-     "start": 0.307,
-     "end": 0.68
+     "start": 0.14,
+     "end": 0.6
     },
     {
      "id": "w2",
      "text": "на",
-     "start": 0.68,
-     "end": 0.86
+     "start": 0.6,
+     "end": 0.78
     },
     {
      "id": "w3",
      "text": "полном",
-     "start": 0.88,
-     "end": 1.26
+     "start": 0.76,
+     "end": 1.14
     },
     {
      "id": "w4",
      "text": "серьёзе",
-     "start": 1.28,
-     "end": 1.74
+     "start": 1.12,
+     "end": 1.58
     },
     {
      "id": "w5",
      "text": "обсуждает",
-     "start": 1.76,
-     "end": 2.34
+     "start": 1.6,
+     "end": 2.14
     },
     {
      "id": "w6",
      "text": "это",
-     "start": 2.36,
-     "end": 2.58
+     "start": 2.16,
+     "end": 2.38
     },
     {
      "id": "w7",
      "text": "в",
-     "start": 2.56,
-     "end": 2.7
+     "start": 2.4,
+     "end": 2.54
     },
     {
      "id": "w8",
      "text": "прямом",
-     "start": 2.68,
-     "end": 3.1
+     "start": 2.48,
+     "end": 2.9
     },
     {
      "id": "w9",
      "text": "эфире!",
-     "start": 3.08,
-     "end": 3.5
+     "start": 2.92,
+     "end": 3.26
     },
     {
      "id": "w10",
      "text": "С",
-     "start": 3.68,
-     "end": 3.82
+     "start": 3.44,
+     "end": 3.58
     },
     {
      "id": "w11",
      "text": "разработчиками",
-     "start": 3.8,
-     "end": 4.62
+     "start": 3.56,
+     "end": 4.42
     },
     {
      "id": "w12",
      "text": "говорил!",
-     "start": 4.6,
-     "end": 5.02
+     "start": 4.44,
+     "end": 4.9
     },
     {
      "id": "w13",
      "text": "С",
-     "start": 5.16,
-     "end": 5.3
+     "start": 5.0,
+     "end": 5.14
     },
     {
      "id": "w14",
      "text": "майнерами",
-     "start": 5.28,
-     "end": 5.9
+     "start": 5.12,
+     "end": 5.78
     },
     {
      "id": "w15",
      "text": "говорил!",
-     "start": 5.88,
-     "end": 6.3
+     "start": 5.76,
+     "end": 6.22
     }
    ]
   },

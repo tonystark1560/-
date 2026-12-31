@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 7.276s
+- duration: 13.015s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И так аккаунт за аккаунтом! API-ключи — это когда за тебя торгует робот. Коды двухфакторки! Собирали, как покемонов!"

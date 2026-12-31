@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 6.593s
+- duration: 6.718s
 - transition_in: cut
 - status: animated
 - voiceover: "Обычно как? Биржу обчистили, а плачут пользователи! Но в этот раз… случилось чудо!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 7.806s
+- duration: 7.542s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Ещё в восемнадцатом Binance завёл копилку на чёрный день. Называется SAFU! Защитный фонд для пользователей."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 6.700s
+- duration: 7.767s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Всем API-ключам новое правило: торговать можно, выводить нельзя! Роботы… руки прочь от кассы!"

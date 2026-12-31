@@ -330,9 +330,9 @@
   },
   "renders": {
     "latest": {
-      "id": "c1b85f9c-5ee8-48f7-b2ac-eb3d85e3dbd9",
-      "completedAt": 1798672575143,
-      "output": "/home/user/-/videos/binance-heist-ep6/renders/binance-heist-part-6.mp4",
+      "id": "6ee6d009-9a98-4f32-a41e-343098f75bcd",
+      "completedAt": 1798687407533,
+      "output": "/home/user/-/videos/binance-heist-ep6/renders/raw.mp4",
       "status": "completed",
       "revision": null
     },

@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 7.596s
+- duration: 7.575s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Back in 2018, Binance started a piggy bank for a very bad day. It's called SAFU. The Secure Asset Fund for Users!"

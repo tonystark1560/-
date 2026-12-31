@@ -314,115 +314,115 @@
   {
    "frame": 4,
    "path": "assets/voice/04.wav",
-   "duration_s": 6.826,
+   "duration_s": 12.565,
    "words": [
     {
      "id": "w0",
      "text": "И",
      "start": 0.04,
-     "end": 0.13
+     "end": 0.15
     },
     {
      "id": "w1",
      "text": "так",
-     "start": 0.13,
-     "end": 0.4
+     "start": 0.15,
+     "end": 0.48
     },
     {
      "id": "w2",
      "text": "аккаунт",
-     "start": 0.4,
-     "end": 0.86
+     "start": 0.48,
+     "end": 1.02
     },
     {
      "id": "w3",
      "text": "за",
-     "start": 0.84,
-     "end": 1.02
+     "start": 1.0,
+     "end": 1.18
     },
     {
      "id": "w4",
      "text": "аккаунтом!",
-     "start": 0.96,
-     "end": 1.54
+     "start": 1.16,
+     "end": 1.86
     },
     {
      "id": "w5",
      "text": "API-ключи",
-     "start": 1.54,
-     "end": 2.53
+     "start": 1.86,
+     "end": 7.386
     },
     {
      "id": "w6",
      "text": "—",
-     "start": 2.53,
-     "end": 2.64
+     "start": 7.386,
+     "end": 8.0
     },
     {
      "id": "w7",
      "text": "это",
-     "start": 2.64,
-     "end": 2.86
+     "start": 8.0,
+     "end": 8.22
     },
     {
      "id": "w8",
      "text": "когда",
-     "start": 2.84,
-     "end": 3.14
+     "start": 8.2,
+     "end": 8.5
     },
     {
      "id": "w9",
      "text": "за",
-     "start": 3.16,
-     "end": 3.34
+     "start": 8.48,
+     "end": 8.66
     },
     {
      "id": "w10",
      "text": "тебя",
-     "start": 3.28,
-     "end": 3.58
+     "start": 8.64,
+     "end": 8.94
     },
     {
      "id": "w11",
      "text": "торгует",
-     "start": 3.56,
-     "end": 3.98
+     "start": 8.92,
+     "end": 9.38
     },
     {
      "id": "w12",
      "text": "робот.",
-     "start": 3.92,
-     "end": 4.26
+     "start": 9.4,
+     "end": 9.78
     },
     {
      "id": "w13",
      "text": "Коды",
-     "start": 4.26,
-     "end": 4.72
+     "start": 9.84,
+     "end": 10.14
     },
     {
      "id": "w14",
      "text": "двухфакторки!",
-     "start": 4.72,
-     "end": 5.46
+     "start": 10.16,
+     "end": 10.94
     },
     {
      "id": "w15",
      "text": "Собирали,",
-     "start": 5.48,
-     "end": 5.98
+     "start": 10.96,
+     "end": 11.46
     },
     {
      "id": "w16",
      "text": "как",
-     "start": 5.92,
-     "end": 6.18
+     "start": 11.44,
+     "end": 11.66
     },
     {
      "id": "w17",
      "text": "покемонов!",
-     "start": 6.2,
-     "end": 6.7
+     "start": 11.72,
+     "end": 12.3
     }
    ]
   },

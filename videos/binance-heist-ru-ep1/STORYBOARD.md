@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 7.233s
+- duration: 8.262s
 - transition_in: cut
 - status: animated
 - voiceover: "А вы знали, что можно украсть сорок миллионов долларов… одним кликом? Семь тысяч биткоинов! Щёлк — и нету!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 9.175s
+- duration: 9.836s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Седьмое мая две тысячи девятнадцатого. Binance — самая большая криптобиржа на планете! Миллионы людей! Миллиарды в монетах! Ну что может пойти не так?"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 7.948s
+- duration: 8.129s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Почти все монеты дрыхнут в холодных кошельках. Офлайн, не подберёшься! А мелочь на расходы лежит в горячем, онлайн. Ну… как мелочь."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 6.999s
+- duration: 7.724s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И вот, семнадцать пятнадцать. Горячий кошелёк такой: держите! И отправляет семь тысяч семьдесят четыре биткоина!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 5.452s
+- duration: 6.359s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Это два процента всех биткоинов биржи! Одним движением! Люди носки медленнее теряют!"
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 5.452s
+- duration: 6.849s
 - transition_in: crossfade
 - status: animated
 - voiceover: "А охрана? А система безопасности посмотрела и сказала: ну… вроде нормально! Проходите!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 6.967s
+- duration: 7.724s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Binance в панике замораживает всё: и пополнения, и выводы! Миллионы людей смотрят на свои деньги… через стекло!"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 7.767s
+- duration: 8.577s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Потом выходит заявление: хакеры утащили API-ключи, коды двухфакторки, и… возможно, что-то ещё. Возможно? Очень успокоили!"
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 6.433s
+- duration: 8.001s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Но как можно обнести биржу, ни разу её не взломав? Казалось бы, бред! А вот и нет! Часть вторая!"

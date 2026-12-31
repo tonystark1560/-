@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 6.849s
+- duration: 6.977s
 - transition_in: crossfade
 - status: animated
 - voiceover: "И CZ на полном серьёзе обсуждает это в прямом эфире! С разработчиками говорил! С майнерами говорил!"
