@@ -17,7 +17,7 @@ REF = os.environ.get("REF", "/home/user/f5/ref24.wav" if RU else "") or None
 EXAG, CFG = float(os.environ.get("EXAG", ".55" if RU else ".75")), float(os.environ.get("CFG", ".45" if RU else ".35"))
 TAKES = int(os.environ.get("TAKES", 2))
 FLOOR = .96 if RU else .9  # the English recogniser writes some numbers as digits
-torch.set_num_threads(int(os.environ.get("THREADS", len(os.sched_getaffinity(0)))))
+torch.set_num_threads(int(os.environ.get("THREADS", 2)))  # leaves cores for a render running alongside
 torch.set_grad_enabled(False)
 if RU:
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS as Model
