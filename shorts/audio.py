@@ -1,18 +1,13 @@
 # Озвучка + музыка + эффекты. python audio.py out/<id>.json  ->  out/<id>.wav и out/<id>.timing.json
-import json,sys,subprocess,wave,re,numpy as np
-from piper import PiperVoice,SynthesisConfig
+import json,sys,subprocess,wave,hashlib,numpy as np
 SR=44100; f=sys.argv[1]; st=json.load(open(f)); base=f[:-5]
-SLOW,PITCH=float(st.get('tempo',1.12)),0.9      # темп и высота подогнаны под референс
-v=PiperVoice.load('voices/dmitri.onnx'); cfg=SynthesisConfig(noise_scale=.5,noise_w_scale=.35,length_scale=SLOW)
-def tts(s):
-    P=PITCH*(1.06 if re.search('[!?]',s) else 1.0)   # вопросы и восклицания звучат выше
-    a=np.concatenate([np.concatenate([c.audio_float_array,np.zeros(int(c.sample_rate*.06),np.float32)]) for c in v.synthesize(s,cfg)])
-    a=a.astype(np.float32); thr=.004; ix=np.where(np.abs(a)>thr)[0]; a=a[max(0,ix[0]-300):ix[-1]+900]
-    # длинные паузы внутри фразы ужимаем
-    r=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(v.config.sample_rate),'-ac','1','-i','-','-af',
-      f'silenceremove=stop_periods=-1:stop_duration=0.2:stop_threshold=-55dB,rubberband=pitch={P}:formant=preserved,bass=g=3:f=130,treble=g=3:f=5000,aresample={SR}','-f','f32le','-'],input=a.tobytes(),capture_output=True,check=True).stdout
-    x=np.frombuffer(r,np.float32).copy(); return x/np.sqrt((x[np.abs(x)>.01]**2).mean())*.13
-lines=[tts(s['say']) for s in st['shots']]
+SPEED=float(st.get('speed',1.13))
+def tts(s):   # реплика уже озвучена в tts.py; здесь обрезка тишины, темп, лёгкая обработка
+    p=f"{base}.lines/{hashlib.md5(s.encode()).hexdigest()[:12]}.wav"
+    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},silenceremove=start_periods=1:start_threshold=-45dB,silenceremove=stop_periods=-1:stop_duration=0.32:stop_threshold=-45dB,rubberband=tempo={SPEED}:formant=preserved,highpass=f=60,bass=g=2:f=130,treble=g=2:f=6000','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
+    x=np.frombuffer(r,np.float32).copy(); ix=np.where(np.abs(x)>.008)[0]; x=x[max(0,ix[0]-400):ix[-1]+2500]
+    k=min(600,len(x)//4); x[-k:]*=np.linspace(1,0,k); return x/np.sqrt((x[np.abs(x)>.01]**2).mean())*.13
+lines=[tts(s['tts']) for s in st['shots']]
 gap=.10; t=.05; T=[]
 for x,s in zip(lines,st['shots']): d=len(x)/SR+gap+s.get('hold',0); T.append([t,d,len(x)/SR]); t+=d
 total=t+.5; N=int(total*SR); out=np.zeros(N,np.float32); rnd=np.random.default_rng(len(base)*7+sum(map(ord,base)))

@@ -3,3 +3,5 @@ node_modules/
 voices/
 out/
 __pycache__/
+.venv-tts
+voices
