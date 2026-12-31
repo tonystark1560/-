@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 9.539s
+- duration: 7.258s
 - transition_in: cut
 - status: animated
 - voiceover: "Одна транзакция. Семь тысяч биткоинов. Сорок миллионов долларов. Исчезли одним кликом."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 8.983s
+- duration: 8.426s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Большая часть монет спит в холодных кошельках. Офлайн. Недоступно. Но часть живёт в горячем кошельке, онлайн, для выводов."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 6.368s
+- duration: 5.569s
 - transition_in: crossfade
 - status: animated
 - voiceover: "В семнадцать пятнадцать горячий кошелёк отправляет один вывод. Семь тысяч семьдесят четыре биткоина."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 5.569s
+- duration: 5.125s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Система безопасности его не останавливает. Транзакция выглядит совершенно обычной."
