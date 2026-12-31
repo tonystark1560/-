@@ -13,7 +13,7 @@ const ov=createCanvas(W,H);{const c=ov.getContext('2d'),r=L.rng(1);const g=c.cre
 const subs=st.shots.map((s,i)=>{const ws=s.s.split(/\s+/).filter(w=>w!='—'),g=[];let cur=[];const n=a=>a.join(' ').length;
  for(const w of ws){if(cur.length&&(cur.length>=3||n([...cur,w])>19||/[.!?]$/.test(cur.at(-1))||/[:,]$/.test(cur.at(-1))&&n(cur)>5)){g.push(cur);cur=[]}cur.push(w)}g.push(cur);
  const wt=g.map(a=>a.reduce((q,w)=>q+w.length+1.2+(/[.!?:]$/.test(w)?2.6:/,$/.test(w)?1.2:0),0)),S=wt.reduce((a,b)=>a+b);let t=tm.shots[i][0];
- return g.map((a,j)=>{const d=wt[j]/S*tm.shots[i][2],o={t,e:t+d,x:a.join(' ').replace(/[.,«»;]/g,'')};t+=d;return o})});
+ return g.map((a,j)=>{const d=wt[j]/S*tm.shots[i][2],o={t,e:t+d,x:a.join(' ').replace(/\.{3}/g,"…").replace(/[.,«»;]/g,'')};t+=d;return o})});
 subs.forEach(a=>a.at(-1).e+=.12);
 const cv=createCanvas(W,H),c=cv.getContext('2d');
 function frame(T){let i=tm.shots.findIndex(([a,d])=>T<a+d);if(i<0)i=tm.shots.length-1;const s=st.shots[i],[a,d]=tm.shots[i],t=Math.max(0,T-a),p=cl(t/d);

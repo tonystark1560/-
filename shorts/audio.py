@@ -1,10 +1,10 @@
 # Озвучка + музыка + эффекты. python audio.py out/<id>.json  ->  out/<id>.wav и out/<id>.timing.json
 import json,sys,subprocess,wave,hashlib,numpy as np
 SR=44100; f=sys.argv[1]; st=json.load(open(f)); base=f[:-5]
-SPEED=float(st.get('speed',1.13))
+KEY=hashlib.md5(open('voice/narrator.wav','rb').read()).hexdigest(); SPEED=float(st.get('speed',1.17))
 def tts(s):   # реплика уже озвучена в tts.py; здесь обрезка тишины, темп, лёгкая обработка
-    p=f"{base}.lines/{hashlib.md5(s.encode()).hexdigest()[:12]}.wav"
-    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},silenceremove=start_periods=1:start_threshold=-45dB,silenceremove=stop_periods=-1:stop_duration=0.32:stop_threshold=-45dB,rubberband=tempo={SPEED}:formant=preserved,highpass=f=60,bass=g=2:f=130,treble=g=2:f=6000','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
+    p=f"{base}.lines/{hashlib.md5((KEY+s).encode()).hexdigest()[:12]}.wav"
+    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},silenceremove=start_periods=1:start_threshold=-45dB,silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-45dB,rubberband=tempo={SPEED}:formant=preserved,highpass=f=60,bass=g=2:f=130,treble=g=2:f=6000','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
     x=np.frombuffer(r,np.float32).copy(); ix=np.where(np.abs(x)>.008)[0]; x=x[max(0,ix[0]-400):ix[-1]+2500]
     k=min(600,len(x)//4); x[-k:]*=np.linspace(1,0,k); return x/np.sqrt((x[np.abs(x)>.01]**2).mean())*.13
 lines=[tts(s['tts']) for s in st['shots']]

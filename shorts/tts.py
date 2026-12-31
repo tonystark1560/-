@@ -3,13 +3,13 @@
 import json,sys,os,hashlib,time,torch,numpy as np,soundfile as sf
 from qwen_tts import Qwen3TTSModel
 torch.set_num_threads(int(os.environ.get('THREADS','4')))
-REF='Этот врач засунул себе трубку в вену и протолкнул её до самого сердца. А потом пошёл пешком на рентген!'
+REF=open('voice/narrator.txt').read().strip(); KEY=hashlib.md5(open('voice/narrator.wav','rb').read()).hexdigest()
 m=Qwen3TTSModel.from_pretrained('voices/qwen-ru',device_map='cpu',dtype=torch.bfloat16)
 pr=m.create_voice_clone_prompt(ref_audio='voice/narrator.wav',ref_text=REF); B=6
 def good(x,sr,s): d=len(x)/sr; n=len(s.replace('\u0301','')); return n/24<d<n/7+1.2
 for f in sys.argv[1:]:
     o=f[:-5]+'.lines'; os.makedirs(o,exist_ok=True); L=[s['tts'] for s in json.load(open(f))['shots']]; t0=time.time()
-    name=lambda s:f'{o}/{hashlib.md5(s.encode()).hexdigest()[:12]}.wav'
+    name=lambda s:f'{o}/{hashlib.md5((KEY+s).encode()).hexdigest()[:12]}.wav'
     for att in range(4):
         todo=sorted([s for s in dict.fromkeys(L) if not os.path.exists(name(s))],key=len)
         for i in range(0,len(todo),B):
