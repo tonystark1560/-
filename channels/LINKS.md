@@ -1,6 +1,6 @@
 # Готовые ролики
 
-Нажми «скачать» — видео сохранится на телефон. Все 12 серий «Гасителей» обновлены: персонажи двигаются, графика в тёмной сепии. Старые скачанные версии можно удалить. Описания и хэштеги лежат по ссылке под каждым заголовком.
+Нажми «скачать» — видео сохранится на телефон. Все 12 английских роликов переозвучены живым голосом. У «Гасителей» двигаются персонажи и новая графика. Старые скачанные версии можно удалить. Описания и хэштеги лежат по ссылке под каждым заголовком.
 
 ## Гасители · русский
 
@@ -21,12 +21,12 @@
 
 | Часть | Название | Длина | Видео |
 |---|---|---|---|
-| 1 | If your lantern flickers with no wind… 🔦 | 66 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep1/renders/the-dimmers-part-1.mp4) |
-| 2 | Count your matches. Every one. | 52 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep2/renders/the-dimmers-part-2.mp4) |
-| 3 | Fire, not batteries 🔥 | 54 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep3/renders/the-dimmers-part-3.mp4) |
-| 4 | 40 miles in the dark on one headlight | 49 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep4/renders/the-dimmers-part-4.mp4) |
-| 5 | The dog knows the way 🐺 | 58 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep5/renders/the-dimmers-part-5.mp4) |
-| 6 | Finale: Sunrise ☀️ | 62 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep6/renders/the-dimmers-part-6.mp4) |
+| 1 | If your lantern flickers with no wind… 🔦 | 74 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep1/renders/the-dimmers-part-1.mp4) |
+| 2 | Count your matches. Every one. | 55 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep2/renders/the-dimmers-part-2.mp4) |
+| 3 | Fire, not batteries 🔥 | 62 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep3/renders/the-dimmers-part-3.mp4) |
+| 4 | 40 miles in the dark on one headlight | 55 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep4/renders/the-dimmers-part-4.mp4) |
+| 5 | The dog knows the way 🐺 | 63 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep5/renders/the-dimmers-part-5.mp4) |
+| 6 | Finale: Sunrise ☀️ | 70 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/long-night-ep6/renders/the-dimmers-part-6.mp4) |
 
 ## Ограбление Binance · русский
 
@@ -47,9 +47,9 @@
 
 | Часть | Название | Длина | Видео |
 |---|---|---|---|
-| 1 | 7,000 Bitcoin gone in ONE transaction | 59 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep1/renders/binance-heist-part-1.mp4) |
-| 2 | They didn't hack Binance. They hacked YOU. | 57 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep2/renders/binance-heist-part-2.mp4) |
-| 3 | Who pays for a $40M robbery? | 51 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep3/renders/binance-heist-part-3.mp4) |
-| 4 | Binance almost rewrote Bitcoin's history | 55 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep4/renders/binance-heist-part-4.mp4) |
-| 5 | $560M printed out of thin air | 45 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep5/renders/binance-heist-part-5.mp4) |
-| 6 | They stopped the entire blockchain | 53 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep6/renders/binance-heist-part-6.mp4) |
+| 1 | 7,000 Bitcoin gone in ONE transaction | 66 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep1/renders/binance-heist-part-1.mp4) |
+| 2 | They didn't hack Binance. They hacked YOU. | 63 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep2/renders/binance-heist-part-2.mp4) |
+| 3 | Who pays for a $40M robbery? | 59 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep3/renders/binance-heist-part-3.mp4) |
+| 4 | Binance almost rewrote Bitcoin's history | 64 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep4/renders/binance-heist-part-4.mp4) |
+| 5 | $560M printed out of thin air | 53 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep5/renders/binance-heist-part-5.mp4) |
+| 6 | They stopped the entire blockchain | 63 с | [скачать](https://github.com/tonystark1560/-/raw/claude/youtube-channels/videos/binance-heist-ep6/renders/binance-heist-part-6.mp4) |
