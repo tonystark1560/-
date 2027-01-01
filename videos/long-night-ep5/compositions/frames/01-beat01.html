@@ -27,17 +27,17 @@
 .big{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:#FF3B30;text-shadow:0 10px 60px #000;}
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
-<div id="root" data-composition-id="01-beat01" data-width="1080" data-height="1920" data-duration="4.683">
-<div class="clip" id="f01-bg" data-start="0" data-duration="4.683" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f01-stage" style="position:absolute;inset:0"><div id="f01-cam" style="position:absolute;inset:0"><video id="f01-v0" class="shot clip" src="assets/shots/p5f01a.mp4" muted playsinline data-start="0.00" data-duration="4.683" data-track-index="2"></video><div class="glow" id="f01-glow"></div><div class="night" id="f01-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Rule 5</div><div class="row"><div class="ctr" id="f01-c-FLARES">FLARES <b id="f01-cv-FLARES">3</b></div><div class="ctr" id="f01-c-CANDLES">CANDLES <b id="f01-cv-CANDLES">3</b></div></div><div class="card" id="f01-card" style="top:300px">Never chase your dog<br><i>into the dark</i></div></div>
+<div id="root" data-composition-id="01-beat01" data-width="1080" data-height="1920" data-duration="5.546">
+<div class="clip" id="f01-bg" data-start="0" data-duration="5.546" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f01-stage" style="position:absolute;inset:0"><div id="f01-cam" style="position:absolute;inset:0"><video id="f01-v0" class="shot clip" src="assets/shots/p5f01a.mp4" muted playsinline data-start="0.00" data-duration="5.546" data-track-index="2"></video><div class="glow" id="f01-glow"></div><div class="night" id="f01-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Rule 5</div><div class="row"><div class="ctr" id="f01-c-FLARES">FLARES <b id="f01-cv-FLARES">3</b></div><div class="ctr" id="f01-c-CANDLES">CANDLES <b id="f01-cv-CANDLES">3</b></div></div><div class="card" id="f01-card" style="top:300px">Never chase your dog<br><i>into the dark</i></div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.fromTo("#f01-card",{scale:1.5,opacity:0},{scale:1,opacity:1,duration:.28,ease:"power4.in"},0.20);
-tl.to("#f01-cam",{x:14,duration:.05},0.48);tl.to("#f01-cam",{x:-14,duration:.05},0.53);tl.to("#f01-cam",{x:9.799999999999999,duration:.05},0.58);tl.to("#f01-cam",{x:-9.799999999999999,duration:.05},0.63);tl.to("#f01-cam",{x:0,duration:.05},0.68);
+tl.fromTo("#f01-card",{scale:1.5,opacity:0},{scale:1,opacity:1,duration:.28,ease:"power4.in"},0.28);
+tl.to("#f01-cam",{x:14,duration:.05},0.56);tl.to("#f01-cam",{x:-14,duration:.05},0.61);tl.to("#f01-cam",{x:9.799999999999999,duration:.05},0.66);tl.to("#f01-cam",{x:-9.799999999999999,duration:.05},0.71);tl.to("#f01-cam",{x:0,duration:.05},0.76);
 window.__timelines = window.__timelines || {};
 window.__timelines["01-beat01"] = tl;
 })();

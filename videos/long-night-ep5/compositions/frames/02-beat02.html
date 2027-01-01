@@ -27,23 +27,23 @@
 .big{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:#FF3B30;text-shadow:0 10px 60px #000;}
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
-<div id="root" data-composition-id="02-beat02" data-width="1080" data-height="1920" data-duration="5.301">
-<div class="clip" id="f02-bg" data-start="0" data-duration="5.301" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f02-stage" style="position:absolute;inset:0"><div id="f02-cam" style="position:absolute;inset:0"><video id="f02-v0" class="shot clip" src="assets/shots/p5f02a.mp4" muted playsinline data-start="0.00" data-duration="5.301" data-track-index="2"></video><div class="glow" id="f02-glow"></div><div class="night" id="f02-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Mile 21 · Off trail</div><div class="row"><div class="ctr" id="f02-c-FLARES">FLARES <b id="f02-cv-FLARES">3</b></div><div class="ctr" id="f02-c-CANDLES">CANDLES <b id="f02-cv-CANDLES">3</b></div></div><div class="tag " id="f02-tag0" style="top:240px">20 yards of safety</div></div>
+<div id="root" data-composition-id="02-beat02" data-width="1080" data-height="1920" data-duration="5.889">
+<div class="clip" id="f02-bg" data-start="0" data-duration="5.889" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f02-stage" style="position:absolute;inset:0"><div id="f02-cam" style="position:absolute;inset:0"><video id="f02-v0" class="shot clip" src="assets/shots/p5f02a.mp4" muted playsinline data-start="0.00" data-duration="5.889" data-track-index="2"></video><div class="glow" id="f02-glow"></div><div class="night" id="f02-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Mile 21 · Off trail</div><div class="row"><div class="ctr" id="f02-c-FLARES">FLARES <b id="f02-cv-FLARES">3</b></div><div class="ctr" id="f02-c-CANDLES">CANDLES <b id="f02-cv-CANDLES">3</b></div></div><div class="tag " id="f02-tag0" style="top:240px">20 yards of safety</div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.fromTo("#f02-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},1.72);
-tl.to("#f02-cv-FLARES",{color:"#FF3B30",duration:.05},0.12);
-tl.set("#f02-cv-FLARES",{textContent:"2"},0.12);
-tl.fromTo("#f02-c-FLARES",{scale:1.45},{scale:1,duration:.5,ease:"back.out(3)"},0.12);
-tl.set("#f02-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,40,30,.95),rgba(255,40,30,.35) 45%,rgba(255,40,30,0) 75%)"},0.12);
-tl.fromTo("#f02-glow",{opacity:0},{opacity:0.75,duration:.09},0.12);
-tl.to("#f02-glow",{opacity:0.22,duration:0.9},0.22);
-tl.to("#f02-cam",{x:16,duration:.05},0.12);tl.to("#f02-cam",{x:-16,duration:.05},0.17);tl.to("#f02-cam",{x:11.2,duration:.05},0.22);tl.to("#f02-cam",{x:-11.2,duration:.05},0.27);tl.to("#f02-cam",{x:0,duration:.05},0.32);
+tl.fromTo("#f02-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},2.18);
+tl.to("#f02-cv-FLARES",{color:"#FF3B30",duration:.05},0.28);
+tl.set("#f02-cv-FLARES",{textContent:"2"},0.28);
+tl.fromTo("#f02-c-FLARES",{scale:1.45},{scale:1,duration:.5,ease:"back.out(3)"},0.28);
+tl.set("#f02-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,40,30,.95),rgba(255,40,30,.35) 45%,rgba(255,40,30,0) 75%)"},0.28);
+tl.fromTo("#f02-glow",{opacity:0},{opacity:0.75,duration:.09},0.28);
+tl.to("#f02-glow",{opacity:0.22,duration:0.9},0.38);
+tl.to("#f02-cam",{x:16,duration:.05},0.28);tl.to("#f02-cam",{x:-16,duration:.05},0.33);tl.to("#f02-cam",{x:11.2,duration:.05},0.38);tl.to("#f02-cam",{x:-11.2,duration:.05},0.43);tl.to("#f02-cam",{x:0,duration:.05},0.48);
 window.__timelines = window.__timelines || {};
 window.__timelines["02-beat02"] = tl;
 })();
