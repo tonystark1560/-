@@ -29,15 +29,13 @@
 </style>
 <div id="root" data-composition-id="11-beat11" data-width="1080" data-height="1920">
 <div class="clip" id="f11-bg" data-start="0" data-duration="1.655" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f11-stage" style="position:absolute;inset:0"><div id="f11-cam" style="position:absolute;inset:0"><video id="f11-v0" class="shot clip" src="assets/shots/p2f11a.mp4" muted playsinline data-start="0.00" data-duration="0.80" data-track-index="2"></video><video id="f11-v1" class="shot clip" src="assets/shots/p2f11b.mp4" muted playsinline data-start="0.80" data-duration="0.85" data-track-index="3"></video><div class="glow" id="f11-glow"></div><div class="hole" id="f11-hole" style="opacity:0;transform:scale(1.5)"></div><div class="night" id="f11-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Ruth's cabin · 10:44 PM</div><div class="row"><div class="ctr" id="f11-c-MATCHES">MATCHES <b id="f11-cv-MATCHES">23</b></div><div class="ctr" id="f11-c-OIL">OIL <b id="f11-cv-OIL">4L</b></div><div class="ctr" id="f11-c-FLARES">FLARES <b id="f11-cv-FLARES">4</b></div><div class="ctr" id="f11-c-BATTERY">BATTERY <b id="f11-cv-BATTERY">2</b></div><div class="ctr" id="f11-c-CANDLES">CANDLES <b id="f11-cv-CANDLES">4</b></div></div></div>
+<div id="f11-stage" style="position:absolute;inset:0"><div id="f11-cam" style="position:absolute;inset:0"><video id="f11-v0" class="shot clip" src="assets/shots/p2f11a.mp4" muted playsinline data-start="0.00" data-duration="1.66" data-track-index="2"></video><div class="glow" id="f11-glow"></div><div class="hole" id="f11-hole" style="opacity:0;transform:scale(1.5)"></div><div class="night" id="f11-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Ruth's cabin · 10:44 PM</div><div class="row"><div class="ctr" id="f11-c-MATCHES">MATCHES <b id="f11-cv-MATCHES">23</b></div><div class="ctr" id="f11-c-OIL">OIL <b id="f11-cv-OIL">4L</b></div><div class="ctr" id="f11-c-FLARES">FLARES <b id="f11-cv-FLARES">4</b></div><div class="ctr" id="f11-c-BATTERY">BATTERY <b id="f11-cv-BATTERY">2</b></div><div class="ctr" id="f11-c-CANDLES">CANDLES <b id="f11-cv-CANDLES">4</b></div></div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.to("#f11-night",{opacity:0.5,duration:.06},0.74);
-tl.to("#f11-night",{opacity:0.0,duration:.06},0.83);
 tl.set("#f11-hole",{scale:1.5,opacity:0},0);
 tl.to("#f11-night",{opacity:0.62,duration:0.3},0.68);
 tl.to("#f11-cv-CANDLES",{color:"#FF3B30",duration:.05},0.68);
