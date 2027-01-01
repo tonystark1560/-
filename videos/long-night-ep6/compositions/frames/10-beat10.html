@@ -27,19 +27,19 @@
 .big{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:#FF3B30;text-shadow:0 10px 60px #000;}
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
-<div id="root" data-composition-id="10-beat10" data-width="1080" data-height="1920" data-duration="5.515">
-<div class="clip" id="f10-bg" data-start="0" data-duration="5.515" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f10-stage" style="position:absolute;inset:0"><div id="f10-cam" style="position:absolute;inset:0"><video id="f10-v0" class="shot clip" src="assets/shots/p6f10a.mp4" muted playsinline data-start="0.00" data-duration="5.515" data-track-index="2"></video><div class="glow" id="f10-glow"></div><div class="night" id="f10-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Horizon · 5:49 AM</div><div class="row"><div class="ctr" id="f10-c-FLARES">FLARES <b id="f10-cv-FLARES">1</b></div><div class="ctr" id="f10-c-CANDLES">CANDLES <b id="f10-cv-CANDLES">3</b></div><div class="ctr" id="f10-c-FUEL">FUEL <b id="f10-cv-FUEL">20 MIN</b></div></div><div class="tag gold" id="f10-tag0" style="top:240px">First sunrise in 64 days</div></div>
+<div id="root" data-composition-id="10-beat10" data-width="1080" data-height="1920" data-duration="5.823">
+<div class="clip" id="f10-bg" data-start="0" data-duration="5.823" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f10-stage" style="position:absolute;inset:0"><div id="f10-cam" style="position:absolute;inset:0"><video id="f10-v0" class="shot clip" src="assets/shots/p6f10a.mp4" muted playsinline data-start="0.00" data-duration="5.823" data-track-index="2"></video><div class="glow" id="f10-glow"></div><div class="night" id="f10-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Horizon · 5:49 AM</div><div class="row"><div class="ctr" id="f10-c-FLARES">FLARES <b id="f10-cv-FLARES">1</b></div><div class="ctr" id="f10-c-CANDLES">CANDLES <b id="f10-cv-CANDLES">3</b></div><div class="ctr" id="f10-c-FUEL">FUEL <b id="f10-cv-FUEL">20 MIN</b></div></div><div class="tag gold" id="f10-tag0" style="top:240px">First sunrise in 64 days</div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.fromTo("#f10-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},2.68);
-tl.set("#f10-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,205,110,.95),rgba(255,205,110,.35) 45%,rgba(255,205,110,0) 75%)"},1.32);
-tl.fromTo("#f10-glow",{opacity:0},{opacity:0.5,duration:.09},1.32);
-tl.to("#f10-glow",{opacity:0.12,duration:1.4},1.42);
+tl.fromTo("#f10-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},2.76);
+tl.set("#f10-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,205,110,.95),rgba(255,205,110,.35) 45%,rgba(255,205,110,0) 75%)"},1.40);
+tl.fromTo("#f10-glow",{opacity:0},{opacity:0.5,duration:.09},1.40);
+tl.to("#f10-glow",{opacity:0.12,duration:1.4},1.50);
 window.__timelines = window.__timelines || {};
 window.__timelines["10-beat10"] = tl;
 })();

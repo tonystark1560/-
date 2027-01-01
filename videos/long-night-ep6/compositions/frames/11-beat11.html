@@ -27,20 +27,20 @@
 .big{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:#FF3B30;text-shadow:0 10px 60px #000;}
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
-<div id="root" data-composition-id="11-beat11" data-width="1080" data-height="1920" data-duration="5.259">
-<div class="clip" id="f11-bg" data-start="0" data-duration="5.259" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f11-stage" style="position:absolute;inset:0"><div id="f11-cam" style="position:absolute;inset:0"><video id="f11-v0" class="shot clip" src="assets/shots/p6f11a.mp4" muted playsinline data-start="0.00" data-duration="5.259" data-track-index="2"></video><div class="glow" id="f11-glow"></div><div class="night" id="f11-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Kettle Creek · Sunrise</div><div class="row"><div class="ctr" id="f11-c-FLARES">FLARES <b id="f11-cv-FLARES">1</b></div><div class="ctr" id="f11-c-CANDLES">CANDLES <b id="f11-cv-CANDLES">3</b></div><div class="ctr" id="f11-c-FUEL">FUEL <b id="f11-cv-FUEL">20 MIN</b></div></div><div class="tag " id="f11-tag0" style="top:240px">They burn</div></div>
+<div id="root" data-composition-id="11-beat11" data-width="1080" data-height="1920" data-duration="6.347">
+<div class="clip" id="f11-bg" data-start="0" data-duration="6.347" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f11-stage" style="position:absolute;inset:0"><div id="f11-cam" style="position:absolute;inset:0"><video id="f11-v0" class="shot clip" src="assets/shots/p6f11a.mp4" muted playsinline data-start="0.00" data-duration="6.347" data-track-index="2"></video><div class="glow" id="f11-glow"></div><div class="night" id="f11-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Kettle Creek · Sunrise</div><div class="row"><div class="ctr" id="f11-c-FLARES">FLARES <b id="f11-cv-FLARES">1</b></div><div class="ctr" id="f11-c-CANDLES">CANDLES <b id="f11-cv-CANDLES">3</b></div><div class="ctr" id="f11-c-FUEL">FUEL <b id="f11-cv-FUEL">20 MIN</b></div></div><div class="tag " id="f11-tag0" style="top:240px">They burn</div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.fromTo("#f11-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},2.76);
-tl.set("#f11-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,205,110,.95),rgba(255,205,110,.35) 45%,rgba(255,205,110,0) 75%)"},2.76);
-tl.fromTo("#f11-glow",{opacity:0},{opacity:0.85,duration:.09},2.76);
-tl.to("#f11-glow",{opacity:0.35,duration:1.6},2.86);
-tl.to("#f11-cam",{x:6,duration:.05},0.52);tl.to("#f11-cam",{x:-6,duration:.05},0.57);tl.to("#f11-cam",{x:4.199999999999999,duration:.05},0.62);tl.to("#f11-cam",{x:-4.199999999999999,duration:.05},0.67);tl.to("#f11-cam",{x:0,duration:.05},0.72);
+tl.fromTo("#f11-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},3.64);
+tl.set("#f11-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,205,110,.95),rgba(255,205,110,.35) 45%,rgba(255,205,110,0) 75%)"},3.64);
+tl.fromTo("#f11-glow",{opacity:0},{opacity:0.85,duration:.09},3.64);
+tl.to("#f11-glow",{opacity:0.35,duration:1.6},3.74);
+tl.to("#f11-cam",{x:6,duration:.05},0.68);tl.to("#f11-cam",{x:-6,duration:.05},0.73);tl.to("#f11-cam",{x:4.199999999999999,duration:.05},0.78);tl.to("#f11-cam",{x:-4.199999999999999,duration:.05},0.83);tl.to("#f11-cam",{x:0,duration:.05},0.88);
 window.__timelines = window.__timelines || {};
 window.__timelines["11-beat11"] = tl;
 })();
