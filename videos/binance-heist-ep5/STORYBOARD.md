@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 6.081s
+- duration: 8.129s
 - transition_in: cut
 - status: animated
 - voiceover: "October 6th, 2022. A new thief! And this one doesn't steal money. Please, that's so last century! This one… prints it!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 7.639s
+- duration: 7.507s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Binance has its own blockchain, BNB Chain. And a bridge that moves coins between two chains. Remember that bridge. You'll need it!"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 5.036s
+- duration: 6.273s
 - transition_in: crossfade
 - status: animated
 - voiceover: "The bridge works like a vending machine! Show it proof that you paid, and it releases your coins on the other side!"
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 4.695s
+- duration: 6.369s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And then a hacker spots a flaw: the bridge checks those proofs… sort of. With one eye closed!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 6.145s
+- duration: 6.977s
 - transition_in: crossfade
 - status: animated
 - voiceover: "So the hacker forges a proof. The bridge believes it! Oh, looks great! And mints a million BNB! Out of thin air!"
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 4.588s
+- duration: 5.453s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Think that was enough? Ha! Let's do it again! Another fake proof… another million!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 5.932s
+- duration: 6.743s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Two million BNB! That's more than five hundred and sixty million dollars! Without leaving the chair!"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 5.292s
+- duration: 5.718s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Now just one tiny detail: getting it all out before anyone notices! Think it worked? Part six!"
