@@ -41,8 +41,7 @@ SHOTS = {
     [(f"close up portrait of one {RUTH}, whispering, scared, candle light, black window behind", 0, "ember")],
     [("four half burned candles on wooden floor, dark room, close up", 0, "ember")],
     [(f"{BEAR} whining, ears down, candles on floor, tall black shadow in dark corner", 0, "ember")],
-    [("one candle flame bending sideways, dark room, thin black shadow hand reaching to it", 0, "ember"),
-     ("extinguished candle with rising smoke, darkness, black shadow hand", "out", "dust")]],
+    [("extinguished candle with rising smoke, darkness", 0, "dust")]],
 3: [
     [(f"{ONE}, glowing eyes, stepping out of the darkest corner of a log cabin room, one candle on the floor", 0, "dust")],
     [(f"{COLE} setting curtains on fire, bright flames, dark cabin interior", 0, "ember")],

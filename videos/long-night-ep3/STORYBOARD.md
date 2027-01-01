@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Beat01
 
 - scene: see .hyperframes/gen.py
-- duration: 4.289s
+- duration: 4.737s
 - transition_in: cut
 - status: animated
 - voiceover: "When the candle dies, the room gets colder. And the corner of the cabin gets closer."
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Beat02
 
 - scene: see .hyperframes/gen.py
-- duration: 4.417s
+- duration: 5.044s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Cole doesn't think. He rips down the curtains, soaks them in lamp oil, and lights them."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Beat03
 
 - scene: see .hyperframes/gen.py
-- duration: 5.591s
+- duration: 5.137s
 - transition_in: crossfade
 - status: animated
 - voiceover: "The flames roar. The dark in the corner shrieks, a sound like ice cracking across a lake."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Beat04
 
 - scene: see .hyperframes/gen.py
-- duration: 4.609s
+- duration: 5.315s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Rule three: they hate fire more than anything. Real flame. Not batteries."
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Beat05
 
 - scene: see .hyperframes/gen.py
-- duration: 5.079s
+- duration: 5.687s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Ruth grabs her coat. Your cabin has a generator? Cole nods. Then we go. Now."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Beat06
 
 - scene: see .hyperframes/gen.py
-- duration: 6.124s
+- duration: 6.182s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Three miles. One torch. Four flares. And a husky running ahead, barking at every shadow that moves."
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Beat07
 
 - scene: see .hyperframes/gen.py
-- duration: 6.593s
+- duration: 7.645s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Halfway home, Bear stops dead. Cole lifts the torch. The trail ahead is pitch black. The shadows are lying across it like a wall."
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Beat08
 
 - scene: see .hyperframes/gen.py
-- duration: 4.204s
+- duration: 5.203s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Cole fires a flare straight into it. The wall splits open. They run through the gap."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Beat09
 
 - scene: see .hyperframes/gen.py
-- duration: 5.207s
+- duration: 6.349s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Back at the cabin, Cole yanks the generator cord. It coughs. Then roars. Floodlights snap on."
@@ -90,7 +90,7 @@ music: none
 ## Frame 10 — Beat10
 
 - scene: see .hyperframes/gen.py
-- duration: 5.676s
+- duration: 8.529s
 - transition_in: crossfade
 - status: animated
 - voiceover: "For the first time in days, Ruth laughs. Then Cole smells it. Gasoline. The fuel line is leaking."
@@ -99,7 +99,7 @@ music: none
 ## Frame 11 — Beat11
 
 - scene: see .hyperframes/gen.py
-- duration: 2.241s
+- duration: 2.166s
 - transition_in: crossfade
 - status: animated
 - voiceover: "The gauge reads six hours."

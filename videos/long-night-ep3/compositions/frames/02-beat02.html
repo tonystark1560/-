@@ -27,22 +27,22 @@
 .big{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:#FF3B30;text-shadow:0 10px 60px #000;}
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
-<div id="root" data-composition-id="02-beat02" data-width="1080" data-height="1920" data-duration="4.917">
-<div class="clip" id="f02-bg" data-start="0" data-duration="4.917" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f02-stage" style="position:absolute;inset:0"><div id="f02-cam" style="position:absolute;inset:0"><video id="f02-v0" class="shot clip" src="assets/shots/p3f02a.mp4" muted playsinline data-start="0.00" data-duration="4.917" data-track-index="2"></video><div class="glow" id="f02-glow"></div><div class="night" id="f02-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Ruth's cabin · 10:45 PM</div><div class="row"><div class="ctr" id="f02-c-FLARES">FLARES <b id="f02-cv-FLARES">4</b></div><div class="ctr" id="f02-c-OIL">OIL <b id="f02-cv-OIL">4L</b></div><div class="ctr" id="f02-c-CANDLES">CANDLES <b id="f02-cv-CANDLES">3</b></div></div></div>
+<div id="root" data-composition-id="02-beat02" data-width="1080" data-height="1920" data-duration="5.544">
+<div class="clip" id="f02-bg" data-start="0" data-duration="5.544" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f02-stage" style="position:absolute;inset:0"><div id="f02-cam" style="position:absolute;inset:0"><video id="f02-v0" class="shot clip" src="assets/shots/p3f02a.mp4" muted playsinline data-start="0.00" data-duration="5.544" data-track-index="2"></video><div class="glow" id="f02-glow"></div><div class="night" id="f02-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Ruth's cabin · 10:45 PM</div><div class="row"><div class="ctr" id="f02-c-FLARES">FLARES <b id="f02-cv-FLARES">4</b></div><div class="ctr" id="f02-c-OIL">OIL <b id="f02-cv-OIL">4L</b></div><div class="ctr" id="f02-c-CANDLES">CANDLES <b id="f02-cv-CANDLES">3</b></div></div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.set("#f02-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,120,30,.95),rgba(255,120,30,.35) 45%,rgba(255,120,30,0) 75%)"},3.24);
-tl.fromTo("#f02-glow",{opacity:0},{opacity:0.75,duration:.09},3.24);
-tl.to("#f02-glow",{opacity:0.22,duration:0.9},3.34);
-tl.to("#f02-cam",{x:12,duration:.05},3.24);tl.to("#f02-cam",{x:-12,duration:.05},3.29);tl.to("#f02-cam",{x:8.399999999999999,duration:.05},3.34);tl.to("#f02-cam",{x:-8.399999999999999,duration:.05},3.39);tl.to("#f02-cam",{x:0,duration:.05},3.44);
-tl.to("#f02-cv-OIL",{color:"#FF3B30",duration:.05},2.60);
-tl.set("#f02-cv-OIL",{textContent:"3L"},2.60);
-tl.fromTo("#f02-c-OIL",{scale:1.45},{scale:1,duration:.5,ease:"back.out(3)"},2.60);
+tl.set("#f02-glow",{background:"radial-gradient(circle at 50% 46%,rgba(255,120,30,.95),rgba(255,120,30,.35) 45%,rgba(255,120,30,0) 75%)"},3.80);
+tl.fromTo("#f02-glow",{opacity:0},{opacity:0.75,duration:.09},3.80);
+tl.to("#f02-glow",{opacity:0.22,duration:0.9},3.90);
+tl.to("#f02-cam",{x:12,duration:.05},3.80);tl.to("#f02-cam",{x:-12,duration:.05},3.85);tl.to("#f02-cam",{x:8.399999999999999,duration:.05},3.90);tl.to("#f02-cam",{x:-8.399999999999999,duration:.05},3.95);tl.to("#f02-cam",{x:0,duration:.05},4.00);
+tl.to("#f02-cv-OIL",{color:"#FF3B30",duration:.05},3.00);
+tl.set("#f02-cv-OIL",{textContent:"3L"},3.00);
+tl.fromTo("#f02-c-OIL",{scale:1.45},{scale:1,duration:.5,ease:"back.out(3)"},3.00);
 window.__timelines = window.__timelines || {};
 window.__timelines["02-beat02"] = tl;
 })();
