@@ -5,7 +5,7 @@
   {
    "frame": 1,
    "path": "assets/voice/01.wav",
-   "duration_s": 5.311,
+   "duration_s": 6.486,
    "words": [
     {
      "id": "w0",
@@ -16,99 +16,99 @@
     {
      "id": "w1",
      "text": "idea",
-     "start": 0.2,
-     "end": 0.42
+     "start": 0.28,
+     "end": 0.58
     },
     {
      "id": "w2",
      "text": "was",
-     "start": 0.44,
-     "end": 0.58
-    },
-    {
-     "id": "w3",
-     "text": "called",
      "start": 0.6,
      "end": 0.74
     },
     {
-     "id": "w4",
-     "text": "a",
+     "id": "w3",
+     "text": "called",
      "start": 0.76,
      "end": 0.9
     },
     {
+     "id": "w4",
+     "text": "a",
+     "start": 1.0,
+     "end": 1.14
+    },
+    {
      "id": "w5",
      "text": "rollback!",
-     "start": 0.92,
-     "end": 1.62
+     "start": 1.24,
+     "end": 1.94
     },
     {
      "id": "w6",
      "text": "Take",
-     "start": 1.64,
-     "end": 1.86
+     "start": 2.04,
+     "end": 2.26
     },
     {
      "id": "w7",
      "text": "Bitcoin's",
-     "start": 1.8,
-     "end": 2.42
+     "start": 2.2,
+     "end": 2.82
     },
     {
      "id": "w8",
      "text": "history,",
-     "start": 2.36,
-     "end": 2.74
+     "start": 2.76,
+     "end": 3.14
     },
     {
      "id": "w9",
      "text": "erase",
-     "start": 2.84,
-     "end": 3.06
+     "start": 3.24,
+     "end": 3.54
     },
     {
      "id": "w10",
      "text": "a",
-     "start": 3.08,
-     "end": 3.22
+     "start": 3.56,
+     "end": 3.7
     },
     {
      "id": "w11",
      "text": "page,",
-     "start": 3.16,
-     "end": 3.54
+     "start": 3.72,
+     "end": 4.18
     },
     {
      "id": "w12",
      "text": "and…",
-     "start": 3.48,
-     "end": 3.62
+     "start": 4.28,
+     "end": 4.42
     },
     {
      "id": "w13",
      "text": "oops!",
-     "start": 3.88,
-     "end": 4.42
+     "start": 4.84,
+     "end": 5.46
     },
     {
      "id": "w14",
      "text": "What",
-     "start": 4.44,
-     "end": 4.58
+     "start": 5.48,
+     "end": 5.62
     },
     {
      "id": "w15",
      "text": "robbery?",
-     "start": 4.68,
-     "end": 5.22
+     "start": 5.8,
+     "end": 6.34
     }
    ]
   },
   {
    "frame": 2,
    "path": "assets/voice/02.wav",
-   "duration_s": 6.741,
+   "duration_s": 7.783,
    "words": [
     {
      "id": "w0",
@@ -120,49 +120,49 @@
      "id": "w1",
      "text": "Bitcoin",
      "start": 0.52,
-     "end": 1.06
+     "end": 0.98
     },
     {
      "id": "w2",
      "text": "is",
-     "start": 1.08,
-     "end": 1.22
+     "start": 1.0,
+     "end": 1.14
     },
     {
      "id": "w3",
      "text": "a",
-     "start": 1.16,
-     "end": 1.3
+     "start": 1.08,
+     "end": 1.22
     },
     {
      "id": "w4",
      "text": "chain",
-     "start": 1.24,
-     "end": 1.54
+     "start": 1.16,
+     "end": 1.46
     },
     {
      "id": "w5",
      "text": "of",
-     "start": 1.48,
-     "end": 1.62
+     "start": 1.4,
+     "end": 1.54
     },
     {
      "id": "w6",
      "text": "blocks.",
-     "start": 1.64,
-     "end": 2.02
+     "start": 1.48,
+     "end": 1.94
     },
     {
      "id": "w7",
      "text": "Every",
-     "start": 2.04,
-     "end": 2.26
+     "start": 1.96,
+     "end": 2.18
     },
     {
      "id": "w8",
      "text": "new",
-     "start": 2.28,
-     "end": 2.42
+     "start": 2.2,
+     "end": 2.34
     },
     {
      "id": "w9",
@@ -197,20 +197,20 @@
     {
      "id": "w14",
      "text": "in",
-     "start": 3.56,
-     "end": 3.7
+     "start": 3.48,
+     "end": 3.62
     },
     {
      "id": "w15",
      "text": "place.",
-     "start": 3.72,
-     "end": 4.02
+     "start": 3.64,
+     "end": 3.94
     },
     {
      "id": "w16",
      "text": "It's",
      "start": 4.04,
-     "end": 4.42
+     "end": 4.34
     },
     {
      "id": "w17",
@@ -221,57 +221,57 @@
     {
      "id": "w18",
      "text": "Jenga:",
-     "start": 4.42,
-     "end": 5.16
+     "start": 4.52,
+     "end": 5.3
     },
     {
      "id": "w19",
      "text": "pull",
-     "start": 5.16,
-     "end": 5.38
+     "start": 5.32,
+     "end": 5.54
     },
     {
      "id": "w20",
      "text": "one",
-     "start": 5.32,
-     "end": 5.46
+     "start": 5.64,
+     "end": 5.78
     },
     {
      "id": "w21",
      "text": "from",
-     "start": 5.48,
-     "end": 5.62
+     "start": 5.8,
+     "end": 5.94
     },
     {
      "id": "w22",
      "text": "the",
-     "start": 5.56,
-     "end": 5.7
-    },
-    {
-     "id": "w23",
-     "text": "bottom…",
-     "start": 5.64,
-     "end": 6.02
-    },
-    {
-     "id": "w24",
-     "text": "and",
      "start": 5.96,
      "end": 6.1
     },
     {
+     "id": "w23",
+     "text": "bottom…",
+     "start": 6.12,
+     "end": 6.5
+    },
+    {
+     "id": "w24",
+     "text": "and",
+     "start": 6.76,
+     "end": 6.9
+    },
+    {
      "id": "w25",
      "text": "boom!",
-     "start": 6.12,
-     "end": 6.58
+     "start": 7.16,
+     "end": 7.62
     }
    ]
   },
   {
    "frame": 3,
    "path": "assets/voice/03.wav",
-   "duration_s": 5.482,
+   "duration_s": 6.175,
    "words": [
     {
      "id": "w0",
@@ -283,134 +283,134 @@
      "id": "w1",
      "text": "erase",
      "start": 0.28,
-     "end": 0.5
+     "end": 0.58
     },
     {
      "id": "w2",
      "text": "the",
-     "start": 0.52,
-     "end": 0.66
+     "start": 0.6,
+     "end": 0.74
     },
     {
      "id": "w3",
      "text": "theft,",
-     "start": 0.6,
-     "end": 0.98
+     "start": 0.68,
+     "end": 1.22
     },
     {
      "id": "w4",
      "text": "miners",
-     "start": 1.0,
-     "end": 1.3
+     "start": 1.24,
+     "end": 1.62
     },
     {
      "id": "w5",
      "text": "would",
-     "start": 1.4,
-     "end": 1.54
+     "start": 1.64,
+     "end": 1.78
     },
     {
      "id": "w6",
      "text": "have",
-     "start": 1.48,
-     "end": 1.62
+     "start": 1.8,
+     "end": 1.94
     },
     {
      "id": "w7",
      "text": "to",
-     "start": 1.56,
-     "end": 1.7
+     "start": 1.88,
+     "end": 2.02
     },
     {
      "id": "w8",
      "text": "rebuild",
-     "start": 1.72,
-     "end": 2.18
+     "start": 2.04,
+     "end": 2.5
     },
     {
      "id": "w9",
      "text": "the",
-     "start": 2.12,
-     "end": 2.26
-    },
-    {
-     "id": "w10",
-     "text": "chain,",
-     "start": 2.2,
-     "end": 2.5
-    },
-    {
-     "id": "w11",
-     "text": "and",
      "start": 2.52,
      "end": 2.66
     },
     {
+     "id": "w10",
+     "text": "chain,",
+     "start": 2.68,
+     "end": 2.98
+    },
+    {
+     "id": "w11",
+     "text": "and",
+     "start": 3.16,
+     "end": 3.3
+    },
+    {
      "id": "w12",
      "text": "then",
-     "start": 2.6,
-     "end": 2.74
+     "start": 3.32,
+     "end": 3.46
     },
     {
      "id": "w13",
      "text": "outrun",
-     "start": 2.76,
-     "end": 3.22
-    },
-    {
-     "id": "w14",
-     "text": "the",
-     "start": 3.24,
-     "end": 3.38
-    },
-    {
-     "id": "w15",
-     "text": "entire",
-     "start": 3.32,
-     "end": 3.62
-    },
-    {
-     "id": "w16",
-     "text": "rest",
-     "start": 3.64,
-     "end": 3.86
-    },
-    {
-     "id": "w17",
-     "text": "of",
-     "start": 3.8,
+     "start": 3.48,
      "end": 3.94
     },
     {
-     "id": "w18",
+     "id": "w14",
      "text": "the",
      "start": 3.96,
      "end": 4.1
     },
     {
+     "id": "w15",
+     "text": "entire",
+     "start": 4.04,
+     "end": 4.34
+    },
+    {
+     "id": "w16",
+     "text": "rest",
+     "start": 4.44,
+     "end": 4.66
+    },
+    {
+     "id": "w17",
+     "text": "of",
+     "start": 4.6,
+     "end": 4.74
+    },
+    {
+     "id": "w18",
+     "text": "the",
+     "start": 4.76,
+     "end": 4.9
+    },
+    {
      "id": "w19",
      "text": "network!",
-     "start": 4.04,
-     "end": 4.58
+     "start": 4.84,
+     "end": 5.38
     },
     {
      "id": "w20",
      "text": "Easy,",
-     "start": 4.6,
-     "end": 5.06
+     "start": 5.4,
+     "end": 5.86
     },
     {
      "id": "w21",
      "text": "right?",
-     "start": 5.0,
-     "end": 5.3
+     "start": 5.8,
+     "end": 6.1
     }
    ]
   },
   {
    "frame": 4,
    "path": "assets/voice/04.wav",
-   "duration_s": 5.61,
+   "duration_s": 5.364,
    "words": [
     {
      "id": "w0",
@@ -421,7 +421,7 @@
     {
      "id": "w1",
      "text": "CZ",
-     "start": 0.28,
+     "start": 0.2,
      "end": 0.66
     },
     {
@@ -446,86 +446,86 @@
      "id": "w5",
      "text": "live,",
      "start": 1.56,
-     "end": 1.86
+     "end": 1.78
     },
     {
      "id": "w6",
      "text": "with",
-     "start": 1.96,
-     "end": 2.1
+     "start": 1.88,
+     "end": 2.02
     },
     {
      "id": "w7",
      "text": "a",
-     "start": 2.12,
-     "end": 2.26
+     "start": 2.04,
+     "end": 2.18
     },
     {
      "id": "w8",
      "text": "straight",
-     "start": 2.28,
-     "end": 2.58
+     "start": 2.2,
+     "end": 2.5
     },
     {
      "id": "w9",
      "text": "face!",
-     "start": 2.6,
-     "end": 2.98
+     "start": 2.52,
+     "end": 2.9
     },
     {
      "id": "w10",
      "text": "He",
-     "start": 3.08,
-     "end": 3.22
+     "start": 3.0,
+     "end": 3.14
     },
     {
      "id": "w11",
      "text": "talked",
-     "start": 3.24,
-     "end": 3.62
+     "start": 3.16,
+     "end": 3.46
     },
     {
      "id": "w12",
      "text": "to",
-     "start": 3.56,
-     "end": 3.7
+     "start": 3.4,
+     "end": 3.54
     },
     {
      "id": "w13",
      "text": "developers!",
-     "start": 3.72,
-     "end": 4.42
+     "start": 3.48,
+     "end": 4.18
     },
     {
      "id": "w14",
      "text": "He",
-     "start": 4.44,
-     "end": 4.58
+     "start": 4.2,
+     "end": 4.34
     },
     {
      "id": "w15",
      "text": "talked",
-     "start": 4.52,
-     "end": 4.82
+     "start": 4.36,
+     "end": 4.66
     },
     {
      "id": "w16",
      "text": "to",
-     "start": 4.84,
-     "end": 4.98
+     "start": 4.6,
+     "end": 4.74
     },
     {
      "id": "w17",
      "text": "miners!",
-     "start": 4.92,
-     "end": 5.46
+     "start": 4.68,
+     "end": 5.14
     }
    ]
   },
   {
    "frame": 5,
    "path": "assets/voice/05.wav",
-   "duration_s": 5.546,
+   "duration_s": 7.349,
    "words": [
     {
      "id": "w0",
@@ -536,117 +536,117 @@
     {
      "id": "w1",
      "text": "crypto",
-     "start": 0.12,
-     "end": 0.5
+     "start": 0.28,
+     "end": 0.74
     },
     {
      "id": "w2",
      "text": "world",
-     "start": 0.44,
-     "end": 0.58
+     "start": 0.84,
+     "end": 0.98
     },
     {
      "id": "w3",
      "text": "exploded!",
-     "start": 0.68,
-     "end": 1.3
+     "start": 1.16,
+     "end": 2.02
     },
     {
      "id": "w4",
      "text": "Are",
-     "start": 1.32,
-     "end": 1.54
+     "start": 2.12,
+     "end": 2.34
     },
     {
      "id": "w5",
      "text": "you",
-     "start": 1.48,
-     "end": 1.62
+     "start": 2.36,
+     "end": 2.5
     },
     {
      "id": "w6",
      "text": "insane?",
-     "start": 1.64,
-     "end": 2.1
+     "start": 2.52,
+     "end": 3.22
     },
     {
      "id": "w7",
      "text": "Rewrite",
-     "start": 2.12,
-     "end": 2.58
+     "start": 3.24,
+     "end": 3.78
     },
     {
      "id": "w8",
      "text": "Bitcoin",
-     "start": 2.52,
-     "end": 2.98
+     "start": 3.8,
+     "end": 4.34
     },
     {
      "id": "w9",
      "text": "for",
-     "start": 3.0,
-     "end": 3.14
+     "start": 4.36,
+     "end": 4.5
     },
     {
      "id": "w10",
      "text": "one",
-     "start": 3.08,
-     "end": 3.22
+     "start": 4.52,
+     "end": 4.66
     },
     {
      "id": "w11",
      "text": "company?",
-     "start": 3.24,
-     "end": 3.7
+     "start": 4.76,
+     "end": 5.3
     },
     {
      "id": "w12",
      "text": "That",
-     "start": 3.72,
-     "end": 3.86
+     "start": 5.32,
+     "end": 5.46
     },
     {
      "id": "w13",
      "text": "breaks",
-     "start": 3.88,
-     "end": 4.26
+     "start": 5.48,
+     "end": 5.86
     },
     {
      "id": "w14",
      "text": "the",
-     "start": 4.2,
-     "end": 4.34
+     "start": 5.8,
+     "end": 5.94
     },
     {
      "id": "w15",
      "text": "whole",
-     "start": 4.28,
-     "end": 4.5
+     "start": 5.96,
+     "end": 6.18
     },
     {
      "id": "w16",
      "text": "reason",
-     "start": 4.44,
-     "end": 4.74
+     "start": 6.2,
+     "end": 6.42
     },
     {
      "id": "w17",
      "text": "it",
-     "start": 4.76,
-     "end": 4.9
+     "start": 6.52,
+     "end": 6.66
     },
     {
      "id": "w18",
      "text": "exists!",
-     "start": 4.92,
-     "end": 5.38
+     "start": 6.68,
+     "end": 7.22
     }
    ]
   },
   {
    "frame": 6,
    "path": "assets/voice/06.wav",
-   "duration_s": 7.061,
+   "duration_s": 8.13,
    "words": [
     {
      "id": "w0",
@@ -663,123 +663,123 @@
     {
      "id": "w2",
      "text": "one",
-     "start": 0.68,
-     "end": 0.82
+     "start": 0.76,
+     "end": 0.9
     },
     {
      "id": "w3",
      "text": "promise:",
-     "start": 0.84,
-     "end": 1.3
+     "start": 0.92,
+     "end": 1.46
     },
     {
      "id": "w4",
      "text": "what's",
-     "start": 1.32,
-     "end": 1.7
+     "start": 1.48,
+     "end": 1.86
     },
     {
      "id": "w5",
      "text": "written",
-     "start": 1.56,
-     "end": 1.86
+     "start": 1.8,
+     "end": 2.1
     },
     {
      "id": "w6",
      "text": "stays",
-     "start": 1.88,
-     "end": 2.18
+     "start": 2.12,
+     "end": 2.42
     },
     {
      "id": "w7",
      "text": "written!",
-     "start": 2.12,
-     "end": 2.5
+     "start": 2.36,
+     "end": 2.74
     },
     {
      "id": "w8",
      "text": "Banks",
-     "start": 2.52,
-     "end": 2.9
+     "start": 2.84,
+     "end": 3.14
     },
     {
      "id": "w9",
      "text": "ask",
-     "start": 2.92,
-     "end": 3.06
+     "start": 3.24,
+     "end": 3.38
     },
     {
      "id": "w10",
      "text": "nicely?",
-     "start": 3.16,
-     "end": 3.62
+     "start": 3.48,
+     "end": 4.02
     },
     {
      "id": "w11",
      "text": "No!",
-     "start": 3.64,
-     "end": 4.02
+     "start": 4.04,
+     "end": 4.42
     },
     {
      "id": "w12",
      "text": "Governments?",
-     "start": 4.04,
-     "end": 4.58
+     "start": 4.52,
+     "end": 5.22
     },
     {
      "id": "w13",
      "text": "No!",
-     "start": 4.6,
-     "end": 4.98
+     "start": 5.32,
+     "end": 5.78
     },
     {
      "id": "w14",
      "text": "The",
-     "start": 5.0,
-     "end": 5.14
+     "start": 5.88,
+     "end": 6.02
     },
     {
      "id": "w15",
      "text": "biggest",
-     "start": 5.16,
-     "end": 5.46
+     "start": 6.04,
+     "end": 6.34
     },
     {
      "id": "w16",
      "text": "exchange",
-     "start": 5.4,
-     "end": 5.78
+     "start": 6.36,
+     "end": 6.74
     },
     {
      "id": "w17",
      "text": "on",
-     "start": 5.72,
-     "end": 5.86
+     "start": 6.76,
+     "end": 6.9
     },
     {
      "id": "w18",
      "text": "Earth?",
-     "start": 5.88,
-     "end": 6.26
+     "start": 6.92,
+     "end": 7.3
     },
     {
      "id": "w19",
      "text": "Also",
-     "start": 6.28,
-     "end": 6.42
+     "start": 7.4,
+     "end": 7.7
     },
     {
      "id": "w20",
      "text": "no!",
-     "start": 6.6,
-     "end": 6.9
+     "start": 7.64,
+     "end": 8.02
     }
    ]
   },
   {
    "frame": 7,
    "path": "assets/voice/07.wav",
-   "duration_s": 3.925,
+   "duration_s": 5.908,
    "words": [
     {
      "id": "w0",
@@ -790,8 +790,8 @@
     {
      "id": "w1",
      "text": "even",
-     "start": 0.2,
-     "end": 0.34
+     "start": 0.28,
+     "end": 0.42
     },
     {
      "id": "w2",
@@ -809,62 +809,62 @@
      "id": "w4",
      "text": "goes",
      "start": 0.68,
-     "end": 0.9
+     "end": 0.98
     },
     {
      "id": "w5",
      "text": "by,",
-     "start": 0.84,
-     "end": 0.98
+     "start": 0.92,
+     "end": 1.06
     },
     {
      "id": "w6",
      "text": "and",
-     "start": 1.08,
-     "end": 1.22
+     "start": 1.16,
+     "end": 1.3
     },
     {
      "id": "w7",
      "text": "CZ…",
-     "start": 1.22,
-     "end": 1.8
+     "start": 1.4,
+     "end": 1.78
     },
     {
      "id": "w8",
      "text": "folds.",
-     "start": 1.8,
-     "end": 2.34
+     "start": 2.28,
+     "end": 3.22
     },
     {
      "id": "w9",
      "text": "Fine,",
-     "start": 2.36,
-     "end": 2.82
+     "start": 3.4,
+     "end": 4.02
     },
     {
      "id": "w10",
      "text": "fine!",
-     "start": 2.76,
-     "end": 3.14
+     "start": 4.12,
+     "end": 4.66
     },
     {
      "id": "w11",
      "text": "No",
-     "start": 3.08,
-     "end": 3.22
+     "start": 4.76,
+     "end": 4.9
     },
     {
      "id": "w12",
      "text": "rollback!",
-     "start": 3.24,
-     "end": 3.78
+     "start": 5.16,
+     "end": 5.78
     }
    ]
   },
   {
    "frame": 8,
    "path": "assets/voice/08.wav",
-   "duration_s": 4.799,
+   "duration_s": 6.271,
    "words": [
     {
      "id": "w0",
@@ -875,177 +875,177 @@
     {
      "id": "w1",
      "text": "then",
-     "start": 0.12,
-     "end": 0.26
-    },
-    {
-     "id": "w2",
-     "text": "he",
      "start": 0.28,
      "end": 0.42
     },
     {
-     "id": "w3",
-     "text": "wrote",
-     "start": 0.36,
-     "end": 0.58
-    },
-    {
-     "id": "w4",
-     "text": "that",
+     "id": "w2",
+     "text": "he",
      "start": 0.52,
      "end": 0.66
     },
     {
+     "id": "w3",
+     "text": "wrote",
+     "start": 0.68,
+     "end": 0.98
+    },
+    {
+     "id": "w4",
+     "text": "that",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
      "id": "w5",
      "text": "Bitcoin",
-     "start": 0.68,
-     "end": 1.14
+     "start": 1.08,
+     "end": 1.62
     },
     {
      "id": "w6",
      "text": "is",
-     "start": 1.16,
-     "end": 1.3
+     "start": 1.56,
+     "end": 1.7
     },
     {
      "id": "w7",
      "text": "the",
-     "start": 1.24,
-     "end": 1.38
+     "start": 1.64,
+     "end": 1.78
     },
     {
      "id": "w8",
      "text": "most",
-     "start": 1.32,
-     "end": 1.46
+     "start": 1.72,
+     "end": 1.86
     },
     {
      "id": "w9",
      "text": "immutable",
-     "start": 1.48,
-     "end": 1.94
+     "start": 1.88,
+     "end": 2.42
     },
     {
      "id": "w10",
      "text": "ledger",
-     "start": 1.88,
-     "end": 2.26
+     "start": 2.44,
+     "end": 2.9
     },
     {
      "id": "w11",
      "text": "on",
-     "start": 2.28,
-     "end": 2.42
+     "start": 2.92,
+     "end": 3.06
     },
     {
      "id": "w12",
      "text": "the",
-     "start": 2.36,
-     "end": 2.5
+     "start": 3.08,
+     "end": 3.22
     },
     {
      "id": "w13",
      "text": "planet!",
-     "start": 2.44,
-     "end": 2.82
+     "start": 3.16,
+     "end": 3.7
     },
     {
      "id": "w14",
      "text": "Buddy!",
-     "start": 2.92,
-     "end": 3.46
+     "start": 4.36,
+     "end": 4.98
     },
     {
      "id": "w15",
      "text": "What",
-     "start": 3.4,
-     "end": 3.54
+     "start": 5.0,
+     "end": 5.14
     },
     {
      "id": "w16",
      "text": "were",
-     "start": 3.56,
-     "end": 3.7
+     "start": 5.16,
+     "end": 5.3
     },
     {
      "id": "w17",
      "text": "you",
-     "start": 3.72,
-     "end": 3.86
+     "start": 5.32,
+     "end": 5.46
     },
     {
      "id": "w18",
      "text": "saying",
-     "start": 3.88,
-     "end": 4.02
+     "start": 5.4,
+     "end": 5.54
     },
     {
      "id": "w19",
      "text": "yesterday?",
-     "start": 4.12,
-     "end": 4.58
+     "start": 5.64,
+     "end": 6.18
     }
    ]
   },
   {
    "frame": 9,
    "path": "assets/voice/09.wav",
-   "duration_s": 6.89,
+   "duration_s": 6.843,
    "words": [
     {
      "id": "w0",
      "text": "So,",
-     "start": 0,
+     "start": 0.12,
      "end": 0.5
     },
     {
      "id": "w1",
      "text": "seven",
      "start": 0.5,
-     "end": 0.723
+     "end": 0.754
     },
     {
      "id": "w2",
      "text": "thousand",
-     "start": 0.723,
-     "end": 1.08
+     "start": 0.754,
+     "end": 1.16
     },
     {
      "id": "w3",
      "text": "Bitcoin,",
-     "start": 1.08,
+     "start": 1.16,
      "end": 1.62
     },
     {
      "id": "w4",
      "text": "gone",
-     "start": 1.8,
-     "end": 2.02
+     "start": 1.72,
+     "end": 1.94
     },
     {
      "id": "w5",
      "text": "forever.",
-     "start": 2.04,
-     "end": 2.58
+     "start": 1.96,
+     "end": 2.5
     },
     {
      "id": "w6",
      "text": "But",
-     "start": 2.68,
-     "end": 2.82
+     "start": 2.6,
+     "end": 2.74
     },
     {
      "id": "w7",
      "text": "that",
-     "start": 2.84,
-     "end": 2.98
+     "start": 2.76,
+     "end": 2.9
     },
     {
      "id": "w8",
      "text": "was",
-     "start": 3.0,
-     "end": 3.14
+     "start": 2.92,
+     "end": 3.06
     },
     {
      "id": "w9",
@@ -1056,8 +1056,8 @@
     {
      "id": "w10",
      "text": "the",
-     "start": 3.32,
-     "end": 3.46
+     "start": 3.24,
+     "end": 3.38
     },
     {
      "id": "w11",
@@ -1081,31 +1081,31 @@
      "id": "w14",
      "text": "Binance",
      "start": 4.44,
-     "end": 4.9
+     "end": 4.74
     },
     {
      "id": "w15",
      "text": "heist",
-     "start": 4.92,
-     "end": 5.22
+     "start": 4.84,
+     "end": 5.14
     },
     {
      "id": "w16",
      "text": "is",
-     "start": 5.32,
-     "end": 5.46
+     "start": 5.24,
+     "end": 5.38
     },
     {
      "id": "w17",
      "text": "still",
-     "start": 5.48,
-     "end": 5.62
+     "start": 5.4,
+     "end": 5.54
     },
     {
      "id": "w18",
      "text": "coming!",
-     "start": 5.64,
-     "end": 6.02
+     "start": 5.56,
+     "end": 5.94
     },
     {
      "id": "w19",
