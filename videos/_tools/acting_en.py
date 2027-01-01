@@ -121,7 +121,7 @@ sly: Think that was enough? ~.2 | hot+laugh: Ha! Let's do it again! ~.15 | drama
 shout: Two million B N B! | hot: That's more than five hundred and sixty million dollars! ~.2 | sly: Without leaving the chair!
 calm: Now just one tiny detail: ~.15 | fear: getting it all out before anyone notices! ~.2 | sly: Think it worked? ~.2 | hot: Part six!""",
 6: """drama: The hacker starts moving the loot to other blockchains, fast! | hot: Ethereum! | hot: Polygon! | hot: Avalanche! | shout: Go, go, go!
-low: And then Binance does something nobody saw coming. ~.25 | drama: It asks its validators... ~.25 | fear: to stop the blockchain! ~.15 | hot: The whole thing! | shout: Off!
+low: And then Binance does something nobody saw coming. ~.25 | drama: It asks its validators... ~.25 | fear: to stop the blockchain! ~.15 | shout: The whole thing! Off!
 drama: And B N B Chain just... ~.35 | low: halts! ~.25 | calm: No blocks! | calm: No transactions! | fear: Frozen! ~.15 | happy+laugh: Like somebody tripped over the power cord!
 hot: About four hundred and thirty million dollars, trapped in the hacker's wallet! ~.2 | sly: You can look... ~.25 | shout: but you can't touch!
 drama: But around a hundred million still escaped! ~.3 | sly+chuckle: So, enough for lunch!

@@ -27,19 +27,19 @@
 .big{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:#FF3B30;text-shadow:0 10px 60px #000;}
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
-<div id="root" data-composition-id="09-beat09" data-width="1080" data-height="1920" data-duration="5.6">
-<div class="clip" id="f09-bg" data-start="0" data-duration="5.6" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f09-stage" style="position:absolute;inset:0"><div id="f09-cam" style="position:absolute;inset:0"><video id="f09-v0" class="shot clip" src="assets/shots/p4f09a.mp4" muted playsinline data-start="0.00" data-duration="3.72" data-track-index="2"></video><video id="f09-v1" class="shot clip" src="assets/shots/p4f09b.mp4" muted playsinline data-start="3.72" data-duration="1.88" data-track-index="3"></video><div class="glow" id="f09-glow"></div><div class="night" id="f09-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Mile 21 · No light</div><div class="row"><div class="ctr" id="f09-c-FLARES">FLARES <b id="f09-cv-FLARES">3</b></div><div class="ctr" id="f09-c-CANDLES">CANDLES <b id="f09-cv-CANDLES">3</b></div><div class="ctr" id="f09-c-FUEL">FUEL <b id="f09-cv-FUEL">6H</b></div></div><div class="bub" id="f09-b0" style="left:400px;top:1230px">COLE!</div></div>
+<div id="root" data-composition-id="09-beat09" data-width="1080" data-height="1920" data-duration="5.915">
+<div class="clip" id="f09-bg" data-start="0" data-duration="5.915" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f09-stage" style="position:absolute;inset:0"><div id="f09-cam" style="position:absolute;inset:0"><video id="f09-v0" class="shot clip" src="assets/shots/p4f09a.mp4" muted playsinline data-start="0.00" data-duration="4.04" data-track-index="2"></video><video id="f09-v1" class="shot clip" src="assets/shots/p4f09b.mp4" muted playsinline data-start="4.04" data-duration="1.875" data-track-index="3"></video><div class="glow" id="f09-glow"></div><div class="night" id="f09-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Mile 21 · No light</div><div class="row"><div class="ctr" id="f09-c-FLARES">FLARES <b id="f09-cv-FLARES">3</b></div><div class="ctr" id="f09-c-CANDLES">CANDLES <b id="f09-cv-CANDLES">3</b></div><div class="ctr" id="f09-c-FUEL">FUEL <b id="f09-cv-FUEL">6H</b></div></div><div class="bub" id="f09-b0" style="left:400px;top:1230px">COLE!</div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.to("#f09-night",{opacity:0.5,duration:.06},3.66);
-tl.to("#f09-night",{opacity:0.0,duration:.06},3.75);
-tl.fromTo("#f09-b0",{scale:0.5,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(2)"},3.72);
-tl.to("#f09-cam",{x:6,duration:.05},1.32);tl.to("#f09-cam",{x:-6,duration:.05},1.37);tl.to("#f09-cam",{x:4.199999999999999,duration:.05},1.42);tl.to("#f09-cam",{x:-4.199999999999999,duration:.05},1.47);tl.to("#f09-cam",{x:0,duration:.05},1.52);
+tl.to("#f09-night",{opacity:0.5,duration:.06},3.98);
+tl.to("#f09-night",{opacity:0.0,duration:.06},4.07);
+tl.fromTo("#f09-b0",{scale:0.5,opacity:0},{scale:1,opacity:1,duration:0.45,ease:"back.out(2)"},4.04);
+tl.to("#f09-cam",{x:6,duration:.05},1.56);tl.to("#f09-cam",{x:-6,duration:.05},1.61);tl.to("#f09-cam",{x:4.199999999999999,duration:.05},1.66);tl.to("#f09-cam",{x:-4.199999999999999,duration:.05},1.71);tl.to("#f09-cam",{x:0,duration:.05},1.76);
 window.__timelines = window.__timelines || {};
 window.__timelines["09-beat09"] = tl;
 })();

@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Beat01
 
 - scene: see .hyperframes/gen.py
-- duration: 4.524s
+- duration: 4.693s
 - transition_in: cut
 - status: animated
 - voiceover: "Six hours of power. Then the dark wins. Cole needs a better plan."
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Beat02
 
 - scene: see .hyperframes/gen.py
-- duration: 6.316s
+- duration: 7.477s
 - transition_in: crossfade
 - status: animated
 - voiceover: "On the radio, a voice breaks through the static. Kettle Creek airstrip. We have floodlights and fuel. Anyone out there, come south."
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Beat03
 
 - scene: see .hyperframes/gen.py
-- duration: 4.012s
+- duration: 4.504s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Forty miles. In the dark. On a snowmachine with one headlight."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Beat04
 
 - scene: see .hyperframes/gen.py
-- duration: 6.017s
+- duration: 5.834s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Ruth packs the last candles. Cole straps on the last three flares. Bear rides in the sled, ears up."
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Beat05
 
 - scene: see .hyperframes/gen.py
-- duration: 4.631s
+- duration: 4.733s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Rule four: never travel in the dark. Unless the dark is coming for you anyway."
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Beat06
 
 - scene: see .hyperframes/gen.py
-- duration: 4.119s
+- duration: 4.907s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Mile ten. The trees press in close. The headlight starts to flicker."
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Beat07
 
 - scene: see .hyperframes/gen.py
-- duration: 7.084s
+- duration: 9.012s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Mile eighteen. Something is running alongside them. They can't see it. But the snow beside the trail is being pushed down. Step. Step. Step."
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Beat08
 
 - scene: see .hyperframes/gen.py
-- duration: 2.903s
+- duration: 3.131s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Mile twenty-one. The headlight dies."
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Beat09
 
 - scene: see .hyperframes/gen.py
-- duration: 5.100s
+- duration: 5.415s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Total darkness. Cole fumbles for a flare. His gloves are too thick. Ruth screams his name."
@@ -90,7 +90,7 @@ music: none
 ## Frame 10 — Beat10
 
 - scene: see .hyperframes/gen.py
-- duration: 3.991s
+- duration: 4.909s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And then the sled is empty. Bear has jumped out. He's gone, into the dark."
