@@ -9,7 +9,7 @@ music: none
 ## Frame 1 — Scene 1
 
 - scene: see .hyperframes/gen.py
-- duration: 6.316s
+- duration: 6.580s
 - transition_in: cut
 - status: animated
 - voiceover: "Did you know you can steal forty million dollars… with one click? Seven thousand Bitcoin. Click. And it's gone!"
@@ -18,7 +18,7 @@ music: none
 ## Frame 2 — Scene 2
 
 - scene: see .hyperframes/gen.py
-- duration: 8.769s
+- duration: 9.355s
 - transition_in: crossfade
 - status: animated
 - voiceover: "May 7th, 2019. Binance is the biggest crypto exchange on Earth. Millions of users! Billions in coins! What could possibly go wrong?"
@@ -27,7 +27,7 @@ music: none
 ## Frame 3 — Scene 3
 
 - scene: see .hyperframes/gen.py
-- duration: 7.020s
+- duration: 8.432s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Most of those coins nap in cold wallets. Offline. Good luck touching those! The pocket change sits in the hot wallet, online. You know… pocket change."
@@ -36,7 +36,7 @@ music: none
 ## Frame 4 — Scene 4
 
 - scene: see .hyperframes/gen.py
-- duration: 7.383s
+- duration: 8.391s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And then, 17:15. The hot wallet goes: sure, here you go! And sends one little withdrawal. Seven thousand and seventy-four Bitcoin!"
@@ -45,7 +45,7 @@ music: none
 ## Frame 5 — Scene 5
 
 - scene: see .hyperframes/gen.py
-- duration: 5.292s
+- duration: 6.687s
 - transition_in: crossfade
 - status: animated
 - voiceover: "That's about two percent of all the Bitcoin Binance has! In one move! I lose socks slower than that!"
@@ -54,7 +54,7 @@ music: none
 ## Frame 6 — Scene 6
 
 - scene: see .hyperframes/gen.py
-- duration: 4.823s
+- duration: 5.530s
 - transition_in: crossfade
 - status: animated
 - voiceover: "And security? The system took one look and said… yeah, looks normal! Come on through!"
@@ -63,7 +63,7 @@ music: none
 ## Frame 7 — Scene 7
 
 - scene: see .hyperframes/gen.py
-- duration: 6.743s
+- duration: 7.129s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Binance panics and freezes every deposit and every withdrawal! Millions of people are staring at their own money… through a window!"
@@ -72,7 +72,7 @@ music: none
 ## Frame 8 — Scene 8
 
 - scene: see .hyperframes/gen.py
-- duration: 7.105s
+- duration: 7.528s
 - transition_in: crossfade
 - status: animated
 - voiceover: "Then comes the statement: hackers got API keys, two-factor codes, and… maybe more. Maybe? Wow. Very comforting!"
@@ -81,7 +81,7 @@ music: none
 ## Frame 9 — Scene 9
 
 - scene: see .hyperframes/gen.py
-- duration: 5.228s
+- duration: 6.215s
 - transition_in: crossfade
 - status: animated
 - voiceover: "But how do you rob an exchange without ever breaking in? Sounds impossible, right? Nope! Part two!"
