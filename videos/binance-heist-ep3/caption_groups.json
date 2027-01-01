@@ -1,5 +1,5 @@
 {
-  "total_duration_s": 51.317,
+  "total_duration_s": 59.014,
   "width": 1080,
   "height": 1920,
   "groups": [
@@ -7,20 +7,14 @@
       "id": "caption-group-0",
       "frame": 1,
       "start": 0,
-      "end": 0.28,
-      "text": "You know",
+      "end": 0.22,
+      "text": "You",
       "words": [
         {
           "id": "caption-word-0-0",
           "text": "You",
           "start": 0,
           "end": 0.1
-        },
-        {
-          "id": "caption-word-0-1",
-          "text": "know",
-          "start": 0.12,
-          "end": 0.26
         }
       ]
     },
@@ -28,18 +22,18 @@
       "id": "caption-group-1",
       "frame": 1,
       "start": 0.28,
-      "end": 0.52,
-      "text": "how it",
+      "end": 0.6,
+      "text": "know how",
       "words": [
         {
           "id": "caption-word-1-0",
-          "text": "how",
+          "text": "know",
           "start": 0.28,
           "end": 0.42
         },
         {
           "id": "caption-word-1-1",
-          "text": "it",
+          "text": "how",
           "start": 0.44,
           "end": 0.58
         }
@@ -48,104 +42,98 @@
     {
       "id": "caption-group-2",
       "frame": 1,
-      "start": 0.52,
-      "end": 0.84,
-      "text": "goes:",
+      "start": 0.6,
+      "end": 1.24,
+      "text": "it goes:",
       "words": [
         {
           "id": "caption-word-2-0",
+          "text": "it",
+          "start": 0.6,
+          "end": 0.74
+        },
+        {
+          "id": "caption-word-2-1",
           "text": "goes:",
-          "start": 0.52,
-          "end": 0.82
+          "start": 0.68,
+          "end": 1.14
         }
       ]
     },
     {
       "id": "caption-group-3",
       "frame": 1,
-      "start": 0.84,
-      "end": 1.32,
+      "start": 1.24,
+      "end": 1.88,
       "text": "an exchange",
       "words": [
         {
           "id": "caption-word-3-0",
           "text": "an",
-          "start": 0.84,
-          "end": 0.98
+          "start": 1.24,
+          "end": 1.38
         },
         {
           "id": "caption-word-3-1",
           "text": "exchange",
-          "start": 1,
-          "end": 1.3
+          "start": 1.4,
+          "end": 1.86
         }
       ]
     },
     {
       "id": "caption-group-4",
       "frame": 1,
-      "start": 1.32,
-      "end": 1.8,
+      "start": 1.88,
+      "end": 2.6,
       "text": "gets robbed,",
       "words": [
         {
           "id": "caption-word-4-0",
           "text": "gets",
-          "start": 1.32,
-          "end": 1.54
+          "start": 1.88,
+          "end": 2.1
         },
         {
           "id": "caption-word-4-1",
           "text": "robbed,",
-          "start": 1.48,
-          "end": 1.86
+          "start": 2.04,
+          "end": 2.66
         }
       ]
     },
     {
       "id": "caption-group-5",
       "frame": 1,
-      "start": 1.8,
-      "end": 2.04,
+      "start": 2.6,
+      "end": 2.92,
       "text": "and the",
       "words": [
         {
           "id": "caption-word-5-0",
           "text": "and",
-          "start": 1.8,
-          "end": 1.94
+          "start": 2.6,
+          "end": 2.74
         },
         {
           "id": "caption-word-5-1",
           "text": "the",
-          "start": 1.96,
-          "end": 2.1
+          "start": 2.76,
+          "end": 2.9
         }
       ]
     },
     {
       "id": "caption-group-6",
       "frame": 1,
-      "start": 2.04,
-      "end": 3.4,
-      "text": "users lose everything!",
+      "start": 2.92,
+      "end": 3.42,
+      "text": "users",
       "words": [
         {
           "id": "caption-word-6-0",
           "text": "users",
-          "start": 2.04,
-          "end": 2.34
-        },
-        {
-          "id": "caption-word-6-1",
-          "text": "lose",
-          "start": 2.36,
-          "end": 2.66
-        },
-        {
-          "id": "caption-word-6-2",
-          "text": "everything!",
-          "start": 2.76,
+          "start": 2.92,
           "end": 3.3
         }
       ]
@@ -153,1593 +141,1578 @@
     {
       "id": "caption-group-7",
       "frame": 1,
-      "start": 3.4,
-      "end": 3.8,
-      "text": "But not",
+      "start": 3.48,
+      "end": 4.62,
+      "text": "lose everything!",
       "words": [
         {
           "id": "caption-word-7-0",
-          "text": "But",
-          "start": 3.4,
-          "end": 3.54
+          "text": "lose",
+          "start": 3.48,
+          "end": 3.94
         },
         {
           "id": "caption-word-7-1",
-          "text": "not",
-          "start": 3.56,
-          "end": 3.7
+          "text": "everything!",
+          "start": 4.04,
+          "end": 4.5
         }
       ]
     },
     {
       "id": "caption-group-8",
       "frame": 1,
-      "start": 3.8,
-      "end": 4.44,
-      "text": "this time.",
+      "start": 4.68,
+      "end": 5.08,
+      "text": "But not",
       "words": [
         {
           "id": "caption-word-8-0",
-          "text": "this",
-          "start": 3.8,
-          "end": 3.94
+          "text": "But",
+          "start": 4.68,
+          "end": 4.82
         },
         {
           "id": "caption-word-8-1",
-          "text": "time.",
-          "start": 3.96,
-          "end": 4.34
+          "text": "not",
+          "start": 4.84,
+          "end": 4.98
         }
       ]
     },
     {
       "id": "caption-group-9",
       "frame": 1,
-      "start": 4.44,
-      "end": 5.16,
-      "text": "This time…",
+      "start": 5.08,
+      "end": 5.82,
+      "text": "this time.",
       "words": [
         {
           "id": "caption-word-9-0",
-          "text": "This",
-          "start": 4.44,
-          "end": 4.58
+          "text": "this",
+          "start": 5.08,
+          "end": 5.22
         },
         {
           "id": "caption-word-9-1",
-          "text": "time…",
-          "start": 4.68,
-          "end": 5.06
+          "text": "time.",
+          "start": 5.32,
+          "end": 5.7
         }
       ]
     },
     {
       "id": "caption-group-10",
       "frame": 1,
-      "start": 5.16,
-      "end": 6.22,
-      "text": "a miracle!",
+      "start": 5.88,
+      "end": 6.6,
+      "text": "This time…",
       "words": [
         {
           "id": "caption-word-10-0",
-          "text": "a",
-          "start": 5.16,
-          "end": 5.3
+          "text": "This",
+          "start": 5.88,
+          "end": 6.02
         },
         {
           "id": "caption-word-10-1",
-          "text": "miracle!",
-          "start": 5.32,
-          "end": 6.1
+          "text": "time…",
+          "start": 6.12,
+          "end": 6.5
         }
       ]
     },
     {
       "id": "caption-group-11",
-      "frame": 2,
-      "start": 6.721,
-      "end": 7.721,
-      "text": "Back in 2018,",
+      "frame": 1,
+      "start": 6.6,
+      "end": 7.58,
+      "text": "a miracle!",
       "words": [
         {
           "id": "caption-word-11-0",
-          "text": "Back",
-          "start": 6.721,
-          "end": 6.901
+          "text": "a",
+          "start": 6.6,
+          "end": 6.74
         },
         {
           "id": "caption-word-11-1",
-          "text": "in",
-          "start": 6.921,
-          "end": 7.061
-        },
-        {
-          "id": "caption-word-11-2",
-          "text": "2018,",
-          "start": 7.161,
-          "end": 7.701
+          "text": "miracle!",
+          "start": 6.84,
+          "end": 7.46
         }
       ]
     },
     {
       "id": "caption-group-12",
       "frame": 2,
-      "start": 7.721,
-      "end": 8.441,
-      "text": "Binance started",
+      "start": 7.985,
+      "end": 8.985,
+      "text": "Back in 2018,",
       "words": [
         {
           "id": "caption-word-12-0",
-          "text": "Binance",
-          "start": 7.721,
-          "end": 8.181
+          "text": "Back",
+          "start": 7.985,
+          "end": 8.245
         },
         {
           "id": "caption-word-12-1",
-          "text": "started",
-          "start": 8.281,
-          "end": 8.501
+          "text": "in",
+          "start": 8.265,
+          "end": 8.405
+        },
+        {
+          "id": "caption-word-12-2",
+          "text": "2018,",
+          "start": 8.425,
+          "end": 9.045
         }
       ]
     },
     {
       "id": "caption-group-13",
       "frame": 2,
-      "start": 8.441,
-      "end": 8.841,
-      "text": "a piggy",
+      "start": 8.985,
+      "end": 9.705,
+      "text": "Binance started",
       "words": [
         {
           "id": "caption-word-13-0",
-          "text": "a",
-          "start": 8.441,
-          "end": 8.581
+          "text": "Binance",
+          "start": 8.985,
+          "end": 9.445
         },
         {
           "id": "caption-word-13-1",
-          "text": "piggy",
-          "start": 8.521,
-          "end": 8.901
+          "text": "started",
+          "start": 9.465,
+          "end": 9.765
         }
       ]
     },
     {
       "id": "caption-group-14",
       "frame": 2,
-      "start": 8.841,
-      "end": 9.241,
-      "text": "bank for",
+      "start": 9.705,
+      "end": 10.105,
+      "text": "a piggy",
       "words": [
         {
           "id": "caption-word-14-0",
-          "text": "bank",
-          "start": 8.841,
-          "end": 9.061
+          "text": "a",
+          "start": 9.705,
+          "end": 9.845
         },
         {
           "id": "caption-word-14-1",
-          "text": "for",
-          "start": 9.081,
-          "end": 9.221
+          "text": "piggy",
+          "start": 9.785,
+          "end": 10.165
         }
       ]
     },
     {
       "id": "caption-group-15",
       "frame": 2,
-      "start": 9.241,
-      "end": 9.561,
-      "text": "a very",
+      "start": 10.105,
+      "end": 10.505,
+      "text": "bank for",
       "words": [
         {
           "id": "caption-word-15-0",
-          "text": "a",
-          "start": 9.241,
-          "end": 9.381
+          "text": "bank",
+          "start": 10.105,
+          "end": 10.405
         },
         {
           "id": "caption-word-15-1",
-          "text": "very",
-          "start": 9.321,
-          "end": 9.461
+          "text": "for",
+          "start": 10.425,
+          "end": 10.565
         }
       ]
     },
     {
       "id": "caption-group-16",
       "frame": 2,
-      "start": 9.561,
-      "end": 10.301,
-      "text": "bad day.",
+      "start": 10.505,
+      "end": 10.825,
+      "text": "a very",
       "words": [
         {
           "id": "caption-word-16-0",
-          "text": "bad",
-          "start": 9.561,
-          "end": 9.781
+          "text": "a",
+          "start": 10.505,
+          "end": 10.645
         },
         {
           "id": "caption-word-16-1",
-          "text": "day.",
-          "start": 9.881,
-          "end": 10.181
+          "text": "very",
+          "start": 10.585,
+          "end": 10.725
         }
       ]
     },
     {
       "id": "caption-group-17",
       "frame": 2,
-      "start": 10.361,
-      "end": 11.721,
-      "text": "It's called SAFU.",
+      "start": 10.825,
+      "end": 11.465,
+      "text": "bad day.",
       "words": [
         {
           "id": "caption-word-17-0",
-          "text": "It's",
-          "start": 10.361,
-          "end": 10.661
+          "text": "bad",
+          "start": 10.825,
+          "end": 11.045
         },
         {
           "id": "caption-word-17-1",
-          "text": "called",
-          "start": 10.601,
-          "end": 10.741
-        },
-        {
-          "id": "caption-word-17-2",
-          "text": "SAFU.",
-          "start": 10.921,
-          "end": 11.701
+          "text": "day.",
+          "start": 11.065,
+          "end": 11.365
         }
       ]
     },
     {
       "id": "caption-group-18",
       "frame": 2,
-      "start": 11.721,
-      "end": 12.201,
-      "text": "The Secure",
+      "start": 11.465,
+      "end": 12.745,
+      "text": "It's called SAFU.",
       "words": [
         {
           "id": "caption-word-18-0",
-          "text": "The",
-          "start": 11.721,
-          "end": 11.861
+          "text": "It's",
+          "start": 11.465,
+          "end": 11.765
         },
         {
           "id": "caption-word-18-1",
-          "text": "Secure",
-          "start": 11.801,
-          "end": 12.181
+          "text": "called",
+          "start": 11.705,
+          "end": 11.845
+        },
+        {
+          "id": "caption-word-18-2",
+          "text": "SAFU.",
+          "start": 11.945,
+          "end": 12.805
         }
       ]
     },
     {
       "id": "caption-group-19",
       "frame": 2,
-      "start": 12.201,
-      "end": 12.841,
-      "text": "Asset Fund",
+      "start": 12.745,
+      "end": 13.305,
+      "text": "The Secure",
       "words": [
         {
           "id": "caption-word-19-0",
-          "text": "Asset",
-          "start": 12.201,
-          "end": 12.581
+          "text": "The",
+          "start": 12.745,
+          "end": 12.885
         },
         {
           "id": "caption-word-19-1",
-          "text": "Fund",
-          "start": 12.601,
-          "end": 12.901
+          "text": "Secure",
+          "start": 12.905,
+          "end": 13.285
         }
       ]
     },
     {
       "id": "caption-group-20",
       "frame": 2,
-      "start": 12.841,
-      "end": 13.741,
-      "text": "for Users!",
+      "start": 13.305,
+      "end": 13.945,
+      "text": "Asset Fund",
       "words": [
         {
           "id": "caption-word-20-0",
-          "text": "for",
-          "start": 12.841,
-          "end": 12.981
+          "text": "Asset",
+          "start": 13.305,
+          "end": 13.605
         },
         {
           "id": "caption-word-20-1",
-          "text": "Users!",
-          "start": 13.081,
-          "end": 13.621
+          "text": "Fund",
+          "start": 13.625,
+          "end": 13.925
         }
       ]
     },
     {
       "id": "caption-group-21",
-      "frame": 3,
-      "start": 14.416,
-      "end": 14.896,
-      "text": "Ten percent",
+      "frame": 2,
+      "start": 13.945,
+      "end": 14.685,
+      "text": "for Users!",
       "words": [
         {
           "id": "caption-word-21-0",
-          "text": "Ten",
-          "start": 14.416,
-          "end": 14.56
+          "text": "for",
+          "start": 13.945,
+          "end": 14.085
         },
         {
           "id": "caption-word-21-1",
-          "text": "percent",
-          "start": 14.56,
-          "end": 14.896
+          "text": "Users!",
+          "start": 14.105,
+          "end": 14.565
         }
       ]
     },
     {
       "id": "caption-group-22",
       "frame": 3,
-      "start": 14.896,
-      "end": 15.216,
-      "text": "of all",
+      "start": 15.364,
+      "end": 15.764,
+      "text": "Ten percent",
       "words": [
         {
           "id": "caption-word-22-0",
-          "text": "of",
-          "start": 14.896,
-          "end": 15.036
+          "text": "Ten",
+          "start": 15.364,
+          "end": 15.484
         },
         {
           "id": "caption-word-22-1",
-          "text": "all",
-          "start": 15.056,
-          "end": 15.196
+          "text": "percent",
+          "start": 15.484,
+          "end": 15.764
         }
       ]
     },
     {
       "id": "caption-group-23",
       "frame": 3,
-      "start": 15.216,
-      "end": 16.256,
-      "text": "trading fees flowed",
+      "start": 15.764,
+      "end": 16.164,
+      "text": "of all",
       "words": [
         {
           "id": "caption-word-23-0",
-          "text": "trading",
-          "start": 15.216,
-          "end": 15.596
+          "text": "of",
+          "start": 15.764,
+          "end": 15.904
         },
         {
           "id": "caption-word-23-1",
-          "text": "fees",
-          "start": 15.616,
-          "end": 15.836
-        },
-        {
-          "id": "caption-word-23-2",
-          "text": "flowed",
-          "start": 15.936,
-          "end": 16.316
+          "text": "all",
+          "start": 15.924,
+          "end": 16.064
         }
       ]
     },
     {
       "id": "caption-group-24",
       "frame": 3,
-      "start": 16.256,
-      "end": 16.656,
-      "text": "in there.",
+      "start": 16.164,
+      "end": 17.284,
+      "text": "trading fees flowed",
       "words": [
         {
           "id": "caption-word-24-0",
-          "text": "in",
-          "start": 16.256,
-          "end": 16.396
+          "text": "trading",
+          "start": 16.164,
+          "end": 16.544
         },
         {
           "id": "caption-word-24-1",
-          "text": "there.",
-          "start": 16.336,
-          "end": 16.636
+          "text": "fees",
+          "start": 16.484,
+          "end": 16.864
+        },
+        {
+          "id": "caption-word-24-2",
+          "text": "flowed",
+          "start": 16.884,
+          "end": 17.344
         }
       ]
     },
     {
       "id": "caption-group-25",
       "frame": 3,
-      "start": 16.656,
-      "end": 17.216,
-      "text": "Drip!",
+      "start": 17.284,
+      "end": 17.684,
+      "text": "in there.",
       "words": [
         {
           "id": "caption-word-25-0",
-          "text": "Drip!",
-          "start": 16.656,
-          "end": 17.196
+          "text": "in",
+          "start": 17.284,
+          "end": 17.424
+        },
+        {
+          "id": "caption-word-25-1",
+          "text": "there.",
+          "start": 17.444,
+          "end": 17.664
         }
       ]
     },
     {
       "id": "caption-group-26",
       "frame": 3,
-      "start": 17.216,
-      "end": 17.616,
+      "start": 17.684,
+      "end": 18.244,
       "text": "Drip!",
       "words": [
         {
           "id": "caption-word-26-0",
           "text": "Drip!",
-          "start": 17.216,
-          "end": 17.676
+          "start": 17.684,
+          "end": 18.224
         }
       ]
     },
     {
       "id": "caption-group-27",
       "frame": 3,
-      "start": 17.616,
-      "end": 18.016,
+      "start": 18.244,
+      "end": 18.724,
       "text": "Drip!",
       "words": [
         {
           "id": "caption-word-27-0",
           "text": "Drip!",
-          "start": 17.616,
-          "end": 17.996
+          "start": 18.244,
+          "end": 18.784
         }
       ]
     },
     {
       "id": "caption-group-28",
       "frame": 3,
-      "start": 18.016,
-      "end": 18.576,
-      "text": "An emergency",
+      "start": 18.724,
+      "end": 19.204,
+      "text": "Drip!",
       "words": [
         {
           "id": "caption-word-28-0",
-          "text": "An",
-          "start": 18.016,
-          "end": 18.156
-        },
-        {
-          "id": "caption-word-28-1",
-          "text": "emergency",
-          "start": 18.176,
-          "end": 18.636
+          "text": "Drip!",
+          "start": 18.724,
+          "end": 19.184
         }
       ]
     },
     {
       "id": "caption-group-29",
       "frame": 3,
-      "start": 18.576,
-      "end": 18.896,
-      "text": "vault.",
+      "start": 19.204,
+      "end": 20.484,
+      "text": "An emergency vault.",
       "words": [
         {
           "id": "caption-word-29-0",
+          "text": "An",
+          "start": 19.204,
+          "end": 19.344
+        },
+        {
+          "id": "caption-word-29-1",
+          "text": "emergency",
+          "start": 19.364,
+          "end": 19.904
+        },
+        {
+          "id": "caption-word-29-2",
           "text": "vault.",
-          "start": 18.576,
-          "end": 18.956
+          "start": 19.924,
+          "end": 20.384
         }
       ]
     },
     {
       "id": "caption-group-30",
       "frame": 3,
-      "start": 18.896,
-      "end": 19.296,
+      "start": 20.484,
+      "end": 20.884,
       "text": "And guess",
       "words": [
         {
           "id": "caption-word-30-0",
           "text": "And",
-          "start": 18.896,
-          "end": 19.036
+          "start": 20.484,
+          "end": 20.624
         },
         {
           "id": "caption-word-30-1",
           "text": "guess",
-          "start": 19.056,
-          "end": 19.276
+          "start": 20.644,
+          "end": 20.864
         }
       ]
     },
     {
       "id": "caption-group-31",
       "frame": 3,
-      "start": 19.296,
-      "end": 19.536,
+      "start": 20.884,
+      "end": 21.204,
       "text": "what?",
       "words": [
         {
           "id": "caption-word-31-0",
           "text": "what?",
-          "start": 19.296,
-          "end": 19.516
+          "start": 20.884,
+          "end": 21.184
         }
       ]
     },
     {
       "id": "caption-group-32",
       "frame": 3,
-      "start": 19.536,
-      "end": 20.676,
+      "start": 21.204,
+      "end": 22.344,
       "text": "Here's your emergency!",
       "words": [
         {
           "id": "caption-word-32-0",
           "text": "Here's",
-          "start": 19.536,
-          "end": 19.836
+          "start": 21.204,
+          "end": 21.584
         },
         {
           "id": "caption-word-32-1",
           "text": "your",
-          "start": 19.776,
-          "end": 19.916
+          "start": 21.444,
+          "end": 21.584
         },
         {
           "id": "caption-word-32-2",
           "text": "emergency!",
-          "start": 19.936,
-          "end": 20.556
+          "start": 21.604,
+          "end": 22.224
         }
       ]
     },
     {
       "id": "caption-group-33",
       "frame": 4,
-      "start": 21.145,
-      "end": 21.585,
+      "start": 22.834,
+      "end": 23.274,
       "text": "Out comes",
       "words": [
         {
           "id": "caption-word-33-0",
           "text": "Out",
-          "start": 21.145,
-          "end": 21.405
+          "start": 22.834,
+          "end": 23.094
         },
         {
           "id": "caption-word-33-1",
           "text": "comes",
-          "start": 21.425,
-          "end": 21.645
+          "start": 23.114,
+          "end": 23.334
         }
       ]
     },
     {
       "id": "caption-group-34",
       "frame": 4,
-      "start": 21.585,
-      "end": 22.065,
+      "start": 23.274,
+      "end": 23.914,
       "text": "the boss,",
       "words": [
         {
           "id": "caption-word-34-0",
           "text": "the",
-          "start": 21.585,
-          "end": 21.725
+          "start": 23.274,
+          "end": 23.414
         },
         {
           "id": "caption-word-34-1",
           "text": "boss,",
-          "start": 21.665,
-          "end": 22.045
+          "start": 23.354,
+          "end": 23.894
         }
       ]
     },
     {
       "id": "caption-group-35",
       "frame": 4,
-      "start": 22.065,
-      "end": 22.625,
+      "start": 23.914,
+      "end": 24.794,
       "text": "CZ,",
       "words": [
         {
           "id": "caption-word-35-0",
           "text": "CZ,",
-          "start": 22.065,
-          "end": 22.685
+          "start": 23.914,
+          "end": 24.694
         }
       ]
     },
     {
       "id": "caption-group-36",
       "frame": 4,
-      "start": 22.625,
-      "end": 23.105,
+      "start": 24.794,
+      "end": 25.354,
       "text": "and says:",
       "words": [
         {
           "id": "caption-word-36-0",
           "text": "and",
-          "start": 22.625,
-          "end": 22.765
+          "start": 24.794,
+          "end": 24.934
         },
         {
           "id": "caption-word-36-1",
           "text": "says:",
-          "start": 22.785,
-          "end": 23.085
+          "start": 24.954,
+          "end": 25.334
         }
       ]
     },
     {
       "id": "caption-group-37",
       "frame": 4,
-      "start": 23.105,
-      "end": 23.665,
+      "start": 25.354,
+      "end": 26.154,
       "text": "relax!",
       "words": [
         {
           "id": "caption-word-37-0",
           "text": "relax!",
-          "start": 23.105,
-          "end": 23.645
+          "start": 25.354,
+          "end": 26.054
         }
       ]
     },
     {
       "id": "caption-group-38",
       "frame": 4,
-      "start": 23.665,
-      "end": 24.945,
+      "start": 26.154,
+      "end": 27.854,
       "text": "SAFU covers everything!",
       "words": [
         {
           "id": "caption-word-38-0",
           "text": "SAFU",
-          "start": 23.665,
-          "end": 24.125
+          "start": 26.154,
+          "end": 26.694
         },
         {
           "id": "caption-word-38-1",
           "text": "covers",
-          "start": 24.225,
-          "end": 24.445
+          "start": 26.794,
+          "end": 27.094
         },
         {
           "id": "caption-word-38-2",
           "text": "everything!",
-          "start": 24.465,
-          "end": 24.925
+          "start": 27.274,
+          "end": 27.734
         }
       ]
     },
     {
       "id": "caption-group-39",
       "frame": 4,
-      "start": 24.945,
-      "end": 25.505,
+      "start": 27.914,
+      "end": 28.474,
       "text": "No user",
       "words": [
         {
           "id": "caption-word-39-0",
           "text": "No",
-          "start": 24.945,
-          "end": 25.085
+          "start": 27.914,
+          "end": 28.054
         },
         {
           "id": "caption-word-39-1",
           "text": "user",
-          "start": 25.185,
-          "end": 25.485
+          "start": 28.154,
+          "end": 28.454
         }
       ]
     },
     {
       "id": "caption-group-40",
       "frame": 4,
-      "start": 25.505,
-      "end": 25.905,
+      "start": 28.474,
+      "end": 29.034,
       "text": "loses a",
       "words": [
         {
           "id": "caption-word-40-0",
           "text": "loses",
-          "start": 25.505,
-          "end": 25.805
+          "start": 28.474,
+          "end": 28.854
         },
         {
           "id": "caption-word-40-1",
           "text": "a",
-          "start": 25.825,
-          "end": 25.965
+          "start": 28.874,
+          "end": 29.014
         }
       ]
     },
     {
       "id": "caption-group-41",
       "frame": 4,
-      "start": 25.905,
-      "end": 26.645,
+      "start": 29.034,
+      "end": 29.854,
       "text": "single coin!",
       "words": [
         {
           "id": "caption-word-41-0",
           "text": "single",
-          "start": 25.905,
-          "end": 26.205
+          "start": 29.034,
+          "end": 29.334
         },
         {
           "id": "caption-word-41-1",
           "text": "coin!",
-          "start": 26.145,
-          "end": 26.525
+          "start": 29.354,
+          "end": 29.734
         }
       ]
     },
     {
       "id": "caption-group-42",
       "frame": 5,
-      "start": 27.341,
-      "end": 27.901,
+      "start": 30.373,
+      "end": 31.053,
       "text": "The catch?",
       "words": [
         {
           "id": "caption-word-42-0",
           "text": "The",
-          "start": 27.341,
-          "end": 27.481
+          "start": 30.373,
+          "end": 30.473
         },
         {
           "id": "caption-word-42-1",
           "text": "catch?",
-          "start": 27.421,
-          "end": 27.881
+          "start": 30.573,
+          "end": 31.033
         }
       ]
     },
     {
       "id": "caption-group-43",
       "frame": 5,
-      "start": 27.901,
-      "end": 28.541,
-      "text": "Withdrawals stay",
+      "start": 31.053,
+      "end": 32.413,
+      "text": "Withdrawals stay frozen",
       "words": [
         {
           "id": "caption-word-43-0",
           "text": "Withdrawals",
-          "start": 27.901,
-          "end": 28.361
+          "start": 31.053,
+          "end": 31.673
         },
         {
           "id": "caption-word-43-1",
           "text": "stay",
-          "start": 28.381,
-          "end": 28.601
+          "start": 31.773,
+          "end": 31.993
+        },
+        {
+          "id": "caption-word-43-2",
+          "text": "frozen",
+          "start": 31.933,
+          "end": 32.393
         }
       ]
     },
     {
       "id": "caption-group-44",
       "frame": 5,
-      "start": 28.541,
-      "end": 28.941,
-      "text": "frozen for",
+      "start": 32.413,
+      "end": 32.813,
+      "text": "for about",
       "words": [
         {
           "id": "caption-word-44-0",
-          "text": "frozen",
-          "start": 28.541,
-          "end": 28.921
+          "text": "for",
+          "start": 32.413,
+          "end": 32.553
         },
         {
           "id": "caption-word-44-1",
-          "text": "for",
-          "start": 28.861,
-          "end": 29.001
+          "text": "about",
+          "start": 32.573,
+          "end": 32.713
         }
       ]
     },
     {
       "id": "caption-group-45",
       "frame": 5,
-      "start": 28.941,
-      "end": 29.181,
-      "text": "about a",
+      "start": 32.813,
+      "end": 33.373,
+      "text": "a week.",
       "words": [
         {
           "id": "caption-word-45-0",
-          "text": "about",
-          "start": 28.941,
-          "end": 29.081
+          "text": "a",
+          "start": 32.813,
+          "end": 32.953
         },
         {
           "id": "caption-word-45-1",
-          "text": "a",
-          "start": 29.101,
-          "end": 29.241
+          "text": "week.",
+          "start": 32.893,
+          "end": 33.273
         }
       ]
     },
     {
       "id": "caption-group-46",
       "frame": 5,
-      "start": 29.181,
-      "end": 29.501,
-      "text": "week.",
+      "start": 33.373,
+      "end": 33.933,
+      "text": "They locked",
       "words": [
         {
           "id": "caption-word-46-0",
-          "text": "week.",
-          "start": 29.181,
-          "end": 29.481
+          "text": "They",
+          "start": 33.373,
+          "end": 33.513
+        },
+        {
+          "id": "caption-word-46-1",
+          "text": "locked",
+          "start": 33.533,
+          "end": 33.993
         }
       ]
     },
     {
       "id": "caption-group-47",
       "frame": 5,
-      "start": 29.501,
-      "end": 29.901,
-      "text": "They locked",
+      "start": 33.933,
+      "end": 34.413,
+      "text": "the whole",
       "words": [
         {
           "id": "caption-word-47-0",
-          "text": "They",
-          "start": 29.501,
-          "end": 29.641
+          "text": "the",
+          "start": 33.933,
+          "end": 34.073
         },
         {
           "id": "caption-word-47-1",
-          "text": "locked",
-          "start": 29.641,
-          "end": 29.901
+          "text": "whole",
+          "start": 34.093,
+          "end": 34.313
         }
       ]
     },
     {
       "id": "caption-group-48",
       "frame": 5,
-      "start": 29.901,
-      "end": 30.221,
-      "text": "the whole",
+      "start": 34.413,
+      "end": 35.153,
+      "text": "place down.",
       "words": [
         {
           "id": "caption-word-48-0",
-          "text": "the",
-          "start": 29.901,
-          "end": 30.041
+          "text": "place",
+          "start": 34.413,
+          "end": 34.553
         },
         {
           "id": "caption-word-48-1",
-          "text": "whole",
-          "start": 29.981,
-          "end": 30.201
+          "text": "down.",
+          "start": 34.653,
+          "end": 35.033
         }
       ]
     },
     {
       "id": "caption-group-49",
       "frame": 5,
-      "start": 30.221,
-      "end": 30.801,
-      "text": "place down.",
+      "start": 35.773,
+      "end": 36.493,
+      "text": "Probably looking",
       "words": [
         {
           "id": "caption-word-49-0",
-          "text": "place",
-          "start": 30.221,
-          "end": 30.361
+          "text": "Probably",
+          "start": 35.773,
+          "end": 36.153
         },
         {
           "id": "caption-word-49-1",
-          "text": "down.",
-          "start": 30.381,
-          "end": 30.681
+          "text": "looking",
+          "start": 36.253,
+          "end": 36.553
         }
       ]
     },
     {
       "id": "caption-group-50",
       "frame": 5,
-      "start": 30.861,
-      "end": 31.341,
-      "text": "Probably looking",
+      "start": 36.493,
+      "end": 36.733,
+      "text": "for the",
       "words": [
         {
           "id": "caption-word-50-0",
-          "text": "Probably",
-          "start": 30.861,
-          "end": 31.081
+          "text": "for",
+          "start": 36.493,
+          "end": 36.633
         },
         {
           "id": "caption-word-50-1",
-          "text": "looking",
-          "start": 31.181,
-          "end": 31.401
+          "text": "the",
+          "start": 36.653,
+          "end": 36.793
         }
       ]
     },
     {
       "id": "caption-group-51",
       "frame": 5,
-      "start": 31.341,
-      "end": 31.581,
-      "text": "for the",
+      "start": 36.733,
+      "end": 37.553,
+      "text": "keys too!",
       "words": [
         {
           "id": "caption-word-51-0",
-          "text": "for",
-          "start": 31.341,
-          "end": 31.481
+          "text": "keys",
+          "start": 36.733,
+          "end": 37.033
         },
         {
           "id": "caption-word-51-1",
-          "text": "the",
-          "start": 31.501,
-          "end": 31.641
+          "text": "too!",
+          "start": 37.133,
+          "end": 37.433
         }
       ]
     },
     {
       "id": "caption-group-52",
-      "frame": 5,
-      "start": 31.581,
-      "end": 32.321,
-      "text": "keys too!",
+      "frame": 6,
+      "start": 38.028,
+      "end": 38.308,
+      "text": "And a",
       "words": [
         {
           "id": "caption-word-52-0",
-          "text": "keys",
-          "start": 31.581,
-          "end": 31.801
+          "text": "And",
+          "start": 38.028,
+          "end": 38.128
         },
         {
           "id": "caption-word-52-1",
-          "text": "too!",
-          "start": 31.901,
-          "end": 32.201
+          "text": "a",
+          "start": 38.228,
+          "end": 38.368
         }
       ]
     },
     {
       "id": "caption-group-53",
       "frame": 6,
-      "start": 32.817,
-      "end": 33.097,
-      "text": "And a",
+      "start": 38.308,
+      "end": 38.708,
+      "text": "new rule",
       "words": [
         {
           "id": "caption-word-53-0",
-          "text": "And",
-          "start": 32.817,
-          "end": 32.917
+          "text": "new",
+          "start": 38.308,
+          "end": 38.448
         },
         {
           "id": "caption-word-53-1",
-          "text": "a",
-          "start": 33.017,
-          "end": 33.157
+          "text": "rule",
+          "start": 38.468,
+          "end": 38.768
         }
       ]
     },
     {
       "id": "caption-group-54",
       "frame": 6,
-      "start": 33.097,
-      "end": 33.497,
-      "text": "new rule",
+      "start": 38.708,
+      "end": 39.108,
+      "text": "for every",
       "words": [
         {
           "id": "caption-word-54-0",
-          "text": "new",
-          "start": 33.097,
-          "end": 33.237
+          "text": "for",
+          "start": 38.708,
+          "end": 38.848
         },
         {
           "id": "caption-word-54-1",
-          "text": "rule",
-          "start": 33.257,
-          "end": 33.557
+          "text": "every",
+          "start": 38.868,
+          "end": 39.008
         }
       ]
     },
     {
       "id": "caption-group-55",
       "frame": 6,
-      "start": 33.497,
-      "end": 33.897,
-      "text": "for every",
+      "start": 39.108,
+      "end": 40.148,
+      "text": "API key:",
       "words": [
         {
           "id": "caption-word-55-0",
-          "text": "for",
-          "start": 33.497,
-          "end": 33.637
+          "text": "API",
+          "start": 39.108,
+          "end": 39.568
         },
         {
           "id": "caption-word-55-1",
-          "text": "every",
-          "start": 33.657,
-          "end": 33.797
+          "text": "key:",
+          "start": 39.668,
+          "end": 40.048
         }
       ]
     },
     {
       "id": "caption-group-56",
       "frame": 6,
-      "start": 33.897,
-      "end": 34.777,
-      "text": "API key:",
+      "start": 40.148,
+      "end": 40.788,
+      "text": "trading,",
       "words": [
         {
           "id": "caption-word-56-0",
-          "text": "API",
-          "start": 33.897,
-          "end": 34.357
-        },
-        {
-          "id": "caption-word-56-1",
-          "text": "key:",
-          "start": 34.377,
-          "end": 34.757
+          "text": "trading,",
+          "start": 40.148,
+          "end": 40.768
         }
       ]
     },
     {
       "id": "caption-group-57",
       "frame": 6,
-      "start": 34.777,
-      "end": 35.337,
-      "text": "trading,",
+      "start": 40.788,
+      "end": 41.268,
+      "text": "yes!",
       "words": [
         {
           "id": "caption-word-57-0",
-          "text": "trading,",
-          "start": 34.777,
-          "end": 35.317
+          "text": "yes!",
+          "start": 40.788,
+          "end": 41.248
         }
       ]
     },
     {
       "id": "caption-group-58",
       "frame": 6,
-      "start": 35.337,
-      "end": 35.837,
-      "text": "yes!",
+      "start": 41.268,
+      "end": 42.148,
+      "text": "Withdrawals,",
       "words": [
         {
           "id": "caption-word-58-0",
-          "text": "yes!",
-          "start": 35.337,
-          "end": 35.717
+          "text": "Withdrawals,",
+          "start": 41.268,
+          "end": 42.128
         }
       ]
     },
     {
       "id": "caption-group-59",
       "frame": 6,
-      "start": 35.897,
-      "end": 36.617,
-      "text": "Withdrawals,",
+      "start": 42.148,
+      "end": 42.628,
+      "text": "no!",
       "words": [
         {
           "id": "caption-word-59-0",
-          "text": "Withdrawals,",
-          "start": 35.897,
-          "end": 36.597
+          "text": "no!",
+          "start": 42.148,
+          "end": 42.528
         }
       ]
     },
     {
       "id": "caption-group-60",
       "frame": 6,
-      "start": 36.617,
-      "end": 37.017,
-      "text": "no!",
+      "start": 42.628,
+      "end": 44.148,
+      "text": "Dear robot… hands off",
       "words": [
         {
           "id": "caption-word-60-0",
-          "text": "no!",
-          "start": 36.617,
-          "end": 36.917
+          "text": "Dear",
+          "start": 42.628,
+          "end": 42.848
+        },
+        {
+          "id": "caption-word-60-1",
+          "text": "robot…",
+          "start": 43.028,
+          "end": 43.648
+        },
+        {
+          "id": "caption-word-60-2",
+          "text": "hands",
+          "start": 43.668,
+          "end": 43.968
+        },
+        {
+          "id": "caption-word-60-3",
+          "text": "off",
+          "start": 43.988,
+          "end": 44.128
         }
       ]
     },
     {
       "id": "caption-group-61",
       "frame": 6,
-      "start": 37.017,
-      "end": 38.137,
-      "text": "Dear robot… hands",
+      "start": 44.148,
+      "end": 45.288,
+      "text": "the cash register!",
       "words": [
         {
           "id": "caption-word-61-0",
-          "text": "Dear",
-          "start": 37.017,
-          "end": 37.317
+          "text": "the",
+          "start": 44.148,
+          "end": 44.288
         },
         {
           "id": "caption-word-61-1",
-          "text": "robot…",
-          "start": 37.337,
-          "end": 37.877
+          "text": "cash",
+          "start": 44.308,
+          "end": 44.608
         },
         {
           "id": "caption-word-61-2",
-          "text": "hands",
-          "start": 37.897,
-          "end": 38.117
+          "text": "register!",
+          "start": 44.628,
+          "end": 45.168
         }
       ]
     },
     {
       "id": "caption-group-62",
-      "frame": 6,
-      "start": 38.137,
-      "end": 38.457,
-      "text": "off the",
+      "frame": 7,
+      "start": 45.965,
+      "end": 46.285,
+      "text": "So,",
       "words": [
         {
           "id": "caption-word-62-0",
-          "text": "off",
-          "start": 38.137,
-          "end": 38.277
-        },
-        {
-          "id": "caption-word-62-1",
-          "text": "the",
-          "start": 38.377,
-          "end": 38.517
+          "text": "So,",
+          "start": 45.965,
+          "end": 46.265
         }
       ]
     },
     {
       "id": "caption-group-63",
-      "frame": 6,
-      "start": 38.457,
-      "end": 39.357,
-      "text": "cash register!",
+      "frame": 7,
+      "start": 46.285,
+      "end": 47.265,
+      "text": "crisis over?",
       "words": [
         {
           "id": "caption-word-63-0",
-          "text": "cash",
-          "start": 38.457,
-          "end": 38.757
+          "text": "crisis",
+          "start": 46.285,
+          "end": 46.665
         },
         {
           "id": "caption-word-63-1",
-          "text": "register!",
-          "start": 38.777,
-          "end": 39.237
+          "text": "over?",
+          "start": 46.765,
+          "end": 47.145
         }
       ]
     },
     {
       "id": "caption-group-64",
       "frame": 7,
-      "start": 40.021,
-      "end": 40.341,
-      "text": "So,",
+      "start": 47.805,
+      "end": 48.205,
+      "text": "Ha!",
       "words": [
         {
           "id": "caption-word-64-0",
-          "text": "So,",
-          "start": 40.021,
-          "end": 40.321
+          "text": "Ha!",
+          "start": 47.805,
+          "end": 48.265
         }
       ]
     },
     {
       "id": "caption-group-65",
       "frame": 7,
-      "start": 40.341,
-      "end": 41.221,
-      "text": "crisis over?",
+      "start": 48.205,
+      "end": 49.185,
+      "text": "Not even close!",
       "words": [
         {
           "id": "caption-word-65-0",
-          "text": "crisis",
-          "start": 40.341,
-          "end": 40.721
+          "text": "Not",
+          "start": 48.205,
+          "end": 48.345
         },
         {
           "id": "caption-word-65-1",
-          "text": "over?",
-          "start": 40.821,
-          "end": 41.201
+          "text": "even",
+          "start": 48.445,
+          "end": 48.585
+        },
+        {
+          "id": "caption-word-65-2",
+          "text": "close!",
+          "start": 48.685,
+          "end": 49.065
         }
       ]
     },
     {
       "id": "caption-group-66",
       "frame": 7,
-      "start": 41.221,
-      "end": 41.561,
-      "text": "Ha!",
+      "start": 49.245,
+      "end": 49.825,
+      "text": "CZ",
       "words": [
         {
           "id": "caption-word-66-0",
-          "text": "Ha!",
-          "start": 41.221,
-          "end": 41.441
+          "text": "CZ",
+          "start": 49.245,
+          "end": 49.705
         }
       ]
     },
     {
       "id": "caption-group-67",
       "frame": 7,
-      "start": 41.621,
-      "end": 42.021,
-      "text": "Not even",
+      "start": 50.045,
+      "end": 50.445,
+      "text": "had one",
       "words": [
         {
           "id": "caption-word-67-0",
-          "text": "Not",
-          "start": 41.621,
-          "end": 41.761
+          "text": "had",
+          "start": 50.045,
+          "end": 50.185
         },
         {
           "id": "caption-word-67-1",
-          "text": "even",
-          "start": 41.861,
-          "end": 42.001
+          "text": "one",
+          "start": 50.205,
+          "end": 50.345
         }
       ]
     },
     {
       "id": "caption-group-68",
       "frame": 7,
-      "start": 42.021,
-      "end": 42.481,
-      "text": "close!",
+      "start": 50.445,
+      "end": 51.245,
+      "text": "more idea.",
       "words": [
         {
           "id": "caption-word-68-0",
-          "text": "close!",
-          "start": 42.021,
-          "end": 42.481
+          "text": "more",
+          "start": 50.445,
+          "end": 50.585
+        },
+        {
+          "id": "caption-word-68-1",
+          "text": "idea.",
+          "start": 50.685,
+          "end": 51.225
         }
       ]
     },
     {
       "id": "caption-group-69",
       "frame": 7,
-      "start": 42.481,
-      "end": 43.221,
-      "text": "CZ had",
+      "start": 51.245,
+      "end": 51.645,
+      "text": "And this",
       "words": [
         {
           "id": "caption-word-69-0",
-          "text": "CZ",
-          "start": 42.481,
-          "end": 43.061
+          "text": "And",
+          "start": 51.245,
+          "end": 51.385
         },
         {
           "id": "caption-word-69-1",
-          "text": "had",
-          "start": 43.061,
-          "end": 43.201
+          "text": "this",
+          "start": 51.405,
+          "end": 51.545
         }
       ]
     },
     {
       "id": "caption-group-70",
       "frame": 7,
-      "start": 43.221,
-      "end": 43.621,
-      "text": "one more",
+      "start": 51.645,
+      "end": 53.025,
+      "text": "idea… was dangerous!",
       "words": [
         {
           "id": "caption-word-70-0",
-          "text": "one",
-          "start": 43.221,
-          "end": 43.361
+          "text": "idea…",
+          "start": 51.645,
+          "end": 51.945
         },
         {
           "id": "caption-word-70-1",
-          "text": "more",
-          "start": 43.381,
-          "end": 43.521
+          "text": "was",
+          "start": 52.045,
+          "end": 52.185
+        },
+        {
+          "id": "caption-word-70-2",
+          "text": "dangerous!",
+          "start": 52.285,
+          "end": 52.905
         }
       ]
     },
     {
       "id": "caption-group-71",
-      "frame": 7,
-      "start": 43.621,
-      "end": 44.021,
-      "text": "idea.",
+      "frame": 8,
+      "start": 53.482,
+      "end": 53.842,
+      "text": "What if",
       "words": [
         {
           "id": "caption-word-71-0",
-          "text": "idea.",
-          "start": 43.621,
-          "end": 44.001
+          "text": "What",
+          "start": 53.482,
+          "end": 53.582
+        },
+        {
+          "id": "caption-word-71-1",
+          "text": "if",
+          "start": 53.762,
+          "end": 53.902
         }
       ]
     },
     {
       "id": "caption-group-72",
-      "frame": 7,
-      "start": 44.021,
-      "end": 44.421,
-      "text": "And this",
+      "frame": 8,
+      "start": 53.842,
+      "end": 54.082,
+      "text": "you could",
       "words": [
         {
           "id": "caption-word-72-0",
-          "text": "And",
-          "start": 44.021,
-          "end": 44.161
+          "text": "you",
+          "start": 53.842,
+          "end": 53.982
         },
         {
           "id": "caption-word-72-1",
-          "text": "this",
-          "start": 44.181,
-          "end": 44.321
+          "text": "could",
+          "start": 53.922,
+          "end": 54.062
         }
       ]
     },
     {
       "id": "caption-group-73",
-      "frame": 7,
-      "start": 44.421,
-      "end": 45.881,
-      "text": "idea… was dangerous!",
+      "frame": 8,
+      "start": 54.082,
+      "end": 54.322,
+      "text": "make it",
       "words": [
         {
           "id": "caption-word-73-0",
-          "text": "idea…",
-          "start": 44.421,
-          "end": 44.801
+          "text": "make",
+          "start": 54.082,
+          "end": 54.222
         },
         {
           "id": "caption-word-73-1",
-          "text": "was",
-          "start": 44.901,
-          "end": 45.041
-        },
-        {
-          "id": "caption-word-73-2",
-          "text": "dangerous!",
-          "start": 45.141,
-          "end": 45.761
+          "text": "it",
+          "start": 54.162,
+          "end": 54.302
         }
       ]
     },
     {
       "id": "caption-group-74",
       "frame": 8,
-      "start": 46.473,
-      "end": 46.753,
-      "text": "What if",
+      "start": 54.322,
+      "end": 54.642,
+      "text": "so the",
       "words": [
         {
           "id": "caption-word-74-0",
-          "text": "What",
-          "start": 46.473,
-          "end": 46.573
+          "text": "so",
+          "start": 54.322,
+          "end": 54.462
         },
         {
           "id": "caption-word-74-1",
-          "text": "if",
-          "start": 46.593,
-          "end": 46.733
+          "text": "the",
+          "start": 54.562,
+          "end": 54.702
         }
       ]
     },
     {
       "id": "caption-group-75",
       "frame": 8,
-      "start": 46.753,
-      "end": 46.913,
-      "text": "you could",
+      "start": 54.642,
+      "end": 55.202,
+      "text": "robbery never",
       "words": [
         {
           "id": "caption-word-75-0",
-          "text": "you",
-          "start": 46.753,
-          "end": 46.893
+          "text": "robbery",
+          "start": 54.642,
+          "end": 55.022
         },
         {
           "id": "caption-word-75-1",
-          "text": "could",
-          "start": 46.833,
-          "end": 46.973
+          "text": "never",
+          "start": 55.042,
+          "end": 55.182
         }
       ]
     },
     {
       "id": "caption-group-76",
       "frame": 8,
-      "start": 46.913,
-      "end": 47.073,
-      "text": "make it",
+      "start": 55.202,
+      "end": 55.602,
+      "text": "happened at",
       "words": [
         {
           "id": "caption-word-76-0",
-          "text": "make",
-          "start": 46.913,
-          "end": 47.053
+          "text": "happened",
+          "start": 55.202,
+          "end": 55.502
         },
         {
           "id": "caption-word-76-1",
-          "text": "it",
-          "start": 46.993,
-          "end": 47.133
+          "text": "at",
+          "start": 55.522,
+          "end": 55.662
         }
       ]
     },
     {
       "id": "caption-group-77",
       "frame": 8,
-      "start": 47.073,
-      "end": 47.313,
-      "text": "so the",
+      "start": 55.602,
+      "end": 56.022,
+      "text": "all?",
       "words": [
         {
           "id": "caption-word-77-0",
-          "text": "so",
-          "start": 47.073,
-          "end": 47.213
-        },
-        {
-          "id": "caption-word-77-1",
-          "text": "the",
-          "start": 47.233,
-          "end": 47.373
+          "text": "all?",
+          "start": 55.602,
+          "end": 55.902
         }
       ]
     },
     {
       "id": "caption-group-78",
       "frame": 8,
-      "start": 47.313,
-      "end": 47.873,
-      "text": "robbery never",
+      "start": 56.082,
+      "end": 56.722,
+      "text": "Just rewind",
       "words": [
         {
           "id": "caption-word-78-0",
-          "text": "robbery",
-          "start": 47.313,
-          "end": 47.693
+          "text": "Just",
+          "start": 56.082,
+          "end": 56.302
         },
         {
           "id": "caption-word-78-1",
-          "text": "never",
-          "start": 47.713,
-          "end": 47.853
+          "text": "rewind",
+          "start": 56.242,
+          "end": 56.702
         }
       ]
     },
     {
       "id": "caption-group-79",
       "frame": 8,
-      "start": 47.873,
-      "end": 48.193,
-      "text": "happened at",
+      "start": 56.722,
+      "end": 56.962,
+      "text": "it,",
       "words": [
         {
           "id": "caption-word-79-0",
-          "text": "happened",
-          "start": 47.873,
-          "end": 48.173
-        },
-        {
-          "id": "caption-word-79-1",
-          "text": "at",
-          "start": 48.113,
-          "end": 48.253
+          "text": "it,",
+          "start": 56.722,
+          "end": 56.942
         }
       ]
     },
     {
       "id": "caption-group-80",
       "frame": 8,
-      "start": 48.193,
-      "end": 48.433,
-      "text": "all?",
+      "start": 56.962,
+      "end": 57.202,
+      "text": "like an",
       "words": [
         {
           "id": "caption-word-80-0",
-          "text": "all?",
-          "start": 48.193,
-          "end": 48.413
+          "text": "like",
+          "start": 56.962,
+          "end": 57.102
+        },
+        {
+          "id": "caption-word-80-1",
+          "text": "an",
+          "start": 57.122,
+          "end": 57.262
         }
       ]
     },
     {
       "id": "caption-group-81",
       "frame": 8,
-      "start": 48.433,
-      "end": 48.913,
-      "text": "Just rewind",
+      "start": 57.202,
+      "end": 57.842,
+      "text": "old tape!",
       "words": [
         {
           "id": "caption-word-81-0",
-          "text": "Just",
-          "start": 48.433,
-          "end": 48.653
+          "text": "old",
+          "start": 57.202,
+          "end": 57.422
         },
         {
           "id": "caption-word-81-1",
-          "text": "rewind",
-          "start": 48.593,
-          "end": 48.973
+          "text": "tape!",
+          "start": 57.362,
+          "end": 57.822
         }
       ]
     },
     {
       "id": "caption-group-82",
       "frame": 8,
-      "start": 48.913,
-      "end": 49.153,
-      "text": "it,",
-      "words": [
-        {
-          "id": "caption-word-82-0",
-          "text": "it,",
-          "start": 48.913,
-          "end": 49.213
-        }
-      ]
-    },
-    {
-      "id": "caption-group-83",
-      "frame": 8,
-      "start": 49.153,
-      "end": 49.393,
-      "text": "like an",
-      "words": [
-        {
-          "id": "caption-word-83-0",
-          "text": "like",
-          "start": 49.153,
-          "end": 49.293
-        },
-        {
-          "id": "caption-word-83-1",
-          "text": "an",
-          "start": 49.313,
-          "end": 49.453
-        }
-      ]
-    },
-    {
-      "id": "caption-group-84",
-      "frame": 8,
-      "start": 49.393,
-      "end": 50.033,
-      "text": "old tape!",
-      "words": [
-        {
-          "id": "caption-word-84-0",
-          "text": "old",
-          "start": 49.393,
-          "end": 49.613
-        },
-        {
-          "id": "caption-word-84-1",
-          "text": "tape!",
-          "start": 49.553,
-          "end": 50.013
-        }
-      ]
-    },
-    {
-      "id": "caption-group-85",
-      "frame": 8,
-      "start": 50.033,
-      "end": 50.853,
+      "start": 57.842,
+      "end": 58.582,
       "text": "Part four!",
       "words": [
         {
-          "id": "caption-word-85-0",
+          "id": "caption-word-82-0",
           "text": "Part",
-          "start": 50.033,
-          "end": 50.253
+          "start": 57.842,
+          "end": 58.062
         },
         {
-          "id": "caption-word-85-1",
+          "id": "caption-word-82-1",
           "text": "four!",
-          "start": 50.253,
-          "end": 50.733
+          "start": 58.082,
+          "end": 58.462
         }
       ]
     }
