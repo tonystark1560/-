@@ -1,0 +1,13 @@
+{
+ "1": "drama: You never chase your dog into the dark. ~.2 | calm: Everyone knows that. ~.4 | proud: Cole does it anyway!",
+ "2": "hot: He lights a flare! ~.15 | drama: Red light. ~.2 | calm: Twenty yards of safety. ~.3 | low: Beyond it, nothing.",
+ "3": "low: Then he hears it. ~.35 | hot: A bark! ~.25 | drama: Far away. ~.2 | low: To the left. ~.25 | fear: Off the trail.",
+ "4": "fear: Ruth grabs his arm! ~.15 | fear: That's not the way! ~.25 | drama: But Bear barks again. ~.2 | hot: And again! ~.25 | proud: Steady. ~.2 | happy: Calling!",
+ "5": "calm: They follow. ~.25 | drama: The snow under their boots turns hard and smooth. ~.3 | fear: A frozen river! ~.3 | happy: And it's shining!",
+ "6": "happy: The moon is out! ~.2 | calm: Its light bounces off the ice. ~.25 | drama: Rule five: they won't cross moonlit ice! ~.35 | proud+chuckle: Bear knew.",
+ "7": "happy: Bear is waiting in the middle of the river, tail wagging! ~.25 | happy+laugh: Cole has never been so happy to see a dog!",
+ "8": "calm: They walk the river south for hours. ~.3 | low: On both banks, the dark moves with them. ~.3 | low: Watching. ~.35 | fear: Waiting.",
+ "9": "shout: Then the sky explodes in green! ~.2 | hot: Aurora! ~.2 | happy: The whole sky is glowing!",
+ "10": "drama: Under the northern lights, the shadows fall back! ~.25 | happy+sigh: For one hour, they're safe.",
+ "11": "drama: Then Ruth points ahead. ~.25 | happy: The lights of Kettle Creek! ~.4 | fear: One by one, ~.15 | low: they're going out."
+}

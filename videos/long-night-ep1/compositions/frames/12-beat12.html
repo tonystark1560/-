@@ -28,15 +28,15 @@
 .big small{display:block;font-size:64px;letter-spacing:.1em;color:#F2F4F8;}
 </style>
 <div id="root" data-composition-id="12-beat12" data-width="1080" data-height="1920">
-<div class="clip" id="f12-bg" data-start="0" data-duration="4.225" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
-<div id="f12-stage" style="position:absolute;inset:0"><div id="f12-cam" style="position:absolute;inset:0"><video id="f12-v0" class="shot clip" src="assets/shots/p1f12a.mp4" muted playsinline data-start="0.00" data-duration="4.22" data-track-index="2"></video><div class="glow" id="f12-glow"></div><div class="night" id="f12-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Rule 1</div><div class="row"><div class="ctr" id="f12-c-MATCHES">MATCHES <b id="f12-cv-MATCHES">23</b></div><div class="ctr" id="f12-c-OIL">OIL <b id="f12-cv-OIL">4L</b></div><div class="ctr" id="f12-c-FLARES">FLARES <b id="f12-cv-FLARES">4</b></div></div><div class="tag gold" id="f12-tag0" style="top:240px">Part 2 →</div><div class="card" id="f12-card" style="top:600px">Rule 1:<br><em>They can't cross the light</em></div></div>
+<div class="clip" id="f12-bg" data-start="0" data-duration="4.674" data-track-index="0" style="position:absolute;inset:0;overflow:hidden"></div>
+<div id="f12-stage" style="position:absolute;inset:0"><div id="f12-cam" style="position:absolute;inset:0"><video id="f12-v0" class="shot clip" src="assets/shots/p1f12a.mp4" muted playsinline data-start="0.00" data-duration="4.67" data-track-index="2"></video><div class="glow" id="f12-glow"></div><div class="night" id="f12-night"></div></div><div class="top"></div><div class="low"></div><div class="loc">Rule 1</div><div class="row"><div class="ctr" id="f12-c-MATCHES">MATCHES <b id="f12-cv-MATCHES">23</b></div><div class="ctr" id="f12-c-OIL">OIL <b id="f12-cv-OIL">4L</b></div><div class="ctr" id="f12-c-FLARES">FLARES <b id="f12-cv-FLARES">4</b></div></div><div class="tag gold" id="f12-tag0" style="top:240px">Part 2 →</div><div class="card" id="f12-card" style="top:600px">Rule 1:<br><em>They can't cross the light</em></div></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <script>
 (function(){
 const tl = gsap.timeline({ paused: true });
 
-tl.fromTo("#f12-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},1.96);
+tl.fromTo("#f12-tag0",{scale:.4,opacity:0,xPercent:-50,x:0},{scale:1,opacity:1,xPercent:-50,duration:.35,ease:"back.out(2.5)"},2.44);
 tl.fromTo("#f12-card",{scale:1.5,opacity:0},{scale:1,opacity:1,duration:.28,ease:"power4.in"},0.00);
 tl.to("#f12-cam",{x:14,duration:.05},0.28);tl.to("#f12-cam",{x:-14,duration:.05},0.33);tl.to("#f12-cam",{x:9.799999999999999,duration:.05},0.38);tl.to("#f12-cam",{x:-9.799999999999999,duration:.05},0.43);tl.to("#f12-cam",{x:0,duration:.05},0.48);
 window.__timelines = window.__timelines || {};

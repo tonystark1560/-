@@ -1,11 +1,11 @@
 {
- "1": "@0.85 The idea was called a rollback! Take Bitcoin's history, erase a page, and... oops! What robbery?",
- "2": "Look. Bitcoin is a chain of blocks. Every new block locks the old one in place. It's like Jenga: pull one from the bottom... and boom!",
- "3": "To erase the theft, miners would have to rebuild the chain, and then outrun the entire rest of the network! Easy, right?",
- "4": "And C Z is discussing this live, with a straight face! He talked to developers! He talked to miners!",
- "5": "The crypto world exploded! Are you insane? Rewrite Bitcoin for one company? That breaks the whole reason it exists!",
- "6": "Bitcoin makes one promise: what's written stays written! Banks ask nicely? No! Governments? No! The biggest exchange on Earth? Also no!",
- "7": "Not even a day goes by, and C Z... folds. Fine, fine! No rollback!",
- "8": "And then he wrote that Bitcoin is the most immutable ledger on the planet! Buddy! What were you saying yesterday?",
- "9": "@0.85 So, seven thousand Bitcoin, gone forever. But that was just the warm-up! The biggest Binance heist is still coming! Part five!"
+ "1": "drama: The idea was called a rollback! ~.15 | calm: Take Bitcoin's history, erase a page, and... ~.25 | sly: oops! What robbery?",
+ "2": "calm: Look. Bitcoin is a chain of blocks. | calm: Every new block locks the old one in place. ~.15 | drama: It's like Jenga: | low: pull one from the bottom... ~.25 | shout: and boom!",
+ "3": "drama: To erase the theft, miners would have to rebuild the chain, | hot: and then outrun the entire rest of the network! ~.2 | sly: Easy, right?",
+ "4": "hot: And C Z is discussing this live, with a straight face! | hot: He talked to developers! | shout: He talked to miners!",
+ "5": "shout: The crypto world exploded! | shout: Are you insane? | hot: Rewrite Bitcoin for one company? ~.15 | drama: That breaks the whole reason it exists!",
+ "6": "drama: Bitcoin makes one promise: what's written stays written! ~.2 | calm: Banks ask nicely? | hot: No! | calm: Governments? | shout: No! | drama: The biggest exchange on Earth? ~.2 | happy: Also no!",
+ "7": "calm: Not even a day goes by, and C Z... ~.3 | sly: folds. ~.2 | sad+sigh: Fine, fine! ~.1 | sad: No rollback!",
+ "8": "proud: And then he wrote that Bitcoin is the most immutable ledger on the planet! ~.2 | happy+laugh: Buddy! | sly: What were you saying yesterday?",
+ "9": "sad: So, seven thousand Bitcoin, gone forever. ~.3 | drama: But that was just the warm-up! ~.15 | hot: The biggest Binance heist is still coming! | shout: Part five!"
 }

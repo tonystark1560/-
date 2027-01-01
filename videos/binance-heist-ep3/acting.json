@@ -1,10 +1,10 @@
 {
- "1": "@0.85 You know how it goes: an exchange gets robbed, and the users lose everything! But not this time. This time... a miracle!",
- "2": "Back in twenty eighteen, Binance started a piggy bank for a very bad day. It's called Safoo. The Secure Asset Fund for Users!",
- "3": "Ten percent of all trading fees flowed in there. Drip! Drip! Drip! An emergency vault. And guess what? Here's your emergency!",
- "4": "Out comes the boss, C Z, and says: relax! Safoo covers everything! No user loses a single coin!",
- "5": "The catch? Withdrawals stay frozen for about a week. They locked the whole place down. Probably looking for the keys too!",
- "6": "And a new rule for every A P I key: trading, yes! Withdrawals, no! Dear robot... hands off the cash register!",
- "7": "@0.85 So, crisis over? Ha! Not even close! C Z had one more idea. And this idea... was dangerous!",
- "8": "@0.85 What if you could make it so the robbery never happened at all? Just rewind it, like an old tape! Part four!"
+ "1": "calm: You know how it goes: an exchange gets robbed, | sad: and the users lose everything! ~.25 | drama: But not this time. ~.2 | low: This time... ~.25 | hot: a miracle!",
+ "2": "calm: Back in twenty eighteen, Binance started a piggy bank for a very bad day. ~.15 | proud: It's called Safu. | drama: The Secure Asset Fund for Users!",
+ "3": "calm: Ten percent of all trading fees flowed in there. ~.15 | happy: Drip! Drip! Drip! ~.15 | drama: An emergency vault. ~.2 | sly: And guess what? ~.15 | shout: Here's your emergency!",
+ "4": "proud: Out comes the boss, C Z, and says: relax! ~.15 | proud: Safu covers everything! ~.15 | hot: No user loses a single coin!",
+ "5": "sly: The catch? ~.2 | drama: Withdrawals stay frozen for about a week. | hot: They locked the whole place down! ~.15 | sly+chuckle: Probably looking for the keys too!",
+ "6": "calm: And a new rule for every A P I key: | happy: trading, yes! | shout: Withdrawals, no! ~.2 | sly: Dear robot... ~.2 | hot: hands off the cash register!",
+ "7": "calm: So, crisis over? ~.2 | shout+laugh: Ha! Not even close! ~.2 | drama: C Z had one more idea. ~.2 | low: And this idea... ~.25 | fear: was dangerous!",
+ "8": "drama: What if you could make it so the robbery never happened at all? ~.25 | sly: Just rewind it, like an old tape! ~.15 | hot: Part four!"
 }

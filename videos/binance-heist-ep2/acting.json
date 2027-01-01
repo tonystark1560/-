@@ -1,11 +1,11 @@
 {
- "1": "@0.85 The hackers never even touched the vault! Why bother? They just took the keys! From the users themselves!",
- "2": "First, phishing. They build a fake site that looks exactly like the real one, and you type in your own password! Beautiful!",
- "3": "Then, viruses. One sits in your laptop, very quietly... and writes down everything you type! Yes. Even that!",
- "4": "And so it goes, one account at a time! A P I keys, that's when a robot trades for you. Two-factor codes! They collected them like Pokemon!",
- "5": "@0.85 And then they did the hardest thing a person with millions can do. Nothing! They just sat there... and waited.",
- "6": "Binance later said the hackers had the patience to wait for the most opportune moment! I don't have the patience to wait for a bus!",
- "7": "So many accounts, and each one pretends to be a normal, independent person! Hi! I'm Kevin! Just looking around!",
- "8": "And then, all at once... they moved! One transaction, built so cleverly that it managed to pass every single check!",
- "9": "@0.85 Seven thousand Bitcoin walked right out the front door. They even said goodbye! So who's paying for all this? Part three!"
+ "1": "drama: The hackers never even touched the vault! ~.15 | sly: Why bother? ~.15 | hot: They just took the keys! ~.15 | low: From the users themselves!",
+ "2": "calm: First, phishing. | calm: They build a fake site that looks exactly like the real one, ~.15 | hot: and you type in your own password! ~.2 | sly+chuckle: Beautiful!",
+ "3": "calm: Then, viruses. ~.15 | low: One sits in your laptop, very quietly... ~.25 | fear: and writes down everything you type! ~.3 | sly: Yes. Even that!",
+ "4": "drama: And so it goes, one account at a time! | calm: A P I keys, that's when a robot trades for you. | calm: Two-factor codes! ~.15 | happy+laugh: They collected them like Pokemon!",
+ "5": "drama: And then they did the hardest thing a person with millions can do. ~.4 | shout: Nothing! ~.2 | low: They just sat there... ~.3 | low: and waited.",
+ "6": "calm: Binance later said the hackers had the patience to wait for the most opportune moment! ~.2 | sly+groan: I don't have the patience to wait for a bus!",
+ "7": "drama: So many accounts, and each one pretends to be a normal, independent person! ~.2 | happy: Hi! I'm Kevin! ~.1 | sly: Just looking around!",
+ "8": "low: And then, all at once... ~.3 | shout: they moved! ~.15 | drama: One transaction, built so cleverly | hot: that it managed to pass every single check!",
+ "9": "hot: Seven thousand Bitcoin walked right out the front door! ~.15 | happy+chuckle: They even said goodbye! ~.25 | drama: So who's paying for all this? ~.2 | hot: Part three!"
 }
