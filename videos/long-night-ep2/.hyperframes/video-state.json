@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "2f8c8f2c-7429-41f9-a066-7e349db81004",
-  "currentRevision": "69d0e9c1-312f-4401-95f3-41e92dd96ca6",
+  "currentRevision": "987fbe72-5185-4e17-8a96-8d5a51331ed1",
   "pendingChanges": false,
   "files": {
     ".media/manifest.jsonl": {
@@ -205,8 +205,8 @@
       "content": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/c9/c9af87067d9a92e1d098fcdf032a1a0d8af3bbe1aac66934d5831e22e4435be9"
     },
     "shots.log": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "content": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "hash": "5c8c849e858236a27f5cc920bd7b0d8bc8e1966052d9658a4252706d6285b33b",
+      "content": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/5c/5c8c849e858236a27f5cc920bd7b0d8bc8e1966052d9658a4252706d6285b33b"
     },
     "voice.log": {
       "hash": "700ae4f6e57c5773f74f4cb00183e38109e29fb678b1db9b77d3571317e56460",
@@ -261,8 +261,8 @@
       "content": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/86/86cb4d9a3c7f7f55940c8a6fb7b3a7e4ae51363be6a076c60d4048acc3979752"
     },
     "assets/shots/p2f11a.mp4": {
-      "hash": "572d3c633c4e7bfd6f9fad03d524f7768892d6a4ba0ae0b81c2b4a8dad995d82",
-      "content": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/57/572d3c633c4e7bfd6f9fad03d524f7768892d6a4ba0ae0b81c2b4a8dad995d82"
+      "hash": "c8380f8b01bc670c9a2da60ddb766447a49a97489140924601ba611f2b15a2e4",
+      "content": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/c8/c8380f8b01bc670c9a2da60ddb766447a49a97489140924601ba611f2b15a2e4"
     },
     "acting.json": {
       "hash": "a10c10acbd9fc472e64a699b537c0626a1d6a59208afe5153a93afaa864ee2ba",
@@ -569,6 +569,25 @@
           "after": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/c9/c9af87067d9a92e1d098fcdf032a1a0d8af3bbe1aac66934d5831e22e4435be9"
         }
       }
+    },
+    "987fbe72-5185-4e17-8a96-8d5a51331ed1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798840440232,
+      "endedAt": 1798840440242,
+      "files": {
+        "assets/shots/p2f11a.mp4": {
+          "before": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/57/572d3c633c4e7bfd6f9fad03d524f7768892d6a4ba0ae0b81c2b4a8dad995d82",
+          "after": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/c8/c8380f8b01bc670c9a2da60ddb766447a49a97489140924601ba611f2b15a2e4"
+        },
+        "shots.log": {
+          "before": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/root/.cache/hyperframes/history/2f8c8f2c-7429-41f9-a066-7e349db81004/blobs/5c/5c8c849e858236a27f5cc920bd7b0d8bc8e1966052d9658a4252706d6285b33b"
+        }
+      }
     }
   },
   "checks": {
@@ -583,8 +602,8 @@
   },
   "renders": {
     "latest": {
-      "id": "0edfe99a-b27e-4619-8ad9-379773cf9e10",
-      "completedAt": 1798840155553,
+      "id": "717da0f2-303d-4a5f-940f-0b5721b05189",
+      "completedAt": 1798840704812,
       "output": "/home/user/-/videos/long-night-ep2/renders/raw.mp4",
       "status": "completed",
       "revision": null
