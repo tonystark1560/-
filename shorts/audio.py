@@ -1,14 +1,19 @@
 # Озвучка + музыка + эффекты. python audio.py out/<id>.json  ->  out/<id>.wav и out/<id>.timing.json
-import json,sys,subprocess,wave,hashlib,numpy as np
+import json,sys,subprocess,wave,numpy as np
 SR=44100; f=sys.argv[1]; st=json.load(open(f)); base=f[:-5]
-KEY=hashlib.md5(open('voice/narrator.wav','rb').read()).hexdigest()
-def tts(s):   # реплика уже озвучена в tts.py; только обрезка тишины. Темп НЕ менять: растяжение даёт двоение и металл
-    p=f"{base}.lines/{hashlib.md5((KEY+s).encode()).hexdigest()[:12]}.wav"
-    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},silenceremove=start_periods=1:start_threshold=-45dB,silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-45dB,highpass=f=60','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
-    x=np.frombuffer(r,np.float32).copy(); ix=np.where(np.abs(x)>.008)[0]; x=x[max(0,ix[0]-400):ix[-1]+2500]
-    k=min(600,len(x)//4); x[-k:]*=np.linspace(1,0,k); return x/np.sqrt((x[np.abs(x)>.01]**2).mean())*.13
-lines=[tts(s['tts']) for s in st['shots']]
-gap=.10; t=.05; T=[]
+def load(p,cuts):   # кусок озвучки режется на сцены по разметке split.py; громкость ровняется один раз на кусок, чтобы шёпот и крик остались. Темп НЕ менять: растяжение даёт двоение
+    r=subprocess.run(['ffmpeg','-v','error','-i',p,'-af',f'aresample={SR},highpass=f=60','-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout
+    x=np.frombuffer(r,np.float32).copy(); x*=.13/np.sqrt((x[np.abs(x)>.01]**2).mean()); R=[]
+    for a,b in zip(cuts,cuts[1:]):
+        y=x[int(a*SR):int(b*SR)]; h=441; loud=np.array([np.abs(y[i:i+h]).max()>.012 for i in range(0,len(y),h)]); ix=np.where(loud)[0]
+        if len(ix)==0: R.append(y); continue
+        keep=np.zeros(len(loud),bool); run=0   # паузы внутри сцены не длиннее 0.42 с, по краям не длиннее 0.16 с
+        for i,v in enumerate(loud): run=0 if v else run+1; keep[i]=run<=42
+        keep[:max(0,ix[0]-4)]=0; keep[ix[-1]+17:]=0; y=y[:len(loud)*h]; y=np.concatenate([y[i*h:(i+1)*h] for i in np.where(keep)[0]])
+        k=min(300,len(y)//4); y[:k]*=np.linspace(0,1,k); y[-k:]*=np.linspace(1,0,k); R.append(y)
+    return R
+lines=[y for p,c in json.load(open(base+'.split.json')) for y in load(p,c)]; assert len(lines)==len(st['shots'])
+gap=.03; t=.05; T=[]
 for x,s in zip(lines,st['shots']): d=len(x)/SR+gap+s.get('hold',0); T.append([t,d,len(x)/SR]); t+=d
 total=t+.5; N=int(total*SR); out=np.zeros(N,np.float32); rnd=np.random.default_rng(len(base)*7+sum(map(ord,base)))
 def put(b,x,at,g=1):
